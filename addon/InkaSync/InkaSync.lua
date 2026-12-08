@@ -58,12 +58,49 @@ local function isTarget()
  local first,last=safe(UnitName,"player"); local char=str(first); if char=="Пивная" or char=="пивная" then char=char.." "..(str(last) or "") end; if char~="Пивная Фея" and char~="Пивная-Фея" and char~="пивная фея" and char~="пивная-фея" then return false end
  return true
 end
+
+-- Appearance is separate from equipped stats. Export only applied, never pending transmog.
+local visibleSlots={1,3,4,5,6,7,8,9,10,15,16,17,18,19}
+local function collectAppearance()
+ local _,_,race=safe(UnitRace,"player")
+ local sex=n(safe(UnitSex,"player"))
+ local result={race=n(race),sex=sex==3 and 1 or sex==2 and 0 or nil,slots={},choices={}}
+ local complete=true
+ for _,slot in ipairs(visibleSlots) do
+  local item=n(safe(GetInventoryItemID,"player",slot))
+  local loc=safe(TransmogUtil and TransmogUtil.GetTransmogLocation,slot,0,0) or safe(TransmogUtil and TransmogUtil.CreateTransmogLocation,slot,0,0)
+  local v=loc and safe(C_Transmog and C_Transmog.GetSlotVisualInfo,loc)
+  local row={slot=slot,itemID=item}
+  if type(v)=="table" then
+   row.sourceID=n(v.appliedSourceID)
+   row.visualID=n(v.appliedVisualID)
+   row.baseSourceID=n(v.baseSourceID)
+   row.hidden=valid(v.isHideVisual) and v.isHideVisual==true or false
+   row.resolved=true
+   if row.sourceID and row.sourceID>0 then
+    row.appearanceItemID=n(safe(C_Transmog.GetItemIDForSource,row.sourceID)) or n(safe(C_TransmogCollection and C_TransmogCollection.GetSourceItemID,row.sourceID))
+    if not row.appearanceItemID and not row.hidden then row.resolved=false end
+   else
+    row.appearanceItemID=item
+   end
+  else
+   row.resolved=false
+  end
+  if not row.resolved and item then complete=false end
+  result.slots[#result.slots+1]=row
+ end
+ result.complete=complete
+ -- Exact face/hair choices are not available in a normal gameplay export.
+ return result
+end
+
 local function collect()
  if safe(InCombatLockdown) or not isTarget() then return end
  local d={schema=1,name="Пивная Фея",timestamp=n(safe(GetServerTime)) or time(),level=n(safe(UnitLevel,"player")),wallet={},rep={},gear={},talents={},stats={},bags={}}
  if not d.level or d.level<1 then return end
  d.money=n(safe(GetMoney))
  d.locale=str(safe(GetLocale))
+ d.appearance=collectAppearance()
  d.wallet.honor,d.honorCap=currency(1792)
  d.rankPoints,d.rankPointsCap=currency(3468)
  -- Rank Points are not the PvP rank. Never infer one from the other.
@@ -206,5 +243,5 @@ f:SetScript("OnEvent",function(_,event)
   if C_Timer then C_Timer.After(2,function()pcall(collect);pcall(checkReminder)end) end
  end
 end)
-for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_ENTERING_WORLD","PLAYER_REGEN_DISABLED","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED"}) do pcall(f.RegisterEvent,f,e) end
+for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_ENTERING_WORLD","PLAYER_REGEN_DISABLED","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED","TRANSMOGRIFY_SUCCESS","TRANSMOGRIFY_UPDATE","TRANSMOGRIFY_ITEM_UPDATE"}) do pcall(f.RegisterEvent,f,e) end
 if C_Timer then C_Timer.NewTicker(60,function()pcall(collect);pcall(checkReminder)end) end
