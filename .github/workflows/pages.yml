@@ -57,6 +57,7 @@ jobs:
         run: |
           mkdir -p public
           cp index.html armory.json items.json addon-snapshot.json public/
+          python addon/build_zip.py --output public/downloads
       - uses: actions/upload-pages-artifact@v3
         if: steps.pages_check.outputs.enabled == 'true'
         with:
