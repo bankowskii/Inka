@@ -23,6 +23,30 @@ local function json(v)
  for k,x in pairs(v) do a[#a+1]=quote(tostring(k))..":"..json(x) end
  table.sort(a);return "{"..table.concat(a,",").."}"
 end
+local bankOpen=false
+local function scanContainers(ids)
+ local items={}
+ for _,bag in ipairs(ids) do
+  local total=n(safe(C_Container and C_Container.GetContainerNumSlots,bag))
+  if total==nil then return nil end
+  for slot=1,total do
+   local x=safe(C_Container.GetContainerItemInfo,bag,slot)
+   if type(x)=="table" and n(x.itemID) and n(x.stackCount) then
+    local k=tostring(x.itemID);items[k]=(items[k] or 0)+x.stackCount
+   end
+  end
+ end
+ return items
+end
+local function scanBank()
+ if not bankOpen or not Enum or not Enum.BankType then return end
+ local kind=Enum.BankType.Character
+ if not safe(C_Bank and C_Bank.CanViewBank,kind) then return end
+ local ids=safe(C_Bank.FetchPurchasedBankTabIDs,kind)
+ if type(ids)~="table" or #ids==0 then return end
+ local items=scanContainers(ids)
+ if items then InkaBankCache={timestamp=n(safe(GetServerTime)) or time(),items=items} end
+end
 local marks={ab=20559,av=20560,wsg=20558,di=274895}
 local factions={ab=510,av=729,wsg=889,di=2798}
 local slots={[1]="Голова",[2]="Шея",[3]="Плечи",[5]="Грудь",[6]="Пояс",[7]="Штаны",[8]="Сапоги",[9]="Наручи",[10]="Перчатки",[11]="Кольцо 1",[12]="Кольцо 2",[13]="Тринкет 1",[14]="Тринкет 2",[15]="Плащ",[16]="Оружие",[17]="Левая рука",[18]="Жезл"}
@@ -32,7 +56,7 @@ local function currency(id)
 end
 local function collect()
  if safe(InCombatLockdown) then return end
- local first,last=safe(UnitName,"player"); local char=str(first); if char and str(last) and last~="" then char=char.." "..last end; if char~="Пивная Фея" and char~="Пивная-Фея" and char~="пивная фея" and char~="пивная-фея" then return end
+ local first,last=safe(UnitName,"player"); local char=str(first); if char=="Пивная" or char=="пивная" then char=char.." "..(str(last) or "") end; if char~="Пивная Фея" and char~="Пивная-Фея" and char~="пивная фея" and char~="пивная-фея" then return end
  local d={schema=1,name="Пивная Фея",timestamp=n(safe(GetServerTime)) or time(),level=n(safe(UnitLevel,"player")),wallet={},rep={},gear={},talents={},stats={},bags={}}
  if not d.level or d.level<1 then return end
  d.wallet.honor,d.honorCap=currency(1792)
@@ -77,15 +101,16 @@ local function collect()
    end end
   end
  end
- -- Inventory IDs and quantities only, no chat, account identifiers or credentials.
- for bag=0,4 do
-  local total=safe(C_Container and C_Container.GetContainerNumSlots,bag) or 0
-  for slot=1,total do
-   local x=safe(C_Container.GetContainerItemInfo,bag,slot)
-   if type(x)=="table" and n(x.itemID) and n(x.stackCount) then
-    local k=tostring(x.itemID);d.bags[k]=(d.bags[k] or 0)+x.stackCount
-   end
-  end
+ -- Inventory IDs and quantities only.
+ d.bags=scanContainers({0,1,2,3,4,5}) or {}
+ scanBank()
+ d.bank=InkaBankCache
+ d.marks={}
+ for k,id in pairs(marks) do
+  local bag=d.bags[tostring(id)] or 0
+  local bank=d.bank and d.bank.items and (d.bank.items[tostring(id)] or 0)
+  d.wallet[k]=bag
+  d.marks[k]={id=id,bags=bag,bank=bank,total=bank and bag+bank or nil}
  end
  if #d.gear==0 then return end
  local raw=json(d)
@@ -110,9 +135,10 @@ local function show()
 end
 SLASH_INKASYNC1="/inka";SlashCmdList.INKASYNC=show
 f:SetScript("OnEvent",function(_,event)
+ if event=="BANKFRAME_OPENED" then bankOpen=true elseif event=="BANKFRAME_CLOSED" then bankOpen=false end
  if event=="PLAYER_LOGOUT" then pcall(collect) else
   if C_Timer then C_Timer.After(2,function()pcall(collect)end) end
  end
 end)
-for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED"}) do pcall(f.RegisterEvent,f,e) end
+for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED"}) do pcall(f.RegisterEvent,f,e) end
 if C_Timer then C_Timer.NewTicker(60,function()pcall(collect)end) end
