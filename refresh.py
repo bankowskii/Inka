@@ -51,68 +51,6 @@ def main():
     ids={int(x['id']) for x in research.get('items',[]) if x.get('id')}
     with ThreadPoolExecutor(max_workers=2) as pool:
         catalog.update(dict(pool.map(item,sorted(ids))))
-    try:
-        ACCESS=token()
-        p=api(BASE); eq=api(BASE+'/equipment')
-        if not isinstance(p.get('level'),int) or not eq.get('equipped_items'):
-            raise RuntimeError('Incomplete character response')
-        gear=[]
-        for x in eq['equipped_items']:
-            slot=SLOTS.get(x.get('slot',{}).get('type'))
-            if not slot: continue
-            i=x.get('item',{}).get('id')
-            if not i: raise RuntimeError('Missing equipped item ID')
-            _,d=item(i); catalog[str(i)]=d
-            # Static game data supplements the tooltip; some Forever items return 404.
-            if not d.get('blizzardCheckedAt'):
-                try:
-                    v=api('/data/wow/item/'+str(i),'static')
-                    d['blizzard']={k:v[k] for k in ('name','level','required_level','quality','inventory_type','purchase_price','sell_price') if k in v}
-                    d['blizzardCheckedAt']=now()
-                except Exception: pass
-            detail=' · '.join(str(t.get('value',''))+' '+name(t.get('type')) for t in x.get('stats',[]) if t.get('value') is not None)
-            gear.append({'slot':slot,'id':i,'name':name(x.get('name')) or d.get('name') or str(i),'ilvl':num(x.get('level')) or d.get('ilvl'),'detail':detail or 'См. Wowhead Forever'})
-        if len(gear)<8 or len({g['slot'] for g in gear})!=len(gear): raise RuntimeError('Invalid equipped slots')
-        data={**old,'level':p['level'],'guild':name(p.get('guild')),'gear':gear,'stats':{},'spec':None,'pvp':{},'ilvl':p.get('equipped_item_level') or p.get('average_item_level'),'status':'live','checkedAt':now(),'lastAttempt':now(),'api':{'source':'Blizzard Profile API · EU Forever','checkedAt':now(),'errors':[]}}
-        data.pop('error',None)
-        if p.get('last_login_timestamp'):
-            data['lastOnline']=datetime.datetime.fromtimestamp(p['last_login_timestamp']/1000,datetime.timezone.utc).isoformat()
-        def optional(path):
-            try: return api(BASE+path)
-            except Exception:
-                data['api']['errors'].append(path)
-                return {}
-        st=optional('/statistics')
-        for label,key in [('Health','health'),('Mana','power'),('Stamina','stamina'),('Intellect','intellect'),('Spirit','spirit'),('Armor','armor'),('Spell power','spell_power'),('Spell crit','spell_crit')]:
-            v=num(st.get(key))
-            if v is not None: data['stats'][label]=v
-        talents=optional('/specializations')
-        groups=talents.get('specialization_groups',[])
-        active=next((x for x in groups if x.get('is_active')),None)
-        if active:
-            trees=active.get('specializations',[])
-            data['api']['talents']=[{'name':name(t.get('specialization')) or name(t.get('specialization_name')),'points':t.get('spent_points'),'talents':[{'name':name(y.get('talent')) or name(y.get('name')),'rank':y.get('rank')} for y in t.get('talents',[])]} for t in trees]
-            by={t['name'].lower():t['points'] for t in data['api']['talents']}
-            if all(isinstance(by.get(k),int) for k in ('discipline','holy','shadow')): data['spec']=[by[k] for k in ('discipline','holy','shadow')]
-        rep=optional('/reputations')
-        data['api']['reputations']=[{'name':name(x.get('faction')),'standing':name(x.get('standing',{}).get('name')),'value':x.get('standing',{}).get('value'),'max':x.get('standing',{}).get('max')} for x in rep.get('reputations',[])]
-        pv=optional('/pvp-summary'); data['api']['rank']=num(pv.get('pvp_rank')); hk=num(pv.get('honorable_kills'))
-        if hk is not None: data['pvp']['hk']=hk
-        media=optional('/character-media')
-        assets={a.get('key'):a.get('value') for a in media.get('assets',[])}
-        for k in ('main-raw','main-sd-raw','avatar'):
-            url=assets.get(k,'')
-            if url.startswith('https://render.worldofwarcraft.com/'): data['api']['media']=url; break
-        if data['ilvl'] is None:
-            counted=[g for g in gear if g['slot']!='Жезл']
-            weapon=next((x for x in eq['equipped_items'] if x.get('slot',{}).get('type')=='MAIN_HAND'),{})
-            two=weapon.get('inventory_type',{}).get('type') in ('TWOHWEAPON','TWO_HAND')
-            if two and not any(g['slot']=='Левая рука' for g in counted):
-                counted+= [g for g in counted if g['slot']=='Оружие']
-            if counted and all(g['ilvl'] is not None for g in counted): data['ilvl']=round(sum(g['ilvl'] for g in counted)/16,2)
-        write('armory.json',data)
-    except Exception as e:
-        print('Refresh unavailable:',type(e).__name__,str(e)[:160],file=sys.stderr)
-        write('armory.json',{**old,'status':'error','lastAttempt':now(),'error':str(e)[:160]})
+    # No Blizzard credentials: the character snapshot comes from the in-game addon.
     write('items.json',catalog)
 if __name__=='__main__': main()
