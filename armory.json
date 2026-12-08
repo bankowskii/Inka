@@ -11,7 +11,7 @@
   ],
   "lastOnline": "8 декабря 2026, 05:26 CET",
   "checkedAt": "2026-12-08T21:52:00Z",
-  "status": "snapshot",
+  "status": "error",
   "stats": {
     "Health": 2858,
     "Mana": 4582,
@@ -128,5 +128,7 @@
     "di": 258
   },
   "source": "https://wowarmory.gg/?region=eu&forever=%D0%BF%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D1%84%D0%B5%D1%8F",
-  "official": "https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/%D0%BF%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D1%84%D0%B5%D1%8F"
+  "official": "https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/%D0%BF%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D1%84%D0%B5%D1%8F",
+  "lastAttempt": "2026-12-08T22:06:56+00:00",
+  "error": "Configure Blizzard credentials in repository Actions secrets"
 }

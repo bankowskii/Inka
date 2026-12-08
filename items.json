@@ -1,0 +1,149 @@
+{
+  "19096": {
+    "id": 19096,
+    "name": "Frostwolf Advisor's Pendant",
+    "icon": "inv_jewelry_necklace_07",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "19518": {
+    "id": 19518,
+    "name": "Advisor's Ring",
+    "icon": "inv_jewelry_ring_20",
+    "ilvl": 63,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "20072": {
+    "id": 20072,
+    "name": "Defiler's Talisman",
+    "icon": "inv_jewelry_talisman_05",
+    "ilvl": 63,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "20214": {
+    "id": 20214,
+    "name": "Mindfang",
+    "icon": "inv_sword_13",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "21563": {
+    "id": 21563,
+    "name": "Don Rodrigo's Band",
+    "icon": "inv_jewelry_ring_34",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "272068": {
+    "id": 272068,
+    "name": "Darkspear Signet",
+    "icon": "inv_jewelry_ring_28",
+    "ilvl": 63,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "272072": {
+    "id": 272072,
+    "name": "Darkspear Warding Pendant",
+    "icon": "inv_jewelry_necklace_08",
+    "ilvl": 63,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "272083": {
+    "id": 272083,
+    "name": "Darkspear Insurgent's Spellblade",
+    "icon": "inv_weapon_shortblade_18",
+    "ilvl": 63,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "272087": {
+    "id": 272087,
+    "name": "Tome of the Darkspear Prophecy",
+    "icon": "inv_misc_book_06",
+    "ilvl": 63,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "272562": {
+    "id": 272562,
+    "name": "Premier Satin Cowl",
+    "icon": "inv_helmet_17",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "272563": {
+    "id": 272563,
+    "name": "Premier Satin Trousers",
+    "icon": "inv_pants_11",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:54+00:00"
+  },
+  "272564": {
+    "id": 272564,
+    "name": "Premier Satin Vestments",
+    "icon": "inv_chest_leather_01",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:55+00:00"
+  },
+  "272565": {
+    "id": 272565,
+    "name": "Premier Satin Shoulderpads",
+    "icon": "inv_shoulder_01",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:55+00:00"
+  },
+  "272566": {
+    "id": 272566,
+    "name": "Premier Satin Sash",
+    "icon": "inv_belt_13",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:56+00:00"
+  },
+  "272567": {
+    "id": 272567,
+    "name": "Premier Satin Cuffs",
+    "icon": "inv_bracer_07",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:55+00:00"
+  },
+  "272568": {
+    "id": 272568,
+    "name": "Premier Satin Boots",
+    "icon": "inv_boots_05",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:55+00:00"
+  },
+  "272569": {
+    "id": 272569,
+    "name": "Premier Satin Gloves",
+    "icon": "inv_gauntlets_17",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:55+00:00"
+  },
+  "272589": {
+    "id": 272589,
+    "name": "Premier Sergeant's Cape",
+    "icon": "inv_misc_cape_07",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:55+00:00"
+  },
+  "272603": {
+    "id": 272603,
+    "name": "Premier High Warlord's War Staff",
+    "icon": "inv_misc_bone_elfskull_01",
+    "ilvl": 65,
+    "checkedAt": "2026-12-08T22:06:55+00:00"
+  },
+  "274444": {
+    "id": 274444,
+    "name": "Greater Insignia of the Horde",
+    "icon": "inv_jewelry_trinketpvp_02",
+    "ilvl": 1,
+    "checkedAt": "2026-12-08T22:06:55+00:00"
+  },
+  "274968": {
+    "id": 274968,
+    "name": "Premier Senior Sergeant's Insignia",
+    "icon": "inv_misc_monsterscales_15",
+    "ilvl": 60,
+    "checkedAt": "2026-12-08T22:06:56+00:00"
+  }
+}
