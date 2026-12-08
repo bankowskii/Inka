@@ -215,17 +215,29 @@
     ]
   ],
   "talentBaseline": {
-    "Silence": [
-      77,
-      74
-    ],
     "Blackout": [
       32,
-      33
+      null
+    ],
+    "Improved Mind Blast": [
+      71,
+      null
     ],
     "Martyrdom": [
       21,
-      25
+      null
+    ],
+    "Mental Strength": [
+      83,
+      null
+    ],
+    "Dark Inspiration": [
+      72,
+      null
+    ],
+    "Silence": [
+      76,
+      null
     ],
     "Silent Resolve": [
       57,
@@ -234,35 +246,72 @@
     "Twilight Focus": [
       58,
       null
-    ],
-    "Improved Mind Blast": [
-      71,
-      null
-    ],
-    "Mental Strength": [
-      83,
-      null
-    ],
-    "Dark Inspiration": [
-      73,
-      null
-    ],
-    "Improved Power Word: Shield": [
-      null,
-      18
-    ],
-    "Improved Psychic Scream": [
-      null,
-      19
-    ],
-    "Mental Agility": [
-      null,
-      10
-    ],
-    "Improved Inner Fire": [
-      null,
-      5
     ]
   },
-  "talentVerifiedAt": "2026-12-09"
+  "talentVerifiedAt": "2026-12-09",
+  "referenceBuild": {
+    "split": "13/3/35",
+    "points": [
+      [
+        0,
+        0,
+        5,
+        3,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        5,
+        5,
+        0,
+        2,
+        2,
+        2,
+        1,
+        2,
+        0,
+        1,
+        3,
+        1,
+        2,
+        0,
+        5,
+        1
+      ]
+    ],
+    "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
+    "note": "Распределение очков по предоставленному скриншоту AOTC и сетке Talents Forever от 5 декабря. Доли билдов относятся к этому срезу."
+  }
 }
