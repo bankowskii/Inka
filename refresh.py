@@ -35,7 +35,10 @@ SLOTS={'HEAD':'Голова','NECK':'Шея','SHOULDER':'Плечи','BACK':'П�
 def wowhead(i):
     d=request('https://nether.wowhead.com/forever/tooltip/item/'+str(i)+'?locale=0')
     h=d.get('tooltip',''); m=re.search(r'<!--ilvl-->\s*(\d+)',h) or re.search(r'Item Level\s*(\d+)',h)
-    return {'id':i,'name':d.get('name'),'icon':d.get('icon'),'ilvl':int(m.group(1)) if m else None,'checkedAt':now()}
+    q=re.search(r'<b[^>]*class=["\']q([0-7])["\']',h)
+    quality=d.get('quality')
+    if not isinstance(quality,int): quality=int(q.group(1)) if q else None
+    return {'id':i,'name':d.get('name'),'icon':d.get('icon'),'quality':quality,'ilvl':int(m.group(1)) if m else None,'checkedAt':now()}
 def main():
     global ACCESS
     old=read('armory.json'); research=read('research.json',{})
@@ -44,11 +47,13 @@ def main():
     def item(i):
         d=catalog.get(str(i),{})
         try:
-            if not d.get('checkedAt') or (datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(d['checkedAt'])).total_seconds()>86400:
+            if d.get('quality') is None or not d.get('checkedAt') or (datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(d['checkedAt'])).total_seconds()>86400:
                 d={**d,**wowhead(i)}
         except Exception: pass
         return str(i),d
-    ids={int(x['id']) for x in research.get('items',[]) if x.get('id')}
+    bis=read('pvp-bis.json',{})
+    snapshot=read('addon-snapshot.json',{})
+    ids={int(x['id']) for x in research.get('items',[])+bis.get('items',[])+snapshot.get('gear',[]) if x.get('id')}
     with ThreadPoolExecutor(max_workers=2) as pool:
         catalog.update(dict(pool.map(item,sorted(ids))))
     # No Blizzard credentials: the character snapshot comes from the in-game addon.
