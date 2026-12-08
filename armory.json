@@ -27,97 +27,115 @@
       "slot": "Голова",
       "name": "Whitemane's Chapeau",
       "ilvl": 44,
-      "detail": "10 Int · 9 Sta · 7 SP · 12 Spirit"
+      "detail": "10 Int · 9 Sta · 7 SP · 12 Spirit",
+      "id": 7720
     },
     {
       "slot": "Шея",
       "name": "Dragon's Eye",
       "ilvl": 56,
-      "detail": "4 SP · 15 Spirit"
+      "detail": "4 SP · 15 Spirit",
+      "id": 10829,
+      "quality": 3
     },
     {
       "slot": "Плечи",
       "name": "Mantle of Lost Hope",
       "ilvl": 53,
-      "detail": "11 Int · 5 Sta · 9 SP · 4 MP5"
+      "detail": "11 Int · 5 Sta · 9 SP · 4 MP5",
+      "id": 22234
     },
     {
       "slot": "Плащ",
       "name": "Featherskin Cape",
       "ilvl": 54,
-      "detail": "4 Sta · 3 SP · 15 Spirit"
+      "detail": "4 Sta · 3 SP · 15 Spirit",
+      "id": 10843
     },
     {
       "slot": "Грудь",
       "name": "Civinad Robes",
       "ilvl": 37,
-      "detail": "7 Sta · 9 SP · 12 Spirit · +2 all stats"
+      "detail": "7 Sta · 9 SP · 12 Spirit · +2 all stats",
+      "id": 9623
     },
     {
       "slot": "Наручи",
       "name": "Wyrmthalak's Shackles",
       "ilvl": 60,
-      "detail": "7 SP · 15 Spirit"
+      "detail": "7 SP · 15 Spirit",
+      "id": 13958
     },
     {
       "slot": "Перчатки",
       "name": "Dreamweave Gloves",
       "ilvl": 45,
-      "detail": "4 Int · 18 SP · 7 Spirit · +4 Sta"
+      "detail": "4 Int · 18 SP · 7 Spirit · +4 Sta",
+      "id": 10019
     },
     {
       "slot": "Пояс",
       "name": "Briny Sash",
       "ilvl": 40,
-      "detail": "9 Int · 9 SP · 30 armor"
+      "detail": "9 Int · 9 SP · 30 armor",
+      "id": 274605
     },
     {
       "slot": "Штаны",
       "name": "Stoneweaver Leggings",
       "ilvl": 42,
-      "detail": "8 Int · 9 Sta · 7 SP · 12 Spirit"
+      "detail": "8 Int · 9 Sta · 7 SP · 12 Spirit",
+      "id": 9407
     },
     {
       "slot": "Сапоги",
       "name": "Southsea Mojo Boots",
       "ilvl": 45,
-      "detail": "11 Int · 8 SP · +4 Sta"
+      "detail": "11 Int · 8 SP · +4 Sta",
+      "id": 20641
     },
     {
       "slot": "Кольцо 1",
       "name": "Bloodmaster's Ring",
       "ilvl": 45,
-      "detail": "6 Int · 7 Sta · 9 SP"
+      "detail": "6 Int · 7 Sta · 9 SP",
+      "id": 275043
     },
     {
       "slot": "Кольцо 2",
       "name": "Lagrave's Seal",
       "ilvl": 54,
-      "detail": "7 Int · 8 SP · 7 Spirit"
+      "detail": "7 Int · 8 SP · 7 Spirit",
+      "id": 12038
     },
     {
       "slot": "Тринкет 1",
       "name": "Greater Insignia of the Horde",
       "ilvl": 1,
-      "detail": "Снятие контроля · 5 мин"
+      "detail": "Снятие контроля · 5 мин",
+      "id": 274444
     },
     {
       "slot": "Тринкет 2",
       "name": "Zarla's Snack Pouch",
       "ilvl": 55,
-      "detail": "11 SP · 13 Nature resist"
+      "detail": "11 SP · 13 Nature resist",
+      "id": 276744
     },
     {
       "slot": "Оружие",
       "name": "Glowing Brightwood Staff",
       "ilvl": 54,
-      "detail": "29 Int · 15 Sta · 15 Nature resist · 9 Spirit · 0 SP"
+      "detail": "29 Int · 15 Sta · 15 Nature resist · 9 Spirit · 0 SP",
+      "id": 812,
+      "quality": 4
     },
     {
       "slot": "Жезл",
       "name": "Woestave",
       "ilvl": 52,
-      "detail": "3 Sta · 11 Shadow damage"
+      "detail": "3 Sta · 11 Shadow damage",
+      "id": 20082
     }
   ],
   "pvp": {
