@@ -24,6 +24,7 @@ def push(d):
     d=dict(d)
     research=json.loads(base64.b64decode(json.loads(gh("api",f"repos/{repo}/contents/research.json"))["content"]))
     allowed={str(x["id"]) for x in research.get("items",[]) if x.get("id")}
+    allowed.update(str(x["epicId"]) for x in research.get("items",[]) if x.get("epicId"))
     allowed.update({"20559","20560","20558","274895"})
     d["bags"]={k:v for k,v in d.get("bags",{}).items() if k in allowed}
     if d.get("bank"):
