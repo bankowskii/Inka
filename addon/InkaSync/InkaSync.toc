@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Inka PvP Sync
+## Notes: Export character PvP snapshot for Inka
+## Author: Inka
+## Version: 0.1.0
+## SavedVariables: InkaExport
+InkaSync.lua
