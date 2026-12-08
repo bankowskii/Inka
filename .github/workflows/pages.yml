@@ -19,9 +19,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: Refresh
-        env:
-          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
-          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
         run: python refresh.py
       - name: Preserve snapshots
         run: |
@@ -30,6 +27,7 @@ jobs:
           git add armory.json items.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh Blizzard and Wowhead data'
+            git pull --rebase
             git push
           fi
       - name: Check Pages availability
@@ -58,7 +56,7 @@ jobs:
       - if: steps.pages_check.outputs.enabled == 'true'
         run: |
           mkdir -p public
-          cp index.html armory.json items.json public/
+          cp index.html armory.json items.json addon-snapshot.json public/
       - uses: actions/upload-pages-artifact@v3
         if: steps.pages_check.outputs.enabled == 'true'
         with:
