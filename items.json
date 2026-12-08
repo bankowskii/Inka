@@ -1,149 +1,321 @@
 {
+  "812": {
+    "id": 812,
+    "nameRuFallback": "Светящийся посох Яркого Леса",
+    "ruNameSource": "editorial-translation"
+  },
+  "7720": {
+    "id": 7720,
+    "nameRuFallback": "Шляпка Уайтмейн",
+    "ruNameSource": "editorial-translation"
+  },
+  "9407": {
+    "id": 9407,
+    "nameRuFallback": "Поножи Камнеткача",
+    "ruNameSource": "editorial-translation"
+  },
+  "9623": {
+    "id": 9623,
+    "nameRuFallback": "Одеяния Сивинада",
+    "ruNameSource": "editorial-translation"
+  },
+  "10019": {
+    "id": 10019,
+    "nameRuFallback": "Перчатки из ткани грез",
+    "ruNameSource": "editorial-translation"
+  },
+  "10829": {
+    "id": 10829,
+    "nameRuFallback": "Драконий глаз",
+    "ruNameSource": "editorial-translation"
+  },
+  "10843": {
+    "id": 10843,
+    "nameRuFallback": "Плащ из перьев",
+    "ruNameSource": "editorial-translation"
+  },
+  "12038": {
+    "id": 12038,
+    "nameRuFallback": "Печать Лаграва",
+    "ruNameSource": "editorial-translation"
+  },
+  "13958": {
+    "id": 13958,
+    "nameRuFallback": "Оковы Вимталака",
+    "ruNameSource": "editorial-translation"
+  },
   "19096": {
     "id": 19096,
     "name": "Frostwolf Advisor's Pendant",
     "icon": "inv_jewelry_necklace_07",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Подвеска советника Северного Волка",
+    "ruNameSource": "editorial-translation"
   },
   "19518": {
     "id": 19518,
     "name": "Advisor's Ring",
     "icon": "inv_jewelry_ring_20",
     "ilvl": 63,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Кольцо советника",
+    "ruNameSource": "editorial-translation"
   },
   "20072": {
     "id": 20072,
     "name": "Defiler's Talisman",
     "icon": "inv_jewelry_talisman_05",
     "ilvl": 63,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Талисман Осквернителей",
+    "ruNameSource": "editorial-translation"
+  },
+  "20082": {
+    "id": 20082,
+    "nameRuFallback": "Жезл горя",
+    "ruNameSource": "editorial-translation"
   },
   "20214": {
     "id": 20214,
     "name": "Mindfang",
     "icon": "inv_sword_13",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Разумоклык",
+    "ruNameSource": "editorial-translation"
+  },
+  "20641": {
+    "id": 20641,
+    "nameRuFallback": "Сапоги вуду Южных морей",
+    "ruNameSource": "editorial-translation"
   },
   "21563": {
     "id": 21563,
     "name": "Don Rodrigo's Band",
     "icon": "inv_jewelry_ring_34",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Кольцо дона Родриго",
+    "ruNameSource": "editorial-translation"
+  },
+  "22234": {
+    "id": 22234,
+    "nameRuFallback": "Мантия утраченной надежды",
+    "ruNameSource": "editorial-translation"
   },
   "272068": {
     "id": 272068,
     "name": "Darkspear Signet",
     "icon": "inv_jewelry_ring_28",
     "ilvl": 63,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Печатка Черного Копья",
+    "ruNameSource": "editorial-translation"
+  },
+  "272069": {
+    "id": 272069,
+    "nameRuFallback": "Печатка Черного Копья",
+    "ruNameSource": "editorial-translation"
   },
   "272072": {
     "id": 272072,
     "name": "Darkspear Warding Pendant",
     "icon": "inv_jewelry_necklace_08",
     "ilvl": 63,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Защитная подвеска Черного Копья",
+    "ruNameSource": "editorial-translation"
   },
   "272083": {
     "id": 272083,
     "name": "Darkspear Insurgent's Spellblade",
     "icon": "inv_weapon_shortblade_18",
     "ilvl": 63,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Чародейский клинок мятежника Черного Копья",
+    "ruNameSource": "ForeverCraft"
   },
   "272087": {
     "id": 272087,
     "name": "Tome of the Darkspear Prophecy",
     "icon": "inv_misc_book_06",
     "ilvl": 63,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Книга пророчеств Черного Копья",
+    "ruNameSource": "ForeverCraft"
+  },
+  "272088": {
+    "id": 272088,
+    "nameRuFallback": "Книга пророчеств Черного Копья",
+    "ruNameSource": "editorial-translation"
+  },
+  "272438": {
+    "id": 272438,
+    "nameRuFallback": "Анализатор слабости",
+    "ruNameSource": "ForeverCraft"
   },
   "272562": {
     "id": 272562,
     "name": "Premier Satin Cowl",
     "icon": "inv_helmet_17",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Первоклассный атласный клобук",
+    "ruNameSource": "ForeverCraft"
   },
   "272563": {
     "id": 272563,
     "name": "Premier Satin Trousers",
     "icon": "inv_pants_11",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:54+00:00"
+    "checkedAt": "2026-12-08T22:06:54+00:00",
+    "nameRuFallback": "Первоклассные атласные брюки",
+    "ruNameSource": "editorial-translation"
   },
   "272564": {
     "id": 272564,
     "name": "Premier Satin Vestments",
     "icon": "inv_chest_leather_01",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:55+00:00"
+    "checkedAt": "2026-12-08T22:06:55+00:00",
+    "nameRuFallback": "Первоклассное атласное облачение",
+    "ruNameSource": "editorial-translation"
   },
   "272565": {
     "id": 272565,
     "name": "Premier Satin Shoulderpads",
     "icon": "inv_shoulder_01",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:55+00:00"
+    "checkedAt": "2026-12-08T22:06:55+00:00",
+    "nameRuFallback": "Первоклассные атласные наплечники",
+    "ruNameSource": "editorial-translation"
   },
   "272566": {
     "id": 272566,
     "name": "Premier Satin Sash",
     "icon": "inv_belt_13",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:56+00:00"
+    "checkedAt": "2026-12-08T22:06:56+00:00",
+    "nameRuFallback": "Первоклассный атласный пояс",
+    "ruNameSource": "editorial-translation"
   },
   "272567": {
     "id": 272567,
     "name": "Premier Satin Cuffs",
     "icon": "inv_bracer_07",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:55+00:00"
+    "checkedAt": "2026-12-08T22:06:55+00:00",
+    "nameRuFallback": "Первоклассные атласные манжеты",
+    "ruNameSource": "editorial-translation"
   },
   "272568": {
     "id": 272568,
     "name": "Premier Satin Boots",
     "icon": "inv_boots_05",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:55+00:00"
+    "checkedAt": "2026-12-08T22:06:55+00:00",
+    "nameRuFallback": "Первоклассные атласные сапоги",
+    "ruNameSource": "ForeverCraft"
   },
   "272569": {
     "id": 272569,
     "name": "Premier Satin Gloves",
     "icon": "inv_gauntlets_17",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:55+00:00"
+    "checkedAt": "2026-12-08T22:06:55+00:00",
+    "nameRuFallback": "Первоклассные атласные перчатки",
+    "ruNameSource": "ForeverCraft"
+  },
+  "272570": {
+    "id": 272570,
+    "nameRuFallback": "Первоклассные атласные сапоги центуриона",
+    "ruNameSource": "ForeverCraft"
+  },
+  "272571": {
+    "id": 272571,
+    "nameRuFallback": "Первоклассные атласные наручи легионера",
+    "ruNameSource": "editorial-translation"
+  },
+  "272572": {
+    "id": 272572,
+    "nameRuFallback": "Первоклассные атласные перчатки защитника",
+    "ruNameSource": "ForeverCraft"
+  },
+  "272573": {
+    "id": 272573,
+    "nameRuFallback": "Первоклассный атласный пояс легионера",
+    "ruNameSource": "editorial-translation"
+  },
+  "272574": {
+    "id": 272574,
+    "nameRuFallback": "Первоклассная атласная мантия генерала",
+    "ruNameSource": "editorial-translation"
+  },
+  "272575": {
+    "id": 272575,
+    "nameRuFallback": "Первоклассный атласный клобук вождя",
+    "ruNameSource": "editorial-translation"
+  },
+  "272576": {
+    "id": 272576,
+    "nameRuFallback": "Первоклассное атласное одеяние вождя",
+    "ruNameSource": "editorial-translation"
+  },
+  "272577": {
+    "id": 272577,
+    "nameRuFallback": "Первоклассные атласные поножи генерала",
+    "ruNameSource": "editorial-translation"
   },
   "272589": {
     "id": 272589,
     "name": "Premier Sergeant's Cape",
     "icon": "inv_misc_cape_07",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:55+00:00"
+    "checkedAt": "2026-12-08T22:06:55+00:00",
+    "nameRuFallback": "Первоклассный плащ сержанта",
+    "ruNameSource": "editorial-translation"
   },
   "272603": {
     "id": 272603,
     "name": "Premier High Warlord's War Staff",
     "icon": "inv_misc_bone_elfskull_01",
     "ilvl": 65,
-    "checkedAt": "2026-12-08T22:06:55+00:00"
+    "checkedAt": "2026-12-08T22:06:55+00:00",
+    "nameRuFallback": "Первоклассный боевой посох верховного вождя",
+    "ruNameSource": "editorial-translation"
   },
   "274444": {
     "id": 274444,
     "name": "Greater Insignia of the Horde",
     "icon": "inv_jewelry_trinketpvp_02",
     "ilvl": 1,
-    "checkedAt": "2026-12-08T22:06:55+00:00"
+    "checkedAt": "2026-12-08T22:06:55+00:00",
+    "nameRuFallback": "Большой знак отличия Орды",
+    "ruNameSource": "editorial-translation"
+  },
+  "274605": {
+    "id": 274605,
+    "nameRuFallback": "Соленый пояс",
+    "ruNameSource": "editorial-translation"
   },
   "274968": {
     "id": 274968,
     "name": "Premier Senior Sergeant's Insignia",
     "icon": "inv_misc_monsterscales_15",
     "ilvl": 60,
-    "checkedAt": "2026-12-08T22:06:56+00:00"
+    "checkedAt": "2026-12-08T22:06:56+00:00",
+    "nameRuFallback": "Первоклассный знак старшего сержанта",
+    "ruNameSource": "editorial-translation"
+  },
+  "275043": {
+    "id": 275043,
+    "nameRuFallback": "Кольцо повелителя крови",
+    "ruNameSource": "editorial-translation"
+  },
+  "276744": {
+    "id": 276744,
+    "nameRuFallback": "Мешочек с лакомствами Зарлы",
+    "ruNameSource": "editorial-translation"
   }
 }
