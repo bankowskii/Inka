@@ -5,7 +5,7 @@ local function safe(fn,...)
  if ok then return a,b,c,d,e end
 end
 local function valid(v)
- return v~=nil and not (issecretvalue and issecretvalue(v))
+ return not (issecretvalue and issecretvalue(v)) and v~=nil
 end
 local function n(v) if valid(v) and type(v)=="number" then return v end end
 local function str(v) if valid(v) and type(v)=="string" then return v end end
@@ -32,7 +32,7 @@ local function currency(id)
 end
 local function collect()
  if safe(InCombatLockdown) then return end
- local char=str(safe(UnitName,"player")); if char~="Пивная Фея" and char~="Пивная-Фея" and char~="пивная фея" and char~="пивная-фея" then return end
+ local first,last=safe(UnitName,"player"); local char=str(first); if char and str(last) and last~="" then char=char.." "..last end; if char~="Пивная Фея" and char~="Пивная-Фея" and char~="пивная фея" and char~="пивная-фея" then return end
  local d={schema=1,name="Пивная Фея",timestamp=n(safe(GetServerTime)) or time(),level=n(safe(UnitLevel,"player")),wallet={},rep={},gear={},talents={},stats={},bags={}}
  if not d.level or d.level<1 then return end
  d.wallet.honor,d.honorCap=currency(1792)
@@ -94,7 +94,7 @@ local function collect()
 end
 local box
 local function show()
- local raw=collect();if not raw then print("Inka: данные недоступны. Выйдите из боя и проверьте персонажа.");return end
+ local ok,raw=pcall(collect);if not ok or not raw then print("Inka: данные недоступны. Выйдите из боя и проверьте персонажа.");return end
  if not box then
   box=CreateFrame("Frame","InkaSyncWindow",UIParent,"BackdropTemplate")
   box:SetSize(560,330);box:SetPoint("CENTER");box:SetFrameStrata("DIALOG")
