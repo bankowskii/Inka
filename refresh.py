@@ -17,8 +17,8 @@ def request(url,accept):
         return r.read(300000)
 def valid_icon(s):
     return isinstance(s,str) and re.fullmatch(r'[a-z0-9_]+',s,re.I) is not None
-def wowhead(i):
-    d=json.loads(request('https://nether.wowhead.com/forever/tooltip/item/'+str(i)+'?locale=0','application/json'))
+def wowhead(i, locale=0):
+    d=json.loads(request('https://nether.wowhead.com/forever/tooltip/item/'+str(i)+'?locale='+str(locale),'application/json'))
     if not isinstance(d,dict) or not valid_icon(d.get('icon')) or not d.get('name'):
         raise ValueError('Missing item metadata')
     h=d.get('tooltip','')
@@ -30,7 +30,12 @@ def wowhead(i):
     t=re.sub(r'<(?:br|/tr|/p|/div)\b[^>]*>','\n',h,flags=re.I)
     t=re.sub(r'<[^>]+>','',t)
     t='\n'.join(x.strip() for x in html.unescape(t).splitlines() if x.strip())
-    return {'id':i,'name':d['name'],'icon':d['icon'].lower(),'quality':quality,'ilvl':int(m.group(1)) if m else None,'tooltipText':t,'checkedAt':now()}
+    req=re.search(r'(?:Requires\s+Level|Требуется\s+уровень|Требуемый\s+уровень)\s*[:–—-]?\s*(\d+)',t,re.I)
+    result={'id':i,'icon':d['icon'].lower(),'quality':quality,'ilvl':int(m.group(1)) if m else None,'requiredLevel':int(req.group(1)) if req else None}
+    if locale==8:
+        if re.search(r'[А-Яа-яЁё]',d['name']): result.update(nameRu=d['name'],tooltipRu=t,ruNameSource='Wowhead')
+    else: result.update(name=d['name'],tooltipText=t,checkedAt=now())
+    return result
 def icon_bytes(icon):
     for url in ('https://wow.zamimg.com/images/wow/icons/large/'+icon+'.jpg','https://wow.zamimg.com/images/wow/icons/medium/'+icon+'.jpg'):
         try:
@@ -62,6 +67,11 @@ def main():
                 if oldicon!=d.get('icon'): d.pop('iconData',None)
         except Exception as e:
             print('Metadata unavailable',i,type(e).__name__,file=sys.stderr)
+        if not d.get('nameRu') or not d.get('tooltipRu'):
+            try:
+                d.update({k:v for k,v in wowhead(i,8).items() if v is not None})
+            except Exception as e:
+                print('Russian metadata unavailable',i,type(e).__name__,file=sys.stderr)
         if valid_icon(d.get('icon')) and not d.get('iconData'):
             data=icon_bytes(d['icon'])
             if data: d['iconData']=data
