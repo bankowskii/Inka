@@ -53,7 +53,8 @@ def main():
         return str(i),d
     bis=read('pvp-bis.json',{})
     snapshot=read('addon-snapshot.json',{})
-    ids={int(x['id']) for x in research.get('items',[])+bis.get('items',[])+snapshot.get('gear',[]) if x.get('id')}
+    ids={int(x['id']) for x in research.get('items',[])+bis.get('items',[])+snapshot.get('gear',[])+old.get('gear',[]) if x.get('id')}
+    ids.update(int(x['epicId']) for x in research.get('items',[]) if x.get('epicId'))
     with ThreadPoolExecutor(max_workers=2) as pool:
         catalog.update(dict(pool.map(item,sorted(ids))))
     # No Blizzard credentials: the character snapshot comes from the in-game addon.
