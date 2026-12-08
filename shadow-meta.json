@@ -213,5 +213,56 @@
       "Крит",
       15
     ]
-  ]
+  ],
+  "talentBaseline": {
+    "Silence": [
+      77,
+      74
+    ],
+    "Blackout": [
+      32,
+      33
+    ],
+    "Martyrdom": [
+      21,
+      25
+    ],
+    "Silent Resolve": [
+      57,
+      null
+    ],
+    "Twilight Focus": [
+      58,
+      null
+    ],
+    "Improved Mind Blast": [
+      71,
+      null
+    ],
+    "Mental Strength": [
+      83,
+      null
+    ],
+    "Dark Inspiration": [
+      73,
+      null
+    ],
+    "Improved Power Word: Shield": [
+      null,
+      18
+    ],
+    "Improved Psychic Scream": [
+      null,
+      19
+    ],
+    "Mental Agility": [
+      null,
+      10
+    ],
+    "Improved Inner Fire": [
+      null,
+      5
+    ]
+  },
+  "talentVerifiedAt": "2026-12-09"
 }
