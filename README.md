@@ -1,11 +1,20 @@
-# Inka · Beer Fairy PvP
-Russian-language WoW Forever EU PvP dashboard.
+# INKA · Shadow PvP Assistant
 
-## Activate hourly refresh and hosting
-1. Create a client at https://develop.battle.net/access/clients .
-2. Open https://github.com/bankowskii/Inka/settings/secrets/actions and add repository secrets BLIZZARD_CLIENT_ID and BLIZZARD_CLIENT_SECRET. Never commit credentials.
-3. In https://github.com/bankowskii/Inka/settings/pages choose GitHub Actions as the Pages source.
-4. In Actions run Hourly Blizzard and Wowhead refresh manually. The workflow is then scheduled at minute 17 of each hour (GitHub may delay runs).
-5. Expected URL: https://bankowskii.github.io/Inka/
+Сайт Пивной Феи для WoW Forever EU. Дизайн основан на Health Loop 2027, светлая и тёмная темы.
 
-Official character endpoint is realmless with namespace profile-forever-eu. Item metadata uses static-forever-eu and Wowhead Forever tooltip JSON, which is an unofficial interface and may change. In-game changes are reflected after logout and after the provider refreshes. Missing responses are not fabricated; an unsuccessful full refresh preserves the last snapshot. Honor and marks remain manual. Aggregate PvP win rates, vendor coordinates, costs, and meta builds are research data, not hourly Blizzard data.
+## Аддон
+1. Скачайте репозиторий ZIP: https://github.com/bankowskii/Inka/archive/refs/heads/main.zip
+2. Скопируйте папку addon/InkaSync в Interface/AddOns клиента WoW Forever.
+3. В игре включите Inka PvP Sync, зайдите на Пивную Фею, откройте банк и подождите загрузки вкладок.
+4. Введите /inka, Ctrl+C. В разделе сайта «Синхронизация» вставьте JSON и нажмите «Импортировать». Можно также импортировать WTF/Account/.../SavedVariables/InkaSync.lua после /reload или выхода из игры.
+5. Снимок сумок обновляется по событиям и ежеминутно вне боя. Банк — только при открытии; закрытый банк показывает кеш и дату проверки. Личный банк, не банк гильдии/отряда. Честь и Rank Points отдельно. Все данные локального импорта остаются в браузере.
+
+## Автоматическая отправка (по желанию)
+Установите Python 3 и GitHub CLI (gh), выполните gh auth login под аккаунтом с правом записи Inka. Запустите python addon/sync.py "C:\path\to\WoW\WTF". Скрипт проверяет файл SavedVariables каждую минуту. WoW записывает файл на диск только при /reload или выходе из игры. Публичный репозиторий получает экипировку, валюты, PvP-репутации, таланты и только относящиеся к PvP вещи из сумок и банка. Полный инвентарь не отправляется. Для единичной отправки добавьте --once.
+
+## Сайт
+В Settings > Pages выберите GitHub Actions. Workflow Hourly Inka and Wowhead refresh обновляет каталог Wowhead и публикует сохранённые снимки. Ключи Blizzard не требуются. Публичный профиль Blizzard остаётся ссылкой. Сайт проверяет новые снимки ежечасно и по кнопке. Пока нет импорта аддона, используется последний известный снимок армори.
+
+https://bankowskii.github.io/Inka/
+
+Аддон разработан по API Forever 1.60.1, проверка непосредственно в игре ещё требуется. Цены, мета и винрейт из исследовательских источников, не гарантированно живые данные.
