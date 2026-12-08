@@ -21,7 +21,13 @@ def read():
     return max(results,key=lambda d:d["timestamp"],default=None)
 def push(d):
     # Publish only PvP data, not the full inventory; keep local bag data private.
-    d={k:v for k,v in d.items() if k!="bags"}
+    d=dict(d)
+    research=json.loads(base64.b64decode(json.loads(gh("api",f"repos/{repo}/contents/research.json"))["content"]))
+    allowed={str(x["id"]) for x in research.get("items",[]) if x.get("id")}
+    allowed.update({"20559","20560","20558","274895"})
+    d["bags"]={k:v for k,v in d.get("bags",{}).items() if k in allowed}
+    if d.get("bank"):
+        d["bank"]={**d["bank"],"items":{k:v for k,v in d["bank"].get("items",{}).items() if k in allowed}}
     path=f"repos/{repo}/contents/addon-snapshot.json"
     old=json.loads(gh("api",path))
     remote=json.loads(base64.b64decode(old["content"]))
