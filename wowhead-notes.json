@@ -1,6 +1,12 @@
 {
   "date": "2026-12-09",
   "entries": {
+    "812": {
+      "url": "https://www.wowhead.com/forever/item=812#comments",
+      "status": "historical",
+      "author": "Jivitz / 8670",
+      "text": "Игроки советуют сохранять посох после замены для ситуаций с сопротивлением природе. Для ШП приоритетнее кинжал и книга с уроном заклинаний."
+    },
     "1447": {
       "url": "https://www.wowhead.com/forever/item=1447#comments",
       "status": "historical",
@@ -13,11 +19,53 @@
       "author": "2919 / Razali23",
       "text": "Игроки обсуждают защитный прок брони и его пользу для выживания. Это не управляемая кнопка снятия контроля; не заменять медальон."
     },
+    "7720": {
+      "url": "https://www.wowhead.com/forever/item=7720#comments",
+      "status": "historical",
+      "author": "7049",
+      "text": "Игроки высоко оценивают шапку для 39 уровня. Для Феи на 59-м это уже переходная вещь: сравнить с Premier Satin Cowl."
+    },
+    "9407": {
+      "url": "https://www.wowhead.com/forever/item=9407#comments",
+      "status": "historical",
+      "author": "Thottbot",
+      "text": "Игроки подтверждают получение с Ironaya в Ульдамане. На 59 уровне это низкоуровневый предмет; заменить на Satin Trousers."
+    },
+    "9623": {
+      "url": "https://www.wowhead.com/forever/item=9623#comments",
+      "status": "historical",
+      "author": "10620 / Thottbot",
+      "text": "Игроки отмечают высокий дух, но невысокую ценность для PvP. Приоритет замены — грудь Satin с выносливостью и сетовым бонусом."
+    },
+    "10019": {
+      "url": "https://www.wowhead.com/forever/item=10019#comments",
+      "status": "historical",
+      "author": "3118 / 47259",
+      "text": "Игроки называют их удачными для прокачки ШП до середины 50-х, но отмечают слабые базовые статы. На БГ сравнить с защитой каста Mind Blast у Satin."
+    },
+    "10829": {
+      "url": "https://www.wowhead.com/forever/item=10829#comments",
+      "status": "historical",
+      "author": "Thottbot",
+      "text": "Исторические отзывы ценят дух в лечебном билде, но спорят о пользе для урона. На ШП предпочтительнее шея с выносливостью и атакующими статами."
+    },
+    "10843": {
+      "url": "https://www.wowhead.com/forever/item=10843#comments",
+      "status": "historical",
+      "author": "Thottbot",
+      "text": "Игроки сравнивают плащ с Nightfall Drape из того же подземелья. Дух полезен лечению; для PvP проверить броню и выносливость."
+    },
     "11922": {
       "url": "https://www.wowhead.com/forever/item=11922#comments",
       "status": "historical",
       "author": "Thottbot",
       "text": "Старые отзывы описывают разные версии кинжала, включая прок маны и изменённые статы. Не рассчитывайте на старый эффект без проверки текущей карточки."
+    },
+    "12038": {
+      "url": "https://www.wowhead.com/forever/item=12038#comments",
+      "status": "historical",
+      "author": "Allakhazam",
+      "text": "Старый отзыв описывает повторное выполнение задания и сбор элементальных предметов. Не считать повторную выдачу подтверждённой в Forever; кольцу не хватает выносливости."
     },
     "12465": {
       "url": "https://www.wowhead.com/forever/item=12465#comments",
@@ -48,6 +96,12 @@
       "status": "historical",
       "author": "Derp / 3639",
       "text": "В старых обсуждениях бафф интеллекта складывался с Arcane Brilliance, но пропадал при смерти; перезарядка мешала повторному баффу на БГ. Проверить механику Forever."
+    },
+    "13958": {
+      "url": "https://www.wowhead.com/forever/item=13958#comments",
+      "status": "historical",
+      "author": "Thottbot",
+      "text": "Игроки спорят о слабых атакующих характеристиках; для PvP важнее выносливость. Сравнить с Ironweave и Satin Cuffs."
     },
     "14538": {
       "url": "https://www.wowhead.com/forever/item=14538#comments",
@@ -145,17 +199,35 @@
       "author": "Thottbot",
       "text": "Игроки использовали поглощение перед физическим бурстом разбойника и питомцем охотника. Щит не снимает контроль; не заменяет PvP-медальон."
     },
+    "20082": {
+      "url": "https://www.wowhead.com/forever/item=20082#comments",
+      "status": "historical",
+      "author": "Allakhazam",
+      "text": "Исторический комментарий рекомендует жезл для ШП, но это не актуальный абсолютный BiS. Сравнить с Dreadwhisper's Touch и Ritssyn's Wand."
+    },
     "20214": {
       "url": "https://www.wowhead.com/forever/item=20214#comments",
       "status": "historical",
       "author": "Thottbot",
       "text": "Игроки отмечают предсказуемое получение через репутацию Арати. Старые формулы репутации и цены не использовать для Forever."
     },
+    "20641": {
+      "url": "https://www.wowhead.com/forever/item=20641#comments",
+      "status": "historical",
+      "author": "Thottbot",
+      "text": "Игроки отмечают увеличение запаса маны для кастеров. Для ШП на 59-м сравнить с Satin Boots, особенно по выносливости и бонусу сета."
+    },
     "21563": {
       "url": "https://www.wowhead.com/forever/item=21563#comments",
       "status": "historical",
       "author": "Thottbot",
       "text": "Игроки отмечают уникальность кольца и ситуационную пользу против сопротивлений. Старые цены и величины не считать актуальными."
+    },
+    "22234": {
+      "url": "https://www.wowhead.com/forever/item=22234#comments",
+      "status": "historical",
+      "author": "Allakhazam",
+      "text": "Старые отзывы описывают её как плечи для лечения. Для ШП на БГ стоит заменить на Satin при достижении бонуса комплекта."
     },
     "22301": {
       "url": "https://www.wowhead.com/forever/item=22301#comments",
@@ -361,17 +433,35 @@
       "author": "",
       "text": "Ранг 2, снимает эффекты потери контроля и ограничения движения; КД 5 минут. Не тратить на неопасный контроль без необходимости."
     },
+    "274605": {
+      "url": "https://www.wowhead.com/forever/item=274605#comments",
+      "status": "no-comments",
+      "author": "",
+      "text": "В доступной карточке нет комментариев. Пояс 35+ с 9 SP и дополнительной бронёй, но без выносливости; заменить для выживаемости."
+    },
     "274968": {
       "url": "https://www.wowhead.com/forever/item=274968#comments",
       "status": "no-comments",
       "author": "",
       "text": "55 уровень и ранг 4. 16 выносливости, 7 духа; защитный временный вариант шеи."
     },
+    "275043": {
+      "url": "https://www.wowhead.com/forever/item=275043#comments",
+      "status": "forever",
+      "author": "Vilorin",
+      "text": "Игрок высоко оценивает кольцо до подземелий 50+. Для Феи уже пора сравнить с кольцами Чёрного Копья и Scholomance."
+    },
     "276395": {
       "url": "https://www.wowhead.com/forever/item=276395#comments",
       "status": "forever",
       "author": "Instaggibed87",
       "text": "Игрок тестировал бонус травничества и считает его малополезным на максимальном навыке. Для ШП ценнее 20 выносливости и 1% меткости."
+    },
+    "276744": {
+      "url": "https://www.wowhead.com/forever/item=276744#comments",
+      "status": "forever",
+      "author": "Tholomar / LimeScout",
+      "text": "Игроки сообщают, что дракон живёт примерно 10–15 секунд и наносит мало урона при КД 15 минут. Рассматривать тринкет прежде всего за пассивные 11 SP."
     },
     "277559": {
       "url": "https://www.wowhead.com/forever/item=277559#comments",
