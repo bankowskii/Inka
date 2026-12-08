@@ -60,7 +60,14 @@
     "ilvl": 63,
     "checkedAt": "2026-12-08T22:06:54+00:00",
     "nameRuFallback": "Кольцо советника",
-    "ruNameSource": "editorial-translation"
+    "ruNameSource": "editorial-translation",
+    "statsKnown": {
+      "sta": 8,
+      "sp": 14,
+      "mp5": 4
+    },
+    "statsSource": "https://www.forevertwinking.com/items/19518",
+    "requiredLevel": 58
   },
   "20072": {
     "id": 20072,
@@ -230,7 +237,19 @@
   "272570": {
     "id": 272570,
     "nameRuFallback": "Первоклассные атласные сапоги центуриона",
-    "ruNameSource": "ForeverCraft"
+    "ruNameSource": "ForeverCraft",
+    "ilvl": 65,
+    "quality": 4,
+    "requiredLevel": 60,
+    "statsKnown": {
+      "armor": 69,
+      "sta": 26,
+      "int": 13,
+      "sp": 19,
+      "crit": 0
+    },
+    "statsSource": "https://azerothcompass.com/en/wow-forever/pvp-gear-level-50/",
+    "effectRu": ""
   },
   "272571": {
     "id": 272571,
@@ -240,7 +259,19 @@
   "272572": {
     "id": 272572,
     "nameRuFallback": "Первоклассные атласные перчатки защитника",
-    "ruNameSource": "ForeverCraft"
+    "ruNameSource": "ForeverCraft",
+    "ilvl": 65,
+    "quality": 4,
+    "requiredLevel": 60,
+    "statsKnown": {
+      "armor": 63,
+      "sta": 26,
+      "int": 15,
+      "sp": 14,
+      "crit": 0
+    },
+    "statsSource": "https://azerothcompass.com/en/wow-forever/pvp-gear-level-50/",
+    "effectRu": "50% шанс избежать задержки Взрыва разума при получении урона."
   },
   "272573": {
     "id": 272573,
@@ -250,22 +281,70 @@
   "272574": {
     "id": 272574,
     "nameRuFallback": "Первоклассная атласная мантия генерала",
-    "ruNameSource": "editorial-translation"
+    "ruNameSource": "editorial-translation",
+    "ilvl": 65,
+    "quality": 4,
+    "requiredLevel": 60,
+    "statsKnown": {
+      "armor": 75,
+      "sta": 26,
+      "int": 14,
+      "sp": 16,
+      "crit": 0
+    },
+    "statsSource": "https://azerothcompass.com/en/wow-forever/pvp-gear-level-50/",
+    "effectRu": ""
   },
   "272575": {
     "id": 272575,
     "nameRuFallback": "Первоклассный атласный клобук вождя",
-    "ruNameSource": "editorial-translation"
+    "ruNameSource": "editorial-translation",
+    "ilvl": 65,
+    "quality": 4,
+    "requiredLevel": 60,
+    "statsKnown": {
+      "armor": 81,
+      "sta": 34,
+      "int": 17,
+      "sp": 19,
+      "crit": 0.5
+    },
+    "statsSource": "https://azerothcompass.com/en/wow-forever/pvp-gear-level-50/",
+    "effectRu": ""
   },
   "272576": {
     "id": 272576,
     "nameRuFallback": "Первоклассное атласное одеяние вождя",
-    "ruNameSource": "editorial-translation"
+    "ruNameSource": "editorial-translation",
+    "ilvl": 65,
+    "quality": 4,
+    "requiredLevel": 60,
+    "statsKnown": {
+      "armor": 100,
+      "sta": 34,
+      "int": 16,
+      "sp": 21,
+      "crit": 0
+    },
+    "statsSource": "https://azerothcompass.com/en/wow-forever/pvp-gear-level-50/",
+    "effectRu": ""
   },
   "272577": {
     "id": 272577,
     "nameRuFallback": "Первоклассные атласные поножи генерала",
-    "ruNameSource": "editorial-translation"
+    "ruNameSource": "editorial-translation",
+    "ilvl": 65,
+    "quality": 4,
+    "requiredLevel": 60,
+    "statsKnown": {
+      "armor": 88,
+      "sta": 34,
+      "int": 18,
+      "sp": 18,
+      "crit": 0.5
+    },
+    "statsSource": "https://azerothcompass.com/en/wow-forever/pvp-gear-level-50/",
+    "effectRu": ""
   },
   "272589": {
     "id": 272589,
