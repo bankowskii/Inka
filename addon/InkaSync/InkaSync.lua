@@ -189,12 +189,14 @@ local function checkReminder()
  local state=settings()
  if type(state.nextDue)~="number" then state.nextDue=clock()+PERIOD end
  local inInstance,kind=safe(IsInInstance)
- if inInstance and (kind=="pvp" or kind=="arena") then return end
+ if inInstance and (kind=="pvp" or kind=="arena") then if reminder then reminder:Hide() end;return end
  if clock()>=state.nextDue then createReminder():Show() end
 end
 SLASH_INKAREMINDER1="/inkasync"
 SlashCmdList.INKAREMINDER=function()
  if not isTarget() or safe(InCombatLockdown) then return end
+ local inInstance,kind=safe(IsInInstance)
+ if inInstance and (kind=="pvp" or kind=="arena") then return end
  createReminder():Show()
 end
 
