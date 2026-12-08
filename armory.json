@@ -1,0 +1,132 @@
+{
+  "name": "Пивная Фея",
+  "level": 59,
+  "ilvl": 46,
+  "guild": "PONOC",
+  "race": "Нежить",
+  "spec": [
+    33,
+    15,
+    1
+  ],
+  "lastOnline": "8 декабря 2026, 05:26 CET",
+  "checkedAt": "2026-12-08T21:52:00Z",
+  "status": "snapshot",
+  "stats": {
+    "Health": 2858,
+    "Mana": 4582,
+    "Stamina": 119,
+    "Intellect": 234,
+    "Spirit": 234,
+    "Armor": 581,
+    "Spell power": 159,
+    "Spell crit": 4.8
+  },
+  "gear": [
+    {
+      "slot": "Голова",
+      "name": "Whitemane's Chapeau",
+      "ilvl": 44,
+      "detail": "10 Int · 9 Sta · 7 SP · 12 Spirit"
+    },
+    {
+      "slot": "Шея",
+      "name": "Dragon's Eye",
+      "ilvl": 56,
+      "detail": "4 SP · 15 Spirit"
+    },
+    {
+      "slot": "Плечи",
+      "name": "Mantle of Lost Hope",
+      "ilvl": 53,
+      "detail": "11 Int · 5 Sta · 9 SP · 4 MP5"
+    },
+    {
+      "slot": "Плащ",
+      "name": "Featherskin Cape",
+      "ilvl": 54,
+      "detail": "4 Sta · 3 SP · 15 Spirit"
+    },
+    {
+      "slot": "Грудь",
+      "name": "Civinad Robes",
+      "ilvl": 37,
+      "detail": "7 Sta · 9 SP · 12 Spirit · +2 all stats"
+    },
+    {
+      "slot": "Наручи",
+      "name": "Wyrmthalak's Shackles",
+      "ilvl": 60,
+      "detail": "7 SP · 15 Spirit"
+    },
+    {
+      "slot": "Перчатки",
+      "name": "Dreamweave Gloves",
+      "ilvl": 45,
+      "detail": "4 Int · 18 SP · 7 Spirit · +4 Sta"
+    },
+    {
+      "slot": "Пояс",
+      "name": "Briny Sash",
+      "ilvl": 40,
+      "detail": "9 Int · 9 SP · 30 armor"
+    },
+    {
+      "slot": "Штаны",
+      "name": "Stoneweaver Leggings",
+      "ilvl": 42,
+      "detail": "8 Int · 9 Sta · 7 SP · 12 Spirit"
+    },
+    {
+      "slot": "Сапоги",
+      "name": "Southsea Mojo Boots",
+      "ilvl": 45,
+      "detail": "11 Int · 8 SP · +4 Sta"
+    },
+    {
+      "slot": "Кольцо 1",
+      "name": "Bloodmaster's Ring",
+      "ilvl": 45,
+      "detail": "6 Int · 7 Sta · 9 SP"
+    },
+    {
+      "slot": "Кольцо 2",
+      "name": "Lagrave's Seal",
+      "ilvl": 54,
+      "detail": "7 Int · 8 SP · 7 Spirit"
+    },
+    {
+      "slot": "Тринкет 1",
+      "name": "Greater Insignia of the Horde",
+      "ilvl": 1,
+      "detail": "Снятие контроля · 5 мин"
+    },
+    {
+      "slot": "Тринкет 2",
+      "name": "Zarla's Snack Pouch",
+      "ilvl": 55,
+      "detail": "11 SP · 13 Nature resist"
+    },
+    {
+      "slot": "Оружие",
+      "name": "Glowing Brightwood Staff",
+      "ilvl": 54,
+      "detail": "29 Int · 15 Sta · 15 Nature resist · 9 Spirit · 0 SP"
+    },
+    {
+      "slot": "Жезл",
+      "name": "Woestave",
+      "ilvl": 52,
+      "detail": "3 Sta · 11 Shadow damage"
+    }
+  ],
+  "pvp": {
+    "hk": 2460,
+    "ab": 1350,
+    "av": 109,
+    "wsg": 311,
+    "di": 258
+  },
+  "source": "https://wowarmory.gg/?region=eu&forever=%D0%BF%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D1%84%D0%B5%D1%8F",
+  "official": "https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/%D0%BF%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D1%84%D0%B5%D1%8F"
+}
