@@ -1,392 +1,267 @@
 {
-  "date": "2026-12-08",
-  "scope": "Horde Shadow Priest · level 60 pre-raid · Best in game (set bonuses included)",
-  "source": "https://foreverbis.net/priest/shadow/horde/pvp/",
+  "date": "2026-12-09",
+  "scope": "PvP-only · Horde Shadow Priest · рейтинг рекомендаций INKA по проверенному каталогу, не полный список наград",
   "items": [
     {
-      "id": 22302,
-      "name": "Ironweave Cowl",
+      "id": 272575,
+      "name": "Premier Warlord's Satin Cowl",
       "slot": "Голова",
       "rank": 1,
-      "source": "Верхняя часть пика Чёрной горы · Lord Valthalak",
-      "note": "Ironweave: 5 частей"
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Элитное улучшение через печать."
     },
     {
-      "id": 226957,
-      "name": "Virtuous Cowl",
+      "id": 272562,
+      "name": "Premier Satin Cowl",
       "slot": "Голова",
       "rank": 2,
-      "source": "Scholomance · Darkmaster Gandling (обмен Devout Crown)"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 280072,
-      "name": "Cowl of Dark Ambition",
-      "slot": "Голова",
-      "rank": 3,
-      "source": "Blackmaw Hold · Unbound Spirit"
-    },
-    {
-      "id": 18728,
-      "name": "Anastari Heirloom",
-      "slot": "Шея",
+      "id": 272574,
+      "name": "Premier General's Satin Mantle",
+      "slot": "Плечи",
       "rank": 1,
-      "source": "Stratholme · Baroness Anastari"
-    },
-    {
-      "id": 18691,
-      "name": "Dark Advisor's Pendant",
-      "slot": "Шея",
-      "rank": 2,
-      "source": "Scholomance · Vectus"
-    },
-    {
-      "id": 14558,
-      "name": "Lady Maye's Pendant",
-      "slot": "Шея",
-      "rank": 3,
-      "source": "Верхняя часть пика Чёрной горы / мировой дроп"
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Элитное улучшение через печать."
     },
     {
       "id": 272565,
       "name": "Premier Satin Shoulderpads",
       "slot": "Плечи",
-      "rank": 1,
-      "source": "PvP-интендант",
-      "note": "Champion's Raiment: сетовый бонус"
-    },
-    {
-      "id": 14538,
-      "name": "Deadwalker Mantle",
-      "slot": "Плечи",
       "rank": 2,
-      "source": "Scholomance · Rattlegore"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 22305,
-      "name": "Ironweave Mantle",
-      "slot": "Плечи",
+      "id": 272072,
+      "name": "Darkspear Warding Pendant",
+      "slot": "Шея",
+      "rank": 1,
+      "level": 58,
+      "source": "Степи · Торговое побережье",
+      "note": "Приоритет здоровья и маны; шея R4 дает больше выносливости."
+    },
+    {
+      "id": 274968,
+      "name": "Premier Senior Sergeant's Insignia",
+      "slot": "Шея",
+      "rank": 2,
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
+    },
+    {
+      "id": 19096,
+      "name": "Frostwolf Advisor's Pendant",
+      "slot": "Шея",
       "rank": 3,
-      "source": "Blackrock Depths · Theldren"
+      "level": 55,
+      "source": "Альтеракские горы",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 12967,
-      "name": "Bloodmoon Cloak",
+      "id": 272589,
+      "name": "Premier Sergeant's Cape",
       "slot": "Плащ",
       "rank": 1,
-      "source": "Верхняя часть пика Чёрной горы · The Beast"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 272415,
-      "name": "Stalwart Cloak",
-      "slot": "Плащ",
-      "rank": 2,
-      "source": "Тернистая долина · Pix Xizzix"
-    },
-    {
-      "id": 12465,
-      "name": "Nightfall Drape",
-      "slot": "Плащ",
-      "rank": 3,
-      "source": "Храм Атал'Хаккар · драконы"
-    },
-    {
-      "id": 22301,
-      "name": "Ironweave Robe",
+      "id": 272576,
+      "name": "Premier Warlord's Satin Robes",
       "slot": "Грудь",
       "rank": 1,
-      "source": "Stratholme · Sothos / Jarien",
-      "note": "Ironweave: 5 частей"
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Элитное улучшение через печать."
     },
     {
       "id": 272564,
       "name": "Premier Satin Vestments",
       "slot": "Грудь",
       "rank": 2,
-      "source": "PvP-интендант",
-      "note": "Champion's Raiment: сетовый бонус"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 22885,
-      "name": "Legionnaire's Satin Tunic",
-      "slot": "Грудь",
-      "rank": 3,
-      "source": "Hall of Legends · Lady Palanseer",
-      "note": "Champion's Investiture: 2 части; R8"
-    },
-    {
-      "id": 22313,
-      "name": "Ironweave Bracers",
+      "id": 272571,
+      "name": "Premier Legionnaire's Satin Bracers",
       "slot": "Наручи",
       "rank": 1,
-      "source": "Нижняя часть пика Чёрной горы · Halycon",
-      "note": "Ironweave: 5 частей"
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Элитное улучшение через печать."
     },
     {
-      "id": 287028,
-      "name": "Tormented Cuffs",
+      "id": 272567,
+      "name": "Premier Satin Cuffs",
       "slot": "Наручи",
       "rank": 2,
-      "source": "Азшара · мобы"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 14629,
-      "name": "Necropile Cuffs",
-      "slot": "Наручи",
-      "rank": 3,
-      "source": "Scholomance · несколько боссов"
-    },
-    {
-      "id": 22304,
-      "name": "Ironweave Gloves",
+      "id": 272572,
+      "name": "Premier Champion's Satin Gloves",
       "slot": "Перчатки",
       "rank": 1,
-      "source": "Dire Maul East · Isalien",
-      "note": "Ironweave: 5 частей"
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Элитное улучшение через печать."
     },
     {
-      "id": 18306,
-      "name": "Gloves of Shadowy Mist",
+      "id": 272569,
+      "name": "Premier Satin Gloves",
       "slot": "Перчатки",
       "rank": 2,
-      "source": "Dire Maul East · Zevrim Thornhoof"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 276395,
-      "name": "Grimm's Packing Gloves",
-      "slot": "Перчатки",
-      "rank": 3,
-      "source": "Stratholme · Ezra Grimm"
-    },
-    {
-      "id": 22306,
-      "name": "Ironweave Belt",
+      "id": 272573,
+      "name": "Premier Legionnaire's Satin Cinch",
       "slot": "Пояс",
       "rank": 1,
-      "source": "Нижняя часть пика Чёрной горы · Mor Grayhoof",
-      "note": "Ironweave: 5 частей"
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Элитное улучшение через печать."
     },
     {
-      "id": 18405,
-      "name": "Belt of the Archmage",
+      "id": 272566,
+      "name": "Premier Satin Sash",
       "slot": "Пояс",
       "rank": 2,
-      "source": "Портняжное дело / аукцион"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 272393,
-      "name": "Magician's Cord",
-      "slot": "Пояс",
-      "rank": 3,
-      "source": "Тернистая долина · Pix Xizzix"
-    },
-    {
-      "id": 22747,
-      "name": "Outrider's Silk Leggings",
+      "id": 272577,
+      "name": "Premier General's Satin Leggings",
       "slot": "Штаны",
       "rank": 1,
-      "source": "Kelm Hargunth / Creeg Bothunk · Степи"
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Элитное улучшение через печать."
     },
     {
       "id": 272563,
       "name": "Premier Satin Trousers",
       "slot": "Штаны",
       "rank": 2,
-      "source": "PvP-интендант"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 272663,
-      "name": "Premier Silken Legguards",
-      "slot": "Штаны",
-      "rank": 3,
-      "source": "PvP-интендант"
+      "id": 272570,
+      "name": "Premier Centurion's Satin Boots",
+      "slot": "Сапоги",
+      "rank": 1,
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Элитное улучшение через печать."
     },
     {
       "id": 272568,
       "name": "Premier Satin Boots",
       "slot": "Сапоги",
-      "rank": 1,
-      "source": "PvP-интендант",
-      "note": "Champion's Raiment: сетовый бонус"
-    },
-    {
-      "id": 18735,
-      "name": "Maleki's Footwraps",
-      "slot": "Сапоги",
       "rank": 2,
-      "source": "Stratholme · Maleki the Pallid"
-    },
-    {
-      "id": 19056,
-      "name": "Argent Boots",
-      "slot": "Сапоги",
-      "rank": 3,
-      "source": "Портняжное дело / аукцион"
-    },
-    {
-      "id": 13373,
-      "name": "Band of Flesh",
-      "slot": "Кольцо",
-      "rank": 1,
-      "source": "Stratholme · Ramstein the Gorger"
-    },
-    {
-      "id": 22433,
-      "name": "Don Mauricio's Band of Domination",
-      "slot": "Кольцо",
-      "rank": 2,
-      "source": "Scholomance · Darkmaster Gandling"
-    },
-    {
-      "id": 260216,
-      "name": "Ouroboros Ring",
-      "slot": "Кольцо",
-      "rank": 3,
-      "source": "Задание Blackmaw Reclamation"
+      "level": 55,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
       "id": 272068,
       "name": "Darkspear Signet",
       "slot": "Кольцо",
-      "rank": 4,
-      "source": "Налётчики Чёрного Копья · Уважение"
+      "rank": 1,
+      "level": 58,
+      "source": "Степи · Торговое побережье",
+      "note": "Защитный выбор; второе кольцо подбирается отдельно."
     },
     {
-      "id": 1447,
-      "name": "Ring of Saviors",
+      "id": 21563,
+      "name": "Don Rodrigo's Band",
       "slot": "Кольцо",
-      "rank": 5,
-      "source": "Zul'Farrak · Hydromancer Velratha"
+      "rank": 2,
+      "level": 60,
+      "source": "Альтеракские горы",
+      "note": "Атакующая альтернатива."
     },
     {
-      "id": 272069,
-      "name": "Darkspear Signet",
+      "id": 19518,
+      "name": "Advisor's Ring",
       "slot": "Кольцо",
-      "rank": 6,
-      "source": "Налётчики Чёрного Копья · Уважение"
+      "rank": 3,
+      "level": 58,
+      "source": "Степи · север",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 277559,
-      "name": "Shen'dralar Relic",
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
+      "slot": "PvP-тринкет",
+      "rank": 1,
+      "level": 1,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Отдельная категория снятия контроля."
+    },
+    {
+      "id": 20072,
+      "name": "Defiler's Talisman",
       "slot": "Тринкет",
       "rank": 1,
-      "source": "Задание Maul or Nothing!"
+      "level": 58,
+      "source": "Нагорье Арати · Павший Молот",
+      "note": "Защита против физического урона; ситуационный выбор."
     },
     {
-      "id": 1490,
-      "name": "Guardian Talisman",
-      "slot": "Тринкет",
-      "rank": 2,
-      "source": "Задание The Temple of Atal'Hakkar"
-    },
-    {
-      "id": 18706,
-      "name": "Arena Master",
-      "slot": "Тринкет",
-      "rank": 3,
-      "source": "Арена Гурубаши · сундук"
-    },
-    {
-      "id": 272438,
-      "name": "Weakness Analyzer",
-      "slot": "Тринкет",
-      "rank": 4,
-      "source": "Тернистая долина · Pix Xizzix"
-    },
-    {
-      "id": 18372,
-      "name": "Blade of the New Moon",
+      "id": 20214,
+      "name": "Mindfang",
       "slot": "Правая рука",
       "rank": 1,
-      "source": "Dire Maul West · Immol'thar · 57+",
-      "level": 57
+      "level": 55,
+      "source": "Нагорье Арати · Павший Молот",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 11922,
-      "name": "Blood-Etched Blade",
+      "id": 272083,
+      "name": "Darkspear Insurgent's Spellblade",
       "slot": "Правая рука",
       "rank": 2,
-      "source": "Blackrock Depths · Chest of The Seven"
-    },
-    {
-      "id": 13349,
-      "name": "Scepter of the Unholy",
-      "slot": "Правая рука",
-      "rank": 3,
-      "source": "Stratholme · Baron Rivendare"
+      "level": 58,
+      "source": "Степи · Торговое побережье",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
       "id": 272087,
       "name": "Tome of the Darkspear Prophecy",
       "slot": "Левая рука",
       "rank": 1,
-      "source": "Creeg Bothunk · Почтение · 58+",
-      "level": 58
+      "level": 58,
+      "source": "Степи · Торговое побережье",
+      "note": "Оценка в пределах проверенного каталога PvP-наград."
     },
     {
-      "id": 18523,
-      "name": "Brightly Glowing Stone",
-      "slot": "Левая рука",
-      "rank": 2,
-      "source": "Dire Maul North · King Gordok · 58+",
-      "level": 58
-    },
-    {
-      "id": 272088,
-      "name": "Tome of the Darkspear Prophecy",
-      "slot": "Левая рука",
-      "rank": 3,
-      "source": "Creeg Bothunk · Почтение · 48+",
-      "level": 48
-    },
-    {
-      "id": 13937,
-      "name": "Headmaster's Charge",
+      "id": 272603,
+      "name": "Premier High Warlord's War Staff",
       "slot": "Двуручное",
       "rank": 1,
-      "source": "Scholomance · Darkmaster Gandling · 57+",
-      "note": "Особый эффект не оценён источником",
-      "level": 57
-    },
-    {
-      "id": 19101,
-      "name": "Whiteout Staff",
-      "slot": "Двуручное",
-      "rank": 2,
-      "source": "Альтеракская долина · Grunnda Wolfheart · 60+",
-      "note": "Есть в данных; получение в игре не подтверждено",
-      "level": 60
-    },
-    {
-      "id": 22335,
-      "name": "Lord Valthalak's Staff of Command",
-      "slot": "Двуручное",
-      "rank": 3,
-      "source": "Верхняя часть пика Чёрной горы · Lord Valthalak · 58+",
-      "level": 58
-    },
-    {
-      "id": 284070,
-      "name": "Dreadwhisper's Touch",
-      "slot": "Жезл",
-      "rank": 1,
-      "source": "Dreadwhisper · BoE / аукцион",
-      "level": 55
-    },
-    {
-      "id": 287036,
-      "name": "Satyr's Touch",
-      "slot": "Жезл",
-      "rank": 2,
-      "source": "Азшара · 54+",
-      "level": 54
-    },
-    {
-      "id": 22408,
-      "name": "Ritssyn's Wand of Bad Mojo",
-      "slot": "Жезл",
-      "rank": 3,
-      "source": "Stratholme · Baron Rivendare · 58+",
-      "level": 58
+      "level": 60,
+      "source": "Оргриммар · Зал Легенд",
+      "note": "Посох сравнивается отдельно от пары кинжал + книга."
     }
   ]
 }
