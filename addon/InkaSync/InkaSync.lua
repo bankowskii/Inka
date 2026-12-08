@@ -54,11 +54,16 @@ local function currency(id)
  local c=safe(C_CurrencyInfo and C_CurrencyInfo.GetCurrencyInfo,id)
  if type(c)=="table" then return n(c.quantity),n(c.maxQuantity) end
 end
+local function isTarget()
+ local first,last=safe(UnitName,"player"); local char=str(first); if char=="Пивная" or char=="пивная" then char=char.." "..(str(last) or "") end; if char~="Пивная Фея" and char~="Пивная-Фея" and char~="пивная фея" and char~="пивная-фея" then return false end
+ return true
+end
 local function collect()
- if safe(InCombatLockdown) then return end
- local first,last=safe(UnitName,"player"); local char=str(first); if char=="Пивная" or char=="пивная" then char=char.." "..(str(last) or "") end; if char~="Пивная Фея" and char~="Пивная-Фея" and char~="пивная фея" and char~="пивная-фея" then return end
+ if safe(InCombatLockdown) or not isTarget() then return end
  local d={schema=1,name="Пивная Фея",timestamp=n(safe(GetServerTime)) or time(),level=n(safe(UnitLevel,"player")),wallet={},rep={},gear={},talents={},stats={},bags={}}
  if not d.level or d.level<1 then return end
+ d.money=n(safe(GetMoney))
+ d.locale=str(safe(GetLocale))
  d.wallet.honor,d.honorCap=currency(1792)
  d.rankPoints,d.rankPointsCap=currency(3468)
  -- Rank Points are not the PvP rank. Never infer one from the other.
@@ -72,6 +77,7 @@ local function collect()
   local id=n(safe(GetInventoryItemID,"player",slot));local link=str(safe(GetInventoryItemLink,"player",slot))
   if not id then return end
   local nm=str(safe(C_Item and C_Item.GetItemNameByID,id))
+  local icon=n(safe(GetInventoryItemTexture,"player",slot))
   local ilvl=n(safe(C_Item and C_Item.GetDetailedItemLevelInfo,link or id))
   local _,_,itemQuality=safe(C_Item and C_Item.GetItemInfo,link or id)
   local quality=n(itemQuality) or n(safe(GetInventoryItemQuality,"player",slot))
@@ -81,7 +87,7 @@ local function collect()
   local stats=safe(C_Item and C_Item.GetItemStats,link or id)
   if type(stats)=="table" then for k,v in pairs(stats) do if n(v) then detail[#detail+1]=tostring(v).." "..tostring(_G[k] or k) end end end
   table.sort(detail)
-  d.gear[#d.gear+1]={id=id,slot=label,name=nm or (link and link:match("%[(.-)%]")) or tostring(id),ilvl=ilvl,quality=quality,equipLoc=equipLoc,detail=table.concat(detail," · ")}
+  d.gear[#d.gear+1]={id=id,slot=label,name=nm or (link and link:match("%[(.-)%]")) or tostring(id),ilvl=ilvl,quality=quality,iconFileID=icon,equipLoc=equipLoc,detail=table.concat(detail," · ")}
  end
  for i=1,18 do if slots[i] then gearInfo(i,slots[i]) end end
  local _,equipped=safe(GetAverageItemLevel);d.ilvl=n(equipped)
@@ -138,11 +144,65 @@ local function show()
  box:Show();box.edit:SetText(raw);box.edit:SetFocus();box.edit:HighlightText()
 end
 SLASH_INKASYNC1="/inka";SlashCmdList.INKASYNC=show
+
+-- Three-hour reminder: never reload without an explicit click.
+local PERIOD=3*60*60
+local SNOOZE=15*60
+local reminder
+local function clock() return n(safe(GetServerTime)) or time() end
+local function settings()
+ if type(InkaReminderState)~="table" then InkaReminderState={} end
+ return InkaReminderState
+end
+local function postpone(seconds)
+ local state=settings()
+ state.nextDue=clock()+seconds
+ if reminder then reminder:Hide() end
+end
+local function createReminder()
+ if reminder then return reminder end
+ local r=CreateFrame("Frame","InkaSyncReminder",UIParent,"BackdropTemplate")
+ r:SetSize(360,168);r:SetPoint("TOP",UIParent,"TOP",0,-180)
+ r:SetFrameStrata("DIALOG");r:SetClampedToScreen(true);r:EnableMouse(true)
+ r:SetBackdrop({bgFile="Interface\\Buttons\\WHITE8X8",edgeFile="Interface\\Buttons\\WHITE8X8",edgeSize=1})
+ r:SetBackdropColor(.045,.075,.065,.98);r:SetBackdropBorderColor(.36,.67,.54,1)
+ local accent=r:CreateTexture(nil,"ARTWORK");accent:SetColorTexture(.36,.67,.54,1);accent:SetPoint("TOPLEFT");accent:SetPoint("TOPRIGHT");accent:SetHeight(3)
+ local title=r:CreateFontString(nil,"OVERLAY","GameFontNormalLarge");title:SetPoint("TOPLEFT",16,-16);title:SetText("INKA  |  Синхронизация")
+ local text=r:CreateFontString(nil,"OVERLAY","GameFontHighlight");text:SetPoint("TOPLEFT",16,-44);text:SetPoint("TOPRIGHT",-16,-44);text:SetJustifyH("LEFT");text:SetText("Прошло 3 часа. Обнови данные персонажа на сайте. Интерфейс игры будет перезагружен.")
+ local sync=CreateFrame("Button",nil,r,"UIPanelButtonTemplate");sync:SetSize(190,28);sync:SetPoint("BOTTOMLEFT",14,15);sync:SetText("Синхронизировать")
+ local later=CreateFrame("Button",nil,r,"UIPanelButtonTemplate");later:SetSize(135,28);later:SetPoint("LEFT",sync,"RIGHT",6,0);later:SetText("Через 15 мин.")
+ later:SetScript("OnClick",function()postpone(SNOOZE)end)
+ local close=CreateFrame("Button",nil,r,"UIPanelCloseButton");close:SetPoint("TOPRIGHT",0,0);close:SetScript("OnClick",function()postpone(SNOOZE)end)
+ sync:SetScript("OnClick",function()
+  if safe(InCombatLockdown) or not isTarget() then r:Hide();return end
+  local ok,raw=pcall(collect)
+  if not ok or not raw then text:SetText("Не удалось получить данные. Попробуй после боя.");return end
+  local state=settings();state.nextDue=clock()+PERIOD;state.lastSaved=clock()
+  r:Hide()
+  if ReloadUI then ReloadUI() else text:SetText("Введи /reload для сохранения данных.");r:Show() end
+ end)
+ r:Hide();reminder=r;return r
+end
+local function checkReminder()
+ if not isTarget() then if reminder then reminder:Hide() end;return end
+ if safe(InCombatLockdown) then if reminder then reminder:Hide() end;return end
+ local state=settings()
+ if type(state.nextDue)~="number" then state.nextDue=clock()+PERIOD end
+ local inInstance,kind=safe(IsInInstance)
+ if inInstance and (kind=="pvp" or kind=="arena") then return end
+ if clock()>=state.nextDue then createReminder():Show() end
+end
+SLASH_INKAREMINDER1="/inkasync"
+SlashCmdList.INKAREMINDER=function()
+ if not isTarget() or safe(InCombatLockdown) then return end
+ createReminder():Show()
+end
+
 f:SetScript("OnEvent",function(_,event)
  if event=="BANKFRAME_OPENED" then bankOpen=true elseif event=="BANKFRAME_CLOSED" then bankOpen=false end
- if event=="PLAYER_LOGOUT" then pcall(collect) else
-  if C_Timer then C_Timer.After(2,function()pcall(collect)end) end
+ if event=="PLAYER_LOGOUT" then local ok,raw=pcall(collect);if ok and raw then local state=settings();state.lastSaved=clock();state.nextDue=clock()+PERIOD end else
+  if C_Timer then C_Timer.After(2,function()pcall(collect);pcall(checkReminder)end) end
  end
 end)
-for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED"}) do pcall(f.RegisterEvent,f,e) end
-if C_Timer then C_Timer.NewTicker(60,function()pcall(collect)end) end
+for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_ENTERING_WORLD","PLAYER_REGEN_DISABLED","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED"}) do pcall(f.RegisterEvent,f,e) end
+if C_Timer then C_Timer.NewTicker(60,function()pcall(collect);pcall(checkReminder)end) end
