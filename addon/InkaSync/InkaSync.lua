@@ -73,11 +73,15 @@ local function collect()
   if not id then return end
   local nm=str(safe(C_Item and C_Item.GetItemNameByID,id))
   local ilvl=n(safe(C_Item and C_Item.GetDetailedItemLevelInfo,link or id))
+  local _,_,itemQuality=safe(C_Item and C_Item.GetItemInfo,link or id)
+  local quality=n(itemQuality) or n(safe(GetInventoryItemQuality,"player",slot))
+  local equipLoc=nil
+  if C_Item and C_Item.GetItemInfoInstant then local ok,_,_,_,loc=pcall(C_Item.GetItemInfoInstant,id); if ok then equipLoc=str(loc) end end
   local detail={}
   local stats=safe(C_Item and C_Item.GetItemStats,link or id)
   if type(stats)=="table" then for k,v in pairs(stats) do if n(v) then detail[#detail+1]=tostring(v).." "..tostring(_G[k] or k) end end end
   table.sort(detail)
-  d.gear[#d.gear+1]={id=id,slot=label,name=nm or (link and link:match("%[(.-)%]")) or tostring(id),ilvl=ilvl,detail=table.concat(detail," · ")}
+  d.gear[#d.gear+1]={id=id,slot=label,name=nm or (link and link:match("%[(.-)%]")) or tostring(id),ilvl=ilvl,quality=quality,equipLoc=equipLoc,detail=table.concat(detail," · ")}
  end
  for i=1,18 do if slots[i] then gearInfo(i,slots[i]) end end
  local _,equipped=safe(GetAverageItemLevel);d.ilvl=n(equipped)
