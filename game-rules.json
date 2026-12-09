@@ -921,5 +921,56 @@
         "note": "Посох сравнивается отдельно от пары кинжал + книга."
       }
     ]
+  },
+  "rank": {
+    "thresholds": [
+      0,
+      750,
+      1650,
+      2700,
+      3900,
+      5250,
+      6750,
+      8400,
+      10200,
+      12150,
+      14250,
+      16600,
+      19100,
+      21750,
+      24750
+    ],
+    "weeklyCaps": [
+      2700,
+      5250,
+      6750,
+      8400,
+      10200,
+      12150,
+      16600,
+      19100,
+      21750,
+      24750
+    ],
+    "regular": {
+      "win": 100,
+      "loss": 25
+    },
+    "bonus": {
+      "win": 150,
+      "loss": 35
+    },
+    "eligibleBG": [
+      "ab",
+      "di",
+      "wsg"
+    ],
+    "weeklyQuest": 500,
+    "sources": [
+      "https://www.icy-veins.com/wow-forever/pvp-rank-system",
+      "https://wowhonor.com/guides/pvp-ranks/",
+      "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards"
+    ],
+    "rewardStatus": "community-estimate"
   }
 }
