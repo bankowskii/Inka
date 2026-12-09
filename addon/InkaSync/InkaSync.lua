@@ -185,6 +185,22 @@ local function rememberMatch(winner,duration)
  while #InkaBGHistory>200 do table.remove(InkaBGHistory,1) end
  matchSaved=true
 end
+local BG_STATS={ab={hk=1114,wins=51,battles=55},di={hk=64180,wins=64176,battles=64179},av={hk=1113,wins=49,battles=53},wsg={hk=1115,wins=105,battles=52}}
+local function statistic(id)
+ local v=safe(GetStatistic,id)
+ if v==nil then v=safe(C_AchievementInfo and C_AchievementInfo.GetStatistic,id) end
+ if type(v)=="string" then v=tonumber((v:gsub("[%s,\194\160]",""))) end
+ if type(v)=="number" and v>=0 and v%1==0 then return v end
+end
+local function collectBGStats()
+ local data={}
+ for bg,ids in pairs(BG_STATS) do
+  local stats={}
+  for k,id in pairs(ids) do stats[k]=statistic(id) end
+  if next(stats) then data[bg]=stats end
+ end
+ return data
+end
 local function collect()
  if safe(InCombatLockdown) or not isTarget() then return end
  local d={schema=1,name="Пивная Фея",timestamp=n(safe(GetServerTime)) or time(),level=n(safe(UnitLevel,"player")),wallet={},rep={},gear={},talents={},stats={},bags={}}
@@ -193,6 +209,7 @@ local function collect()
  d.locale=str(safe(GetLocale))
  d.appearance=collectAppearance()
  d.bgHistory=InkaBGHistory or {}
+ d.bgStats=collectBGStats()
  d.rankTotal=rankTotal()
  d.wallet.honor,d.honorCap=currency(1792)
  d.rankPoints,d.rankPointsCap=currency(3468)
