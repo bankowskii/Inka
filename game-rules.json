@@ -967,10 +967,51 @@
     ],
     "weeklyQuest": 500,
     "sources": [
-      "https://www.icy-veins.com/wow-forever/pvp-rank-system",
+      "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
       "https://wowhonor.com/guides/pvp-ranks/",
-      "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards"
+      "https://daybreakforever.com/discoveries/pvp"
     ],
-    "rewardStatus": "community-estimate"
+    "rewardStatus": "community-estimate",
+    "levelCaps": [
+      {
+        "minLevel": 10,
+        "maxRank": 3
+      },
+      {
+        "minLevel": 40,
+        "maxRank": 5
+      },
+      {
+        "minLevel": 50,
+        "maxRank": 7
+      },
+      {
+        "minLevel": 60,
+        "maxRank": 14
+      }
+    ],
+    "levelCapsStatus": "reported"
+  },
+  "statistics": {
+    "ab": {
+      "hk": 1114,
+      "wins": 51,
+      "battles": 55
+    },
+    "di": {
+      "hk": 64180,
+      "wins": 64176,
+      "battles": 64179
+    },
+    "av": {
+      "hk": 1113,
+      "wins": 49,
+      "battles": 53
+    },
+    "wsg": {
+      "hk": 1115,
+      "wins": 105,
+      "battles": 52
+    }
   }
 }
