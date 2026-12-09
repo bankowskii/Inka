@@ -268,7 +268,7 @@ function renderMobileMerchants(rows){
       </summary>
       <div class="merchant-mobile-body">${requiredLevelLabel(x)}${x.rep?'<p>Репутация: '+esc(x.rep)+'</p>':''}${notes}${itemFacts(x)}
         ${x.epicId?'<details><summary>Элитное улучшение</summary>'+itemFacts({name:x.epic,id:x.epicId,slot:x.slot})+'</details>':''}
-        ${inkaVendorPreview(x.vendor)}${inkaItemContext(x,{bg:true})}
+        ${inkaItemContext(x,{bg:true})}${inkaVendorPreview(x.vendor)}
       </div>
     </details>`;
   }).join(''):'<p class="empty">Нет подходящих предметов</p>';
@@ -289,7 +289,7 @@ function parseRequiredLevel(raw){const t=String(raw||'');const m=t.match(/(?:Req
 function requiredLevel(g){const id=iconId(g),m=id?itemCatalog[String(id)]||{}:{},x=purchaseItem(g);if(x){const epic=(g.id&&Number(g.id)===Number(x.epicId))||x.epic&&norm(g.name||'')===norm(x.epic);return epic?60:x.level}const raw=g.requiredLevel??m.requiredLevel??g.level??BIS.find(b=>b.id===id)?.level??parseRequiredLevel(m.tooltipRu||m.tooltipText);return Number.isInteger(raw)&&raw>=1&&raw<=60?raw:null}
 function requiredLevelLabel(g){const id=iconId(g),n=requiredLevel(g);return '<span class="required-level '+(n!==null&&A.level<n?'level-locked':'')+'"'+(id?' data-required-id="'+id+'"':'')+'>Требуется уровень - '+(n??'не уточнён')+'</span>'}
 function updateRequiredLevels(id){for(const el of document.querySelectorAll('[data-required-id="'+id+'"]')){const n=requiredLevel({id:Number(id)});if(n!==null){el.textContent='Требуется уровень - '+n;el.classList.toggle('level-locked',A.level<n)}}}
-function purchaseDetails(g){const x=purchaseItem(g);if(!x)return '<p><b>Где получить:</b> '+itemLocation(g)+'</p>';const epic=Number(g.id)===Number(x.epicId)||(x.epic&&norm(g.name||'')===norm(x.epic));return '<p><b>'+(epic?'Улучшение':'Цена')+':</b> '+esc(epic&&x.seal?fmt(x.seal.honor)+' чести за печать · R'+x.seal.rank:price(x))+'</p>'+inkaVendorPreview(x.vendor)+inkaItemContext(x,{catalog:true,bg:true})}
+function purchaseDetails(g){const x=purchaseItem(g);if(!x)return '<p><b>Где получить:</b> '+itemLocation(g)+'</p>';const epic=Number(g.id)===Number(x.epicId)||(x.epic&&norm(g.name||'')===norm(x.epic));return '<p><b>'+(epic?'Улучшение':'Цена')+':</b> '+esc(epic&&x.seal?fmt(x.seal.honor)+' чести за печать · R'+x.seal.rank:price(x))+'</p>'+inkaItemContext(x,{catalog:true,bg:true})+inkaVendorPreview(x.vendor)}
 let tip=$('tip'),anchor=null,locked=false,timer;const VENDOR_NAV={
 di:{map:1413,slug:'the-barrens',npc:263570,zone:'Степи',flight:'Кабестан',start:'Оргриммар',walk:'Из Кабестана двигайся на северо-восток вдоль побережья.',stops:'Кабестан → Торговое побережье',fp:[1413,63.1,37.1]},
 ab:{map:1417,slug:'arathi-highlands',npc:15126,zone:'Нагорье Арати',flight:'Павший Молот',start:'Подгород',walk:'От распорядителя полётов в Павшем Молоте двигайся на север. Если точка не открыта, лети в Мельницу Таррен и езжай по дороге на восток в Нагорье Арати.',stops:'Павший Молот → Резерфорд Твин',fp:[1417,73.1,32.6]},
@@ -321,15 +321,18 @@ function inkaParseRoute(hash){
   try {const target=decodeURIComponent(parts[1]||'');return {section:parts[0],target:/^[\w-]{1,90}$/.test(target)?target:''};}
   catch{return {section:parts[0],target:''};}
 }
+const inkaVendorTimers=new WeakMap();
 document.addEventListener('pointerover',e=>{
   const card=e.target.closest('details.inka-vendor-preview');
-  if(!card||e.pointerType!=='mouse'||card.contains(e.relatedTarget)||card.open)return;
+  if(!card||e.pointerType!=='mouse')return;
+  clearTimeout(inkaVendorTimers.get(card));
+  if(card.contains(e.relatedTarget)||card.open)return;
   card.dataset.hoverOpen='1';card.open=true;
 });
 document.addEventListener('pointerout',e=>{
   const card=e.target.closest('details.inka-vendor-preview');
   if(card?.dataset.hoverOpen&&e.pointerType==='mouse'&&!card.contains(e.relatedTarget)){
-    delete card.dataset.hoverOpen;card.open=false;
+    inkaVendorTimers.set(card,setTimeout(()=>{if(card.dataset.hoverOpen&&!card.matches(':hover')&&!card.contains(document.activeElement)){delete card.dataset.hoverOpen;card.open=false}},240));
   }
 });
 document.addEventListener('click',e=>{
