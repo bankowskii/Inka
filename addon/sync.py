@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Watch only InkaSync SavedVariables; publish a snapshot via authenticated gh CLI."""
-import argparse, pathlib, re, json, subprocess, base64, time
+import argparse, pathlib, re, json, subprocess, base64, time, sys
+from datetime import datetime, timezone
 p=argparse.ArgumentParser()
 p.add_argument("wtf",type=pathlib.Path,help="Path to WoW Forever WTF directory")
 p.add_argument("--once",action="store_true")
 a=p.parse_args()
+if not (a.wtf / "Account").is_dir():
+    p.error("WTF/Account not found. Specify the actual WoW Forever WTF directory.")
 repo="bankowskii/Inka"
 last=0
 def gh(*args):
@@ -15,9 +18,12 @@ def read():
     for f in files:
         m=re.search(r'InkaExport\s*=\s*"([0-9a-fA-F]+)"',f.read_text(encoding="utf-8",errors="replace"))
         if m:
-            d=json.loads(bytes.fromhex(m.group(1)).decode("utf-8"))
-            if d.get("schema")==1 and d.get("name")=="Пивная Фея" and d.get("gear"):
-                results.append(d)
+            try:
+                d=json.loads(bytes.fromhex(m.group(1)).decode("utf-8"))
+                if d.get("schema")==1 and d.get("name")=="Пивная Фея" and d.get("gear") and type(d.get("timestamp")) is int and d["timestamp"]>0:
+                    results.append(d)
+            except (ValueError, TypeError) as e:
+                print("Skipping invalid SavedVariables:", f, str(e)[:160], flush=True)
     return max(results,key=lambda d:d["timestamp"],default=None)
 def push(d):
     # Publish only PvP data, not the full inventory; keep local bag data private.
@@ -32,15 +38,28 @@ def push(d):
     path=f"repos/{repo}/contents/addon-snapshot.json"
     old=json.loads(gh("api",path))
     remote=json.loads(base64.b64decode(old["content"]))
-    if remote.get("timestamp",0)>=d["timestamp"]: return
+    if remote.get("timestamp",0)>=d["timestamp"]: return False
     body={"message":"Sync Inka PvP character snapshot","content":base64.b64encode(json.dumps(d,ensure_ascii=False).encode()).decode(),"sha":old["sha"]}
     subprocess.run(["gh","api","--method","PUT",path,"--input","-"],input=json.dumps(body),text=True,encoding="utf-8",check=True,stdout=subprocess.DEVNULL)
-print("Inka Sync: public PvP snapshot only. Ctrl+C to stop.")
+    return True
+print("Inka Sync: public PvP snapshot only. Ctrl+C to stop.", flush=True)
+print("WTF:", a.wtf.resolve(), flush=True)
+print("Destination: https://github.com/bankowskii/Inka/blob/main/addon-snapshot.json", flush=True)
 while True:
     try:
         d=read()
         if d and d["timestamp"]>last:
-            push(d);last=d["timestamp"];print("Synced:",last)
-    except Exception as e: print("Sync unavailable:",str(e)[:200])
+            published=push(d)
+            last=d["timestamp"]
+            stamp=datetime.fromtimestamp(last, timezone.utc).astimezone().isoformat(timespec="seconds")
+            print(("Published:" if published else "Already published or newer snapshot exists:") + " " + stamp, flush=True)
+        elif not d:
+            print("No saved character snapshot. Log in as Пивная Фея and use /reload out of combat.", flush=True)
+            if a.once: sys.exit(2)
+    except Exception as e:
+        print("Sync unavailable:",str(e)[:500], flush=True)
+        if isinstance(e, subprocess.CalledProcessError) and e.stderr:
+            print(str(e.stderr)[:500], flush=True)
+        if a.once: sys.exit(1)
     if a.once: break
     time.sleep(60)
