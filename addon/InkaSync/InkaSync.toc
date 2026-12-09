@@ -1,7 +1,7 @@
 ## Interface: 16001
-## Title: Inka PvP Sync
+## Title: INKA.GG
 ## Notes: Export character PvP snapshot for Inka
 ## Author: Inka
-## Version: 0.6.4
+## Version: 0.6.5
 ## SavedVariables: InkaExport, InkaBankCache, InkaReminderState, InkaBGHistory
 InkaSync.lua
