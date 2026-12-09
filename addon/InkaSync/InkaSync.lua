@@ -252,7 +252,15 @@ local function collect()
    end
   end
   table.sort(detail)
-  d.gear[#d.gear+1]={id=id,slot=label,name=nm or (link and link:match("%[(.-)%]")) or tostring(id),ilvl=ilvl,quality=quality,iconFileID=icon,equipLoc=equipLoc,detail=table.concat(detail," · "),itemStatsRaw=rawStats,itemStatsComplete=type(stats)=="table" and next(rawStats)~=nil}
+  local tooltipLines={}
+  local tip=safe(C_TooltipInfo and C_TooltipInfo.GetInventoryItem,"player",slot)
+  if type(tip)=="table" and type(tip.lines)=="table" then
+   for _,line in ipairs(tip.lines) do
+    local left=str(line.leftText)
+    if left and #left>0 then tooltipLines[#tooltipLines+1]=left:gsub("|c%x%x%x%x%x%x%x%x",""):gsub("|r","") end
+   end
+  end
+  d.gear[#d.gear+1]={id=id,slot=label,name=nm or (link and link:match("%[(.-)%]")) or tostring(id),ilvl=ilvl,quality=quality,iconFileID=icon,equipLoc=equipLoc,detail=table.concat(detail," · "),itemTooltip=#tooltipLines>0 and table.concat(tooltipLines,"\n") or nil,itemStatsRaw=rawStats,itemStatsComplete=type(stats)=="table" and next(rawStats)~=nil}
  end
  for i=1,18 do if slots[i] then gearInfo(i,slots[i]) end end
  local _,equipped=safe(GetAverageItemLevel);d.ilvl=n(equipped)
