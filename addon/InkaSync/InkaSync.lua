@@ -294,19 +294,24 @@ local function collect()
 end
 local box
 local function show()
- local ok,raw=pcall(collect);if not ok or not raw then print("Inka: данные недоступны. Выйдите из боя и проверьте персонажа.");return end
+ local ok,raw=pcall(collect);if not ok or not raw then print("INKA.GG: данные недоступны. Выйди из боя и проверь персонажа.");return false end
  if not box then
   box=CreateFrame("Frame","InkaSyncWindow",UIParent,"BackdropTemplate")
-  box:SetSize(560,330);box:SetPoint("CENTER");box:SetFrameStrata("DIALOG")
-  box:SetBackdrop({bgFile="Interface\\Buttons\\WHITE8X8",edgeFile="Interface\\Buttons\\WHITE8X8",edgeSize=1});box:SetBackdropColor(.08,.14,.12,.98);box:SetBackdropBorderColor(.3,.55,.45,1)
-  local title=box:CreateFontString(nil,"OVERLAY","GameFontNormalLarge");title:SetPoint("TOPLEFT",16,-16);title:SetText("INKA · PvP Sync")
-  local hint=box:CreateFontString(nil,"OVERLAY","GameFontHighlightSmall");hint:SetPoint("TOPLEFT",16,-45);hint:SetText("Ctrl+C → сайт Inka → Импорт. /reload сохраняет снимок на диск.")
+  box:SetSize(560,350);box:SetPoint("CENTER");box:SetFrameStrata("DIALOG");box:SetClampedToScreen(true);box:EnableMouse(true);box:SetMovable(true);box:RegisterForDrag("LeftButton");box:SetScript("OnDragStart",box.StartMoving);box:SetScript("OnDragStop",box.StopMovingOrSizing)
+  box:SetBackdrop({bgFile="Interface\\Buttons\\WHITE8X8",edgeFile="Interface\\Buttons\\WHITE8X8",edgeSize=1});box:SetBackdropColor(.065,.055,.10,.98);box:SetBackdropBorderColor(.65,.49,.30,1)
+  local accent=box:CreateTexture(nil,"ARTWORK");accent:SetColorTexture(.65,.49,.30,1);accent:SetPoint("TOPLEFT");accent:SetPoint("TOPRIGHT");accent:SetHeight(3)
+  local title=box:CreateFontString(nil,"OVERLAY","GameFontNormalLarge");title:SetPoint("TOPLEFT",16,-16);title:SetText("|cffe5ba7bINKA|r|cffc3a1ff.GG|r  |  Экспорт персонажа")
+  local hint=box:CreateFontString(nil,"OVERLAY","GameFontHighlightSmall");hint:SetPoint("TOPLEFT",16,-45);hint:SetPoint("TOPRIGHT",-38,-45);hint:SetJustifyH("LEFT");hint:SetText("Ctrl+C → сайт INKA.GG → Импорт из игры → Ctrl+V. Перезагрузка игры не нужна.")
   local close=CreateFrame("Button",nil,box,"UIPanelCloseButton");close:SetPoint("TOPRIGHT")
-  local scroll=CreateFrame("ScrollFrame",nil,box,"UIPanelScrollFrameTemplate");scroll:SetPoint("TOPLEFT",16,-70);scroll:SetPoint("BOTTOMRIGHT",-32,16)
+  local scroll=CreateFrame("ScrollFrame",nil,box,"UIPanelScrollFrameTemplate");scroll:SetPoint("TOPLEFT",16,-78);scroll:SetPoint("BOTTOMRIGHT",-32,58)
   local edit=CreateFrame("EditBox",nil,scroll);edit:SetMultiLine(true);edit:SetAutoFocus(false);edit:SetFontObject(ChatFontNormal);edit:SetWidth(500);scroll:SetScrollChild(edit);box.edit=edit
   edit:SetScript("OnEscapePressed",function()box:Hide()end)
+  local select=CreateFrame("Button",nil,box,"UIPanelButtonTemplate");select:SetSize(190,28);select:SetPoint("BOTTOMLEFT",16,16);select:SetText("Выделить код (Ctrl+C)")
+  select:SetScript("OnClick",function()edit:SetFocus();edit:HighlightText()end)
+  local status=box:CreateFontString(nil,"OVERLAY","GameFontHighlightSmall");status:SetPoint("LEFT",select,"RIGHT",12,0);status:SetText("Код готов к копированию")
  end
  box:Show();box.edit:SetText(raw);box.edit:SetFocus();box.edit:HighlightText()
+ return true
 end
 SLASH_INKASYNC1="/inka";SlashCmdList.INKASYNC=show
 
@@ -318,6 +323,34 @@ local function clock() return n(safe(GetServerTime)) or time() end
 local function settings()
  if type(InkaReminderState)~="table" then InkaReminderState={} end
  return InkaReminderState
+end
+local minimapButton
+local function createMinimapButton()
+ if minimapButton or not Minimap then return end
+ local b=CreateFrame("Button","InkaGGMinimapButton",Minimap)
+ b:SetSize(32,32);b:SetFrameStrata("MEDIUM");b:SetFrameLevel(Minimap:GetFrameLevel()+8);b:RegisterForClicks("LeftButtonUp");b:RegisterForDrag("RightButton")
+ local bg=b:CreateTexture(nil,"BACKGROUND");bg:SetSize(23,23);bg:SetPoint("CENTER");bg:SetColorTexture(.10,.065,.16,1)
+ local mask=b:CreateMaskTexture();mask:SetSize(23,23);mask:SetPoint("CENTER");mask:SetTexture("Interface\\CHARACTERFRAME\\TempPortraitAlphaMask","CLAMPTOBLACKADDITIVE","CLAMPTOBLACKADDITIVE");bg:AddMaskTexture(mask)
+ local border=b:CreateTexture(nil,"OVERLAY");border:SetTexture("Interface\\Minimap\\MiniMap-TrackingBorder");border:SetSize(52,52);border:SetPoint("TOPLEFT")
+ local label=b:CreateFontString(nil,"ARTWORK","GameFontNormalSmall");label:SetPoint("CENTER",0,0);label:SetText("INK");label:SetTextColor(.90,.73,.48)
+ local font=label:GetFont();if font then label:SetFont(font,10,"OUTLINE")end
+ b:SetHighlightTexture("Interface\\Minimap\\UI-Minimap-ZoomButton-Highlight")
+ local function place(angle)
+  local rx=Minimap:GetWidth()/2+4;local ry=Minimap:GetHeight()/2+4
+  b:ClearAllPoints();b:SetPoint("CENTER",Minimap,"CENTER",math.cos(angle)*rx,math.sin(angle)*ry)
+ end
+ place(tonumber(settings().minimapAngle) or 2.4)
+ b:SetScript("OnClick",function()if box and box:IsShown() then box:Hide()else show()end end)
+ b:SetScript("OnDragStart",function(self)
+  self:SetScript("OnUpdate",function()
+   local x,y=GetCursorPosition();local scale=Minimap:GetEffectiveScale();local cx,cy=Minimap:GetCenter();if not cx or not cy then return end
+   local angle=math.atan2(y/scale-cy,x/scale-cx);settings().minimapAngle=angle;place(angle)
+  end)
+ end)
+ b:SetScript("OnDragStop",function(self)self:SetScript("OnUpdate",nil)end)
+ b:SetScript("OnEnter",function(self)GameTooltip:SetOwner(self,"ANCHOR_LEFT");GameTooltip:AddLine("INKA.GG",.90,.73,.48);GameTooltip:AddLine("ЛКМ: открыть экспорт персонажа",1,1,1);GameTooltip:AddLine("ПКМ + перетаскивание: переместить",.7,.7,.7);GameTooltip:Show()end)
+ b:SetScript("OnLeave",function()GameTooltip:Hide()end)
+ minimapButton=b
 end
 local function postpone(seconds)
  local state=settings()
@@ -332,19 +365,15 @@ local function createReminder()
  r:SetBackdrop({bgFile="Interface\\Buttons\\WHITE8X8",edgeFile="Interface\\Buttons\\WHITE8X8",edgeSize=1})
  r:SetBackdropColor(.045,.075,.065,.98);r:SetBackdropBorderColor(.36,.67,.54,1)
  local accent=r:CreateTexture(nil,"ARTWORK");accent:SetColorTexture(.36,.67,.54,1);accent:SetPoint("TOPLEFT");accent:SetPoint("TOPRIGHT");accent:SetHeight(3)
- local title=r:CreateFontString(nil,"OVERLAY","GameFontNormalLarge");title:SetPoint("TOPLEFT",16,-16);title:SetText("INKA  |  Синхронизация")
- local text=r:CreateFontString(nil,"OVERLAY","GameFontHighlight");text:SetPoint("TOPLEFT",16,-44);text:SetPoint("TOPRIGHT",-16,-44);text:SetJustifyH("LEFT");text:SetText("Прошло 3 часа. Обнови данные персонажа на сайте. Интерфейс игры будет перезагружен.")
- local sync=CreateFrame("Button",nil,r,"UIPanelButtonTemplate");sync:SetSize(190,28);sync:SetPoint("BOTTOMLEFT",14,15);sync:SetText("Синхронизировать")
+ local title=r:CreateFontString(nil,"OVERLAY","GameFontNormalLarge");title:SetPoint("TOPLEFT",16,-16);title:SetText("INKA.GG  |  Обновление персонажа")
+ local text=r:CreateFontString(nil,"OVERLAY","GameFontHighlight");text:SetPoint("TOPLEFT",16,-44);text:SetPoint("TOPRIGHT",-16,-44);text:SetJustifyH("LEFT");text:SetText("Прошло 3 часа. Открой код персонажа и скопируй его на сайт.")
+ local sync=CreateFrame("Button",nil,r,"UIPanelButtonTemplate");sync:SetSize(190,28);sync:SetPoint("BOTTOMLEFT",14,15);sync:SetText("Открыть код")
  local later=CreateFrame("Button",nil,r,"UIPanelButtonTemplate");later:SetSize(135,28);later:SetPoint("LEFT",sync,"RIGHT",6,0);later:SetText("Через 15 мин.")
  later:SetScript("OnClick",function()postpone(SNOOZE)end)
  local close=CreateFrame("Button",nil,r,"UIPanelCloseButton");close:SetPoint("TOPRIGHT",0,0);close:SetScript("OnClick",function()postpone(SNOOZE)end)
  sync:SetScript("OnClick",function()
   if safe(InCombatLockdown) or not isTarget() then r:Hide();return end
-  local ok,raw=pcall(collect)
-  if not ok or not raw then text:SetText("Не удалось получить данные. Попробуй после боя.");return end
-  local state=settings();state.nextDue=clock()+PERIOD;state.lastSaved=clock()
-  r:Hide()
-  if ReloadUI then ReloadUI() else text:SetText("Введи /reload для сохранения данных.");r:Show() end
+  if show() then local state=settings();state.nextDue=clock()+PERIOD;r:Hide() end
  end)
  r:Hide();reminder=r;return r
 end
@@ -366,6 +395,7 @@ SlashCmdList.INKAREMINDER=function()
 end
 
 f:SetScript("OnEvent",function(_,event,...)
+ if event=="PLAYER_LOGIN" or event=="PLAYER_ENTERING_WORLD" then pcall(createMinimapButton) end
  if event=="PVP_MATCH_COMPLETE" then pcall(rememberMatch,...);matchRep=nil
  elseif event=="PVP_MATCH_ACTIVE" then pcall(beginMatchRep)
  elseif event=="QUEST_TURNED_IN" and matchRep then matchRep.questTurnedIn=true
