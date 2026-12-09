@@ -1,0 +1,40 @@
+name: Build INKA Windows helper
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'addon/inka-sync-app.py'
+      - '.github/workflows/windows-helper.yml'
+permissions:
+  contents: write
+concurrency:
+  group: inka-windows-helper
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build portable EXE
+        shell: pwsh
+        run: |
+          python -m pip install pyinstaller==6.12.0 keyring==25.6.0
+          python -m py_compile addon/inka-sync-app.py
+          python -m PyInstaller --clean --noconfirm --onefile --windowed --name INKA-Sync --collect-all keyring addon/inka-sync-app.py
+          if (!(Test-Path dist/INKA-Sync.exe)) { throw "EXE not built" }
+      - name: Publish stable download
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view sync-helper *> $null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create sync-helper dist/INKA-Sync.exe --title "INKA Sync for Windows" --notes "Portable Windows x64 helper. No Python or GitHub CLI installation required." --target main
+          } else {
+            gh release upload sync-helper dist/INKA-Sync.exe --clobber
+          }
+          if ($LASTEXITCODE -ne 0) { throw "Release upload failed" }
