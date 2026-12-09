@@ -452,7 +452,17 @@
       "ilvl": 60,
       "checkedAt": "2026-12-08T22:06:54+00:00",
       "nameRuFallback": "Первоклассный атласный клобук",
-      "ruNameSource": "ForeverCraft"
+      "ruNameSource": "ForeverCraft",
+      "statsKnown": {
+        "armor": 69,
+        "sta": 25,
+        "int": 15,
+        "sp": 11,
+        "heal": 11
+      },
+      "statsComplete": true,
+      "statsSource": "https://zephras.com/forever/enUS/item/272562/",
+      "statsVerifiedAt": "2026-12-09"
     },
     "272563": {
       "id": 272563,
@@ -610,10 +620,14 @@
         "sta": 34,
         "int": 17,
         "sp": 19,
-        "crit": 0.5
+        "crit": 0.5,
+        "shadow": 0,
+        "spirit": 0,
+        "mp5": 0
       },
-      "statsSource": "https://azerothcompass.com/en/wow-forever/pvp-gear-level-50/",
-      "effectRu": ""
+      "statsSource": "https://www.forevertavern.net/items/armor/cloth/head/272575-premier-warlords-satin-cowl",
+      "effectRu": "",
+      "statsVerifiedAt": "2026-12-09"
     },
     "272576": {
       "id": 272576,
