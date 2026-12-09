@@ -54,12 +54,14 @@ jobs:
               echo 'enabled=true' >> "$GITHUB_OUTPUT"
             else
               echo 'enabled=false' >> "$GITHUB_OUTPUT"
-              echo '::warning::Select GitHub Actions in Settings > Pages > Source.'
+              echo '::error::Select GitHub Actions in Settings > Pages > Source. Deployment was not performed.'
+              exit 1
             fi
           else
             if grep -q 'HTTP 404' <<< "$site"; then
               echo 'enabled=false' >> "$GITHUB_OUTPUT"
-              echo '::warning::GitHub Pages is not enabled. Data refresh is preserved; enable Pages in repository settings.'
+              echo '::error::GitHub Pages is not enabled. Deployment was not performed.'
+              exit 1
             else
               echo '::error::Failed to query Pages settings.'
               exit 1
