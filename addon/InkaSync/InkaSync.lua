@@ -90,7 +90,7 @@ local function collectAppearance()
     row.appearanceItemID=n(safe(C_Transmog.GetItemIDForSource,row.sourceID))
     if not row.appearanceItemID then local q=safe(C_TransmogCollection and C_TransmogCollection.GetSourceInfo,row.sourceID);if type(q)=="table" then row.appearanceItemID=n(q.itemID) end end
     row.resolved=row.appearanceItemID~=nil and row.appearanceItemID>0
-   elseif row.sourceID==0 and not outfitID then
+   elseif row.sourceID==0 and (not outfitID or outfitID==0) then
     row.appearanceItemID=item;row.resolved=true
    end
   end
