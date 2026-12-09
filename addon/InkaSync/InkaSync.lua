@@ -116,6 +116,39 @@ end
 -- Per-match observations; no guessing past history from lifetime HK.
 local BG_NAMES={["Arathi Basin"]="ab",["Низина Арати"]="ab",["Warsong Gulch"]="wsg",["Ущелье Песни Войны"]="wsg",["Alterac Valley"]="av",["Альтеракская долина"]="av",["Darkspear Islands"]="di",["Острова Черного Копья"]="di",["Острова Чёрного Копья"]="di"}
 local matchSaved=false
+local matchRep
+local function activeBattleground()
+ local name,kind=safe(GetInstanceInfo)
+ if kind=="pvp" then return BG_NAMES[str(name) or ""] end
+end
+local function matchFactionStanding(bg)
+ local id=factions[bg]
+ local x=id and safe(C_Reputation and C_Reputation.GetFactionDataByID,id)
+ if type(x)~="table" then return end
+ local value,standing=n(x.currentStanding),n(x.reaction)
+ -- A capped sample would understate the rate, including if this match reached the cap.
+ if value==nil or value%1~=0 or standing==nil or standing<1 or standing>=8 then return end
+ return value
+end
+local function beginMatchRep()
+ if not isTarget() or matchSaved or matchRep then return end
+ local bg=activeBattleground()
+ if not bg then return end
+ local value=matchFactionStanding(bg)
+ local started=n(safe(GetTime))
+ if value==nil or started==nil then return end
+ matchRep={bg=bg,value=value,started=started}
+end
+local function gainedMatchReputation(bg,seconds)
+ local baseline=matchRep
+ matchRep=nil
+ if not baseline or baseline.bg~=bg or baseline.questTurnedIn then return nil end
+ local now=n(safe(GetTime))
+ -- Reject backfills/reloads: only comparable full matches count toward the time estimate.
+ if not now or now-baseline.started+15<seconds then return nil end
+ local value=matchFactionStanding(bg)
+ if value~=nil and value>=baseline.value then return value-baseline.value end
+end
 local function rememberMatch(winner,duration)
  if not isTarget() or matchSaved then return end
  local name,kind=safe(GetInstanceInfo)
@@ -129,6 +162,7 @@ local function rememberMatch(winner,duration)
  local faction=type(score)=="table" and n(score.faction) or nil
  local w=n(winner)
  local result={bg=bg,seconds=seconds,level=n(safe(UnitLevel,"player")),honor=honor,timestamp=n(safe(GetServerTime)) or time()}
+ result.repGained=gainedMatchReputation(bg,seconds)
  if (w==0 or w==1) and (faction==0 or faction==1) then result.win=w==faction end
  if type(InkaBGHistory)~="table" then InkaBGHistory={} end
  InkaBGHistory[#InkaBGHistory+1]=result
@@ -280,12 +314,14 @@ SlashCmdList.INKAREMINDER=function()
 end
 
 f:SetScript("OnEvent",function(_,event,...)
- if event=="PVP_MATCH_COMPLETE" then pcall(rememberMatch,...)
- elseif event=="PLAYER_ENTERING_WORLD" then matchSaved=false end
+ if event=="PVP_MATCH_COMPLETE" then pcall(rememberMatch,...);matchRep=nil
+ elseif event=="PVP_MATCH_ACTIVE" then pcall(beginMatchRep)
+ elseif event=="QUEST_TURNED_IN" and matchRep then matchRep.questTurnedIn=true
+ elseif event=="PLAYER_ENTERING_WORLD" then matchSaved=false;matchRep=nil end
  if event=="BANKFRAME_OPENED" then bankOpen=true elseif event=="BANKFRAME_CLOSED" then bankOpen=false end
  if event=="PLAYER_LOGOUT" then local ok,raw=pcall(collect);if ok and raw then local state=settings();state.lastSaved=clock();state.nextDue=clock()+PERIOD end else
   if C_Timer then C_Timer.After(2,function()pcall(collect);pcall(checkReminder)end) end
  end
 end)
-for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_ENTERING_WORLD","PLAYER_REGEN_DISABLED","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED","TRANSMOGRIFY_SUCCESS","TRANSMOGRIFY_UPDATE","TRANSMOGRIFY_ITEM_UPDATE","PVP_MATCH_COMPLETE","TRANSMOG_DISPLAYED_OUTFIT_CHANGED"}) do pcall(f.RegisterEvent,f,e) end
+for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_ENTERING_WORLD","PLAYER_REGEN_DISABLED","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED","TRANSMOGRIFY_SUCCESS","TRANSMOGRIFY_UPDATE","TRANSMOGRIFY_ITEM_UPDATE","PVP_MATCH_ACTIVE","PVP_MATCH_COMPLETE","QUEST_TURNED_IN","TRANSMOG_DISPLAYED_OUTFIT_CHANGED"}) do pcall(f.RegisterEvent,f,e) end
 if C_Timer then C_Timer.NewTicker(60,function()pcall(collect);pcall(checkReminder)end) end
