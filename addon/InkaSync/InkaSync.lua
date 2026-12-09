@@ -66,34 +66,75 @@ local function collectAppearance()
  local sex=n(safe(UnitSex,"player"))
  local result={race=n(race),sex=sex==3 and 1 or sex==2 and 0 or nil,slots={},choices={}}
  local complete=true
+ local descriptors={[1]="HEADSLOT",[3]="SHOULDERSLOT",[4]="SHIRTSLOT",[5]="CHESTSLOT",[6]="WAISTSLOT",[7]="LEGSSLOT",[8]="FEETSLOT",[9]="WRISTSLOT",[10]="HANDSSLOT",[15]="BACKSLOT",[16]="MAINHANDSLOT",[17]="SECONDARYHANDSLOT",[18]="RANGEDSLOT",[19]="TABARDSLOT"}
+ local appearanceType=Enum and Enum.TransmogType and Enum.TransmogType.Appearance
+ local none=Enum and Enum.TransmogModification and Enum.TransmogModification.None
+ local outfitID=n(safe(C_TransmogOutfitInfo and C_TransmogOutfitInfo.GetActiveOutfitID))
+ result.outfitID=outfitID
  for _,slot in ipairs(visibleSlots) do
   local item=n(safe(GetInventoryItemID,"player",slot))
-  local loc=safe(TransmogUtil and TransmogUtil.GetTransmogLocation,slot,0,0) or safe(TransmogUtil and TransmogUtil.CreateTransmogLocation,slot,0,0)
+  local loc=safe(TransmogUtil and TransmogUtil.CreateTransmogLocation,descriptors[slot],appearanceType or 0,none or 0)
   local v=loc and safe(C_Transmog and C_Transmog.GetSlotVisualInfo,loc)
-  local row={slot=slot,itemID=item}
+  local row={slot=slot,itemID=item,resolved=false}
   if type(v)=="table" then
    row.sourceID=n(v.appliedSourceID)
    row.visualID=n(v.appliedVisualID)
    row.baseSourceID=n(v.baseSourceID)
    row.hidden=valid(v.isHideVisual) and v.isHideVisual==true or false
-   row.resolved=true
-   if row.sourceID and row.sourceID>0 then
-    row.appearanceItemID=n(safe(C_Transmog.GetItemIDForSource,row.sourceID)) or n(safe(C_TransmogCollection and C_TransmogCollection.GetSourceItemID,row.sourceID))
-    if not row.appearanceItemID and not row.hidden then row.resolved=false end
-   else
-    row.appearanceItemID=item
+   if loc and C_Transmog and C_Transmog.GetSlotInfo then
+    local ok,_,_,_,_,_,_,hide=pcall(C_Transmog.GetSlotInfo,loc)
+    if ok and valid(hide) and type(hide)=="boolean" then row.hidden=hide end
    end
-  else
-   row.resolved=false
+   if row.hidden then row.resolved=true
+   elseif row.sourceID and row.sourceID>0 then
+    row.appearanceItemID=n(safe(C_Transmog.GetItemIDForSource,row.sourceID))
+    if not row.appearanceItemID then local q=safe(C_TransmogCollection and C_TransmogCollection.GetSourceInfo,row.sourceID);if type(q)=="table" then row.appearanceItemID=n(q.itemID) end end
+    row.resolved=row.appearanceItemID~=nil and row.appearanceItemID>0
+   elseif row.sourceID==0 and not outfitID then
+    row.appearanceItemID=item;row.resolved=true
+   end
+  end
+  -- Current item transmog is a fallback if the slot-based API did not return a usable source.
+  if not row.resolved and item then
+   local iloc=safe(ItemLocation and ItemLocation.CreateFromEquipmentSlot,ItemLocation,slot)
+   local info=iloc and safe(C_Item and C_Item.GetCurrentItemTransmogInfo,iloc)
+   if type(info)=="table" then
+    local src=n(info.appearanceID)
+    if src and src>0 then
+     row.sourceID=src
+     row.appearanceItemID=n(safe(C_Transmog and C_Transmog.GetItemIDForSource,src))
+     row.resolved=row.appearanceItemID~=nil and row.appearanceItemID>0
+    end
+   end
   end
   if not row.resolved and item then complete=false end
   result.slots[#result.slots+1]=row
  end
  result.complete=complete
- -- Exact face/hair choices are not available in a normal gameplay export.
  return result
 end
-
+-- Per-match observations; no guessing past history from lifetime HK.
+local BG_NAMES={["Arathi Basin"]="ab",["Низина Арати"]="ab",["Warsong Gulch"]="wsg",["Ущелье Песни Войны"]="wsg",["Alterac Valley"]="av",["Альтеракская долина"]="av",["Darkspear Islands"]="di",["Острова Черного Копья"]="di",["Острова Чёрного Копья"]="di"}
+local matchSaved=false
+local function rememberMatch(winner,duration)
+ if not isTarget() or matchSaved then return end
+ local name,kind=safe(GetInstanceInfo)
+ local bg=BG_NAMES[str(name) or ""]
+ if not bg or kind~="pvp" then return end
+ local seconds=n(duration) or n(safe(C_PvP and C_PvP.GetActiveMatchDuration))
+ if not seconds or seconds<60 or seconds>10800 then return end
+ local guid=str(safe(UnitGUID,"player"))
+ local score=guid and safe(C_PvP and C_PvP.GetScoreInfoByPlayerGuid,guid)
+ local honor=type(score)=="table" and n(score.honorGained) or nil
+ local faction=type(score)=="table" and n(score.faction) or nil
+ local w=n(winner)
+ local result={bg=bg,seconds=seconds,level=n(safe(UnitLevel,"player")),honor=honor,timestamp=n(safe(GetServerTime)) or time()}
+ if (w==0 or w==1) and (faction==0 or faction==1) then result.win=w==faction end
+ if type(InkaBGHistory)~="table" then InkaBGHistory={} end
+ InkaBGHistory[#InkaBGHistory+1]=result
+ while #InkaBGHistory>200 do table.remove(InkaBGHistory,1) end
+ matchSaved=true
+end
 local function collect()
  if safe(InCombatLockdown) or not isTarget() then return end
  local d={schema=1,name="Пивная Фея",timestamp=n(safe(GetServerTime)) or time(),level=n(safe(UnitLevel,"player")),wallet={},rep={},gear={},talents={},stats={},bags={}}
@@ -101,6 +142,7 @@ local function collect()
  d.money=n(safe(GetMoney))
  d.locale=str(safe(GetLocale))
  d.appearance=collectAppearance()
+ d.bgHistory=InkaBGHistory
  d.wallet.honor,d.honorCap=currency(1792)
  d.rankPoints,d.rankPointsCap=currency(3468)
  -- Rank Points are not the PvP rank. Never infer one from the other.
@@ -237,11 +279,13 @@ SlashCmdList.INKAREMINDER=function()
  createReminder():Show()
 end
 
-f:SetScript("OnEvent",function(_,event)
+f:SetScript("OnEvent",function(_,event,...)
+ if event=="PVP_MATCH_COMPLETE" then pcall(rememberMatch,...)
+ elseif event=="PLAYER_ENTERING_WORLD" then matchSaved=false end
  if event=="BANKFRAME_OPENED" then bankOpen=true elseif event=="BANKFRAME_CLOSED" then bankOpen=false end
  if event=="PLAYER_LOGOUT" then local ok,raw=pcall(collect);if ok and raw then local state=settings();state.lastSaved=clock();state.nextDue=clock()+PERIOD end else
   if C_Timer then C_Timer.After(2,function()pcall(collect);pcall(checkReminder)end) end
  end
 end)
-for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_ENTERING_WORLD","PLAYER_REGEN_DISABLED","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED","TRANSMOGRIFY_SUCCESS","TRANSMOGRIFY_UPDATE","TRANSMOGRIFY_ITEM_UPDATE"}) do pcall(f.RegisterEvent,f,e) end
+for _,e in ipairs({"PLAYER_LOGIN","PLAYER_LOGOUT","PLAYER_ENTERING_WORLD","PLAYER_REGEN_DISABLED","PLAYER_REGEN_ENABLED","PLAYER_EQUIPMENT_CHANGED","BAG_UPDATE_DELAYED","CURRENCY_DISPLAY_UPDATE","UPDATE_FACTION","PLAYER_LEVEL_UP","TRAIT_CONFIG_UPDATED","BANKFRAME_OPENED","BANKFRAME_CLOSED","PLAYERBANKSLOTS_CHANGED","BANK_TABS_CHANGED","TRANSMOGRIFY_SUCCESS","TRANSMOGRIFY_UPDATE","TRANSMOGRIFY_ITEM_UPDATE","PVP_MATCH_COMPLETE","TRANSMOG_DISPLAYED_OUTFIT_CHANGED"}) do pcall(f.RegisterEvent,f,e) end
 if C_Timer then C_Timer.NewTicker(60,function()pcall(collect);pcall(checkReminder)end) end
