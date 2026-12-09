@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-09",
+  "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
+  "players": [
+    {
+      "rank": 1,
+      "name": "Taxxer Tithe",
+      "region": "US",
+      "kd": 71.89,
+      "split": "16/3/32",
+      "hk": 7548,
+      "deaths": 105,
+      "games": 150,
+      "win": 57,
+      "url": "https://www.aotc.gg/forever/character/us/taxxer-tithe"
+    },
+    {
+      "rank": 2,
+      "name": "Parallax Parralx",
+      "region": "EU",
+      "kd": 41.38,
+      "split": "16/3/32",
+      "hk": 6911,
+      "deaths": 167,
+      "games": 250,
+      "win": 88,
+      "url": "https://www.aotc.gg/forever/character/eu/parallax-parralx"
+    },
+    {
+      "rank": 3,
+      "name": "Tjukk Svurt",
+      "region": "EU",
+      "kd": 40.64,
+      "split": "14/3/34",
+      "hk": 7762,
+      "deaths": 191,
+      "games": 179,
+      "win": 64,
+      "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
+    },
+    {
+      "rank": 4,
+      "name": "Handi Boy",
+      "region": "US",
+      "kd": 35.81,
+      "split": "14/3/34",
+      "hk": 6087,
+      "deaths": 170,
+      "games": 96,
+      "win": 66,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
+    },
+    {
+      "rank": 5,
+      "name": "Defianced Abrahadabra",
+      "region": "US",
+      "kd": 35.39,
+      "split": "14/3/34",
+      "hk": 7857,
+      "deaths": 222,
+      "games": 142,
+      "win": 75,
+      "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
+    },
+    {
+      "rank": 6,
+      "name": "Emx Dotsu",
+      "region": "EU",
+      "kd": 33.11,
+      "split": "14/3/34",
+      "hk": 5264,
+      "deaths": 159,
+      "games": 111,
+      "win": 73,
+      "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
+    },
+    {
+      "rank": 7,
+      "name": "Devouring Pain",
+      "region": "EU",
+      "kd": 31.78,
+      "split": "17/3/31",
+      "hk": 3305,
+      "deaths": 104,
+      "games": 59,
+      "win": 69,
+      "url": "https://www.aotc.gg/forever/character/eu/devouring-pain"
+    },
+    {
+      "rank": 8,
+      "name": "조형기 운전교실",
+      "region": "KR",
+      "kd": 30.51,
+      "split": "17/3/31",
+      "hk": 4027,
+      "deaths": 132,
+      "games": 117,
+      "win": 60,
+      "url": "https://www.aotc.gg/forever/character/kr/%EC%A1%B0%ED%98%95%EA%B8%B0-%EC%9A%B4%EC%A0%84%EA%B5%90%EC%8B%A4"
+    },
+    {
+      "rank": 9,
+      "name": "Chosen Cnr",
+      "region": "US",
+      "kd": 30.45,
+      "split": "16/3/32",
+      "hk": 3136,
+      "deaths": 103,
+      "games": 66,
+      "win": 67,
+      "url": "https://www.aotc.gg/forever/character/us/chosen-cnr"
+    },
+    {
+      "rank": 10,
+      "name": "Miracle Rae",
+      "region": "US",
+      "kd": 30.05,
+      "split": "13/3/35",
+      "hk": 4387,
+      "deaths": 146,
+      "games": 101,
+      "win": 50,
+      "url": "https://www.aotc.gg/forever/character/us/miracle-rae"
+    }
+  ],
+  "splits": {
+    "13/3/35": 17,
+    "14/3/34": 17,
+    "17/3/31": 17,
+    "15/3/33": 9,
+    "18/0/33": 6,
+    "14/0/37": 5,
+    "16/3/32": 5,
+    "17/0/34": 4
+  },
+  "talents": {
+    "Silence": 95,
+    "Blackout": 66,
+    "Martyrdom": 51,
+    "Silent Resolve": 72,
+    "Twilight Focus": 73,
+    "Improved Mind Blast": 39,
+    "Mental Strength": 56,
+    "Dark Inspiration": 46
+  },
+  "baseline": {
+    "Blackout": 32,
+    "Improved Mind Blast": 71,
+    "Martyrdom": 21,
+    "Mental Strength": 83,
+    "Dark Inspiration": 72,
+    "Silence": 76,
+    "Silent Resolve": 57,
+    "Twilight Focus": 58
+  },
+  "fullRates": {
+    "Power in Light": 0,
+    "Wand Specialization": 2,
+    "Twin Disciplines": 100,
+    "Silent Resolve": 82,
+    "Holy Precision": 14,
+    "Mental Strength": 42,
+    "Martyrdom": 73,
+    "Mental Agility": 22,
+    "Inner Focus": 57,
+    "Improved Power Word: Shield": 43,
+    "Meditation": 87,
+    "Improved Inner Fire": 10,
+    "Improved Mana Burn": 6,
+    "Soul Warding": 15,
+    "Penance": 0,
+    "Renewed Hope": 0,
+    "Divine Aegis": 0,
+    "Power Infusion": 0,
+    "Twilight Focus": 71,
+    "Improved Renew": 0,
+    "Holy Specialization": 0,
+    "Spell Warding": 0,
+    "Divine Fury": 0,
+    "Holy Nova": 0,
+    "Blessed Recovery": 0,
+    "Inspiration": 0,
+    "Holy Reach": 0,
+    "Improved Healing": 0,
+    "Searing Light": 0,
+    "Holy Binding": 0,
+    "Litany of Light": 0,
+    "Spirit of Redemption": 0,
+    "Spiritual Guidance": 0,
+    "Spiritual Healing": 0,
+    "Prayer of Mending": 0,
+    "Shadow Focus": 96,
+    "Blackout": 90,
+    "Spirit Tap": 42,
+    "Improved Mind Blast": 36,
+    "Improved Shadow Word: Pain": 99,
+    "Shadow Reach": 100,
+    "Improved Psychic Scream": 65,
+    "Mind Flay": 100,
+    "Improved Mind Flay": 92,
+    "Dark Inspiration": 33,
+    "Vampiric Embrace": 100,
+    "Shadow Weaving": 99,
+    "Silence": 98,
+    "Devouring Contagion": 96,
+    "Early Demise": 33,
+    "Darkness": 100,
+    "Shadowform": 100
+  },
+  "fullSample": 165,
+  "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 71.89
+        },
+        {
+          "name": "Parallax Parralx",
+          "region": "EU",
+          "rank": 2,
+          "kd": 41.38
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 3,
+          "kd": 40.64
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 4,
+          "kd": 35.81
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 5,
+          "kd": 35.39
+        },
+        {
+          "name": "Emx Dotsu",
+          "region": "EU",
+          "rank": 6,
+          "kd": 33.11
+        },
+        {
+          "name": "Devouring Pain",
+          "region": "EU",
+          "rank": 7,
+          "kd": 31.78
+        },
+        {
+          "name": "조형기 운전교실",
+          "region": "KR",
+          "rank": 8,
+          "kd": 30.51
+        },
+        {
+          "name": "Chosen Cnr",
+          "region": "US",
+          "rank": 9,
+          "kd": 30.45
+        },
+        {
+          "name": "Miracle Rae",
+          "region": "US",
+          "rank": 10,
+          "kd": 30.05
+        }
+      ]
+    }
+  ],
+  "builds": {
+    "13/3/35": {
+      "points": [
+        [
+          0,
+          0,
+          5,
+          3,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          5,
+          5,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2,
+          0,
+          1,
+          3,
+          1,
+          2,
+          0,
+          5,
+          1
+        ]
+      ],
+      "verified": true
+    }
+  }
+}
