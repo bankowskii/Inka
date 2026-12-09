@@ -115,6 +115,17 @@ local function collectAppearance()
 end
 -- Per-match observations; no guessing past history from lifetime HK.
 local BG_NAMES={["Arathi Basin"]="ab",["Низина Арати"]="ab",["Warsong Gulch"]="wsg",["Ущелье Песни Войны"]="wsg",["Alterac Valley"]="av",["Альтеракская долина"]="av",["Darkspear Islands"]="di",["Острова Черного Копья"]="di",["Острова Чёрного Копья"]="di"}
+local function rankTotal()
+ local rank=n(safe(C_MajorFactions and C_MajorFactions.GetCurrentRenownLevel,2800))
+ if rank==nil then rank=n(safe(currency,3473)) end
+ local data=safe(C_MajorFactions and C_MajorFactions.GetMajorFactionData,2800)
+ local thresholds={[0]=0,750,1650,2700,3900,5250,6750,8400,10200,12150,14250,16600,19100,21750,24750}
+ if rank and thresholds[rank] and type(data)=="table" then
+  if rank==14 then return thresholds[rank] end
+  local p=n(data.renownReputationEarned)
+  if p and p>=0 and p<=thresholds[rank+1]-thresholds[rank] then return thresholds[rank]+p end
+ end
+end
 local matchSaved=false
 local matchRep
 local function activeBattleground()
@@ -137,7 +148,7 @@ local function beginMatchRep()
  local value=matchFactionStanding(bg)
  local started=n(safe(GetTime))
  if value==nil or started==nil then return end
- matchRep={bg=bg,value=value,started=started}
+ matchRep={bg=bg,value=value,started=started,rp=rankTotal()}
 end
 local function gainedMatchReputation(bg,seconds)
  local baseline=matchRep
@@ -160,8 +171,13 @@ local function rememberMatch(winner,duration)
  local score=guid and safe(C_PvP and C_PvP.GetScoreInfoByPlayerGuid,guid)
  local honor=type(score)=="table" and n(score.honorGained) or nil
  local faction=type(score)=="table" and n(score.faction) or nil
+ if faction==nil then local f=str(safe(UnitFactionGroup,"player"));if f=="Horde" then faction=0 elseif f=="Alliance" then faction=1 end end
+ if winner==nil then winner=safe(GetBattlefieldWinner) end
  local w=n(winner)
  local result={bg=bg,seconds=seconds,level=n(safe(UnitLevel,"player")),honor=honor,timestamp=n(safe(GetServerTime)) or time()}
+ local previousRP=matchRep and not matchRep.questTurnedIn and matchRep.rp
+ local nowRP=rankTotal()
+ if previousRP and nowRP and nowRP>=previousRP and nowRP>previousRP then result.rankGained=nowRP-previousRP end
  result.repGained=gainedMatchReputation(bg,seconds)
  if (w==0 or w==1) and (faction==0 or faction==1) then result.win=w==faction end
  if type(InkaBGHistory)~="table" then InkaBGHistory={} end
@@ -176,9 +192,20 @@ local function collect()
  d.money=n(safe(GetMoney))
  d.locale=str(safe(GetLocale))
  d.appearance=collectAppearance()
- d.bgHistory=InkaBGHistory
+ d.bgHistory=InkaBGHistory or {}
+ d.rankTotal=rankTotal()
  d.wallet.honor,d.honorCap=currency(1792)
  d.rankPoints,d.rankPointsCap=currency(3468)
+ local rank= n(safe(C_MajorFactions and C_MajorFactions.GetCurrentRenownLevel,2800))
+ if rank==nil then rank=n(safe(currency,3473)) end
+ if rank and rank>=0 and rank<=14 and rank%1==0 then d.rank=rank end
+ local renown=safe(C_MajorFactions and C_MajorFactions.GetMajorFactionData,2800)
+ if type(renown)=="table" then
+  d.rankProgress=n(renown.renownReputationEarned)
+  d.rankProgressMax=n(renown.renownLevelThreshold)
+ end
+ local rp=safe(C_CurrencyInfo and C_CurrencyInfo.GetCurrencyInfo,3468)
+ if type(rp)=="table" then d.rankPointsTotal=n(rp.totalEarned);d.rankPointsWeek=n(rp.quantityEarnedThisWeek) end
  -- Rank Points are not the PvP rank. Never infer one from the other.
  d.hk=n(safe(GetPVPLifetimeStats))
  for k,id in pairs(marks) do d.wallet[k]=n(safe(C_Item and C_Item.GetItemCount,id,false,false)) end
