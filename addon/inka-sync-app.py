@@ -30,13 +30,19 @@ def read_snapshot(wow):
     return max(snapshots,key=lambda d:d["timestamp"],default=None)
 def publish(d,token):
     old=request("addon-snapshot.json",token)
-    if decode(old).get("timestamp",0)>=d["timestamp"]: return
+    remote=decode(old)
+    if remote.get("timestamp",0)>=d["timestamp"] and remote.get("gear"):
+        return remote["timestamp"]
     research=decode(request("research.json",token))
     allowed={str(x[k]) for x in research.get("items",[]) for k in ("id","epicId") if x.get(k)}
     allowed.update(("20559","20560","20558","274895"))
     d=dict(d); d["bags"]={k:v for k,v in (d.get("bags") or {}).items() if k in allowed}
     if d.get("bank"): d["bank"]={**d["bank"],"items":{k:v for k,v in (d["bank"].get("items") or {}).items() if k in allowed}}
     request("addon-snapshot.json",token,{"message":"Sync Inka PvP character snapshot","sha":old["sha"],"content":base64.b64encode(json.dumps(d,ensure_ascii=False).encode()).decode()})
+    remote=decode(request("addon-snapshot.json",token))
+    if remote.get("timestamp",0)<d["timestamp"] or not remote.get("gear"):
+        raise RuntimeError("GitHub did not confirm the snapshot")
+    return remote["timestamp"]
 def credential():
     try: return keyring.get_password(SERVICE,REPO) or ""
     except Exception: return ""
@@ -157,13 +163,14 @@ class App:
             try:
                 d=read_snapshot(wow)
                 if not d: title,detail,color="Ожидает снимок","Зайди на Пивную Фею и введи /reload.",GOLD
-                elif d["timestamp"]<=last: title,detail,color="Синхронизация активна","Ожидаем следующий сохранённый снимок.",GREEN
                 else:
-                    publish(d,token);stamp=d["timestamp"];title,detail,color="Данные синхронизированы","Снимок персонажа доступен на сайте.",GREEN
+                    stamp=publish(d,token)
+                    title,detail,color="Снимок подтверждён GitHub","Данные сохранены в общем файле addon-snapshot.json. Доступны на всех устройствах.",GREEN
             except urllib.error.HTTPError as e:
-                title,detail,color="Ошибка GitHub","HTTP "+str(e.code)+". Проверь права токена и доступ к репозиторию.",RED
+                hints={401:"Токен недействителен или истёк.",403:"Нет права Contents: Read and write либо достигнут лимит GitHub.",404:"Репозиторий или файл недоступен этому токену.",409:"Конфликт версии файла. Повторим автоматически.",422:"GitHub отклонил запись."}
+                title,detail,color="Ошибка GitHub","HTTP "+str(e.code)+". "+hints.get(e.code,"Проверь подключение GitHub."),RED
             except Exception as e:
-                title,detail,color="Ошибка синхронизации",type(e).__name__+". Следующая проверка через минуту.",RED
+                title,detail,color="Ошибка синхронизации",type(e).__name__+". Запись не подтверждена. Следующая проверка через минуту.",RED
             self.results.put((gen,title,detail,color,stamp))
         threading.Thread(target=worker,daemon=True).start()
     def tick(self):
