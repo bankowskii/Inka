@@ -284,6 +284,23 @@ local function collect()
    end end
   end
  end
+ -- Legacy talent trees used by Classic/Forever clients.
+ if #d.talents==0 then
+  local tabs=n(safe(GetNumTalentTabs)) or 0
+  local complete=tabs>=3
+  local legacy={}
+  for tab=1,math.min(tabs,3) do
+   local count=n(safe(GetNumTalents,tab)) or 0
+   if count==0 then complete=false end
+   for idx=1,count do
+    local name,icon,tier,column,rank,maxRank=safe(GetTalentInfo,tab,idx)
+    if str(name) and n(rank) and n(tier) and n(column) then
+     legacy[#legacy+1]={name=name,rank=rank,tab=tab,tier=tier,column=column}
+    else complete=false end
+   end
+  end
+  if complete then d.talents=legacy;d.talentsComplete=true;d.talentAPI="legacy" end
+ else d.talentAPI="traits" end
  -- Inventory IDs and quantities only.
  d.bags=scanContainers({0,1,2,3,4,5}) or {}
  scanBank()
