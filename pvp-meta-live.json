@@ -40,18 +40,6 @@
     },
     {
       "rank": 4,
-      "name": "Handi Boy",
-      "region": "US",
-      "kd": 35.81,
-      "split": "14/3/34",
-      "hk": 6087,
-      "deaths": 170,
-      "games": 96,
-      "win": 66,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
-    },
-    {
-      "rank": 5,
       "name": "Defianced Abrahadabra",
       "region": "US",
       "kd": 35.39,
@@ -63,19 +51,43 @@
       "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
     },
     {
+      "rank": 5,
+      "name": "Handi Boy",
+      "region": "US",
+      "kd": 34.53,
+      "split": "14/3/34",
+      "hk": 6284,
+      "deaths": 182,
+      "games": 102,
+      "win": 67,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
+    },
+    {
       "rank": 6,
       "name": "Emx Dotsu",
       "region": "EU",
-      "kd": 33.11,
+      "kd": 32.96,
       "split": "14/3/34",
-      "hk": 5264,
-      "deaths": 159,
-      "games": 111,
-      "win": 73,
+      "hk": 5273,
+      "deaths": 160,
+      "games": 112,
+      "win": 72,
       "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
     },
     {
       "rank": 7,
+      "name": "Знобь Тлеющая",
+      "region": "EU",
+      "kd": 32.44,
+      "split": "17/3/31",
+      "hk": 3439,
+      "deaths": 106,
+      "games": 70,
+      "win": 70,
+      "url": "https://www.aotc.gg/forever/character/eu/%D0%B7%D0%BD%D0%BE%D0%B1%D1%8C-%D1%82%D0%BB%D0%B5%D1%8E%D1%89%D0%B0%D1%8F"
+    },
+    {
+      "rank": 8,
       "name": "Devouring Pain",
       "region": "EU",
       "kd": 31.78,
@@ -87,7 +99,19 @@
       "url": "https://www.aotc.gg/forever/character/eu/devouring-pain"
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "name": "Laced Xd",
+      "region": "EU",
+      "kd": 31.03,
+      "split": "17/0/34",
+      "hk": 6826,
+      "deaths": 220,
+      "games": 131,
+      "win": 69,
+      "url": "https://www.aotc.gg/forever/character/eu/laced-xd"
+    },
+    {
+      "rank": 10,
       "name": "조형기 운전교실",
       "region": "KR",
       "kd": 30.51,
@@ -97,51 +121,27 @@
       "games": 117,
       "win": 60,
       "url": "https://www.aotc.gg/forever/character/kr/%EC%A1%B0%ED%98%95%EA%B8%B0-%EC%9A%B4%EC%A0%84%EA%B5%90%EC%8B%A4"
-    },
-    {
-      "rank": 9,
-      "name": "Chosen Cnr",
-      "region": "US",
-      "kd": 30.45,
-      "split": "16/3/32",
-      "hk": 3136,
-      "deaths": 103,
-      "games": 66,
-      "win": 67,
-      "url": "https://www.aotc.gg/forever/character/us/chosen-cnr"
-    },
-    {
-      "rank": 10,
-      "name": "Miracle Rae",
-      "region": "US",
-      "kd": 30.05,
-      "split": "13/3/35",
-      "hk": 4387,
-      "deaths": 146,
-      "games": 101,
-      "win": 50,
-      "url": "https://www.aotc.gg/forever/character/us/miracle-rae"
     }
   ],
   "splits": {
-    "13/3/35": 17,
-    "14/3/34": 17,
+    "14/3/34": 19,
     "17/3/31": 17,
+    "13/3/35": 16,
     "15/3/33": 9,
-    "18/0/33": 6,
-    "14/0/37": 5,
-    "16/3/32": 5,
-    "17/0/34": 4
+    "18/0/33": 7,
+    "14/0/37": 6,
+    "16/3/32": 4,
+    "13/0/38": 3
   },
   "talents": {
+    "Blackout": 65,
+    "Improved Mind Blast": 41,
+    "Martyrdom": 50,
+    "Mental Strength": 59,
+    "Dark Inspiration": 50,
+    "Inner Focus": 57,
     "Silence": 95,
-    "Blackout": 66,
-    "Martyrdom": 51,
-    "Silent Resolve": 72,
-    "Twilight Focus": 73,
-    "Improved Mind Blast": 39,
-    "Mental Strength": 56,
-    "Dark Inspiration": 46
+    "Twilight Focus": 72
   },
   "baseline": {
     "Blackout": 32,
@@ -149,30 +149,30 @@
     "Martyrdom": 21,
     "Mental Strength": 83,
     "Dark Inspiration": 72,
+    "Inner Focus": 37,
     "Silence": 76,
-    "Silent Resolve": 57,
     "Twilight Focus": 58
   },
   "fullRates": {
     "Power in Light": 0,
-    "Wand Specialization": 2,
+    "Wand Specialization": 4,
     "Twin Disciplines": 100,
-    "Silent Resolve": 82,
-    "Holy Precision": 14,
-    "Mental Strength": 42,
-    "Martyrdom": 73,
-    "Mental Agility": 22,
-    "Inner Focus": 57,
-    "Improved Power Word: Shield": 43,
+    "Silent Resolve": 81,
+    "Holy Precision": 13,
+    "Mental Strength": 45,
+    "Martyrdom": 72,
+    "Mental Agility": 25,
+    "Inner Focus": 60,
+    "Improved Power Word: Shield": 41,
     "Meditation": 87,
-    "Improved Inner Fire": 10,
-    "Improved Mana Burn": 6,
-    "Soul Warding": 15,
+    "Improved Inner Fire": 12,
+    "Improved Mana Burn": 5,
+    "Soul Warding": 13,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 71,
+    "Twilight Focus": 68,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -191,19 +191,19 @@
     "Prayer of Mending": 0,
     "Shadow Focus": 96,
     "Blackout": 90,
-    "Spirit Tap": 42,
+    "Spirit Tap": 43,
     "Improved Mind Blast": 36,
     "Improved Shadow Word: Pain": 99,
     "Shadow Reach": 100,
-    "Improved Psychic Scream": 65,
+    "Improved Psychic Scream": 63,
     "Mind Flay": 100,
-    "Improved Mind Flay": 92,
+    "Improved Mind Flay": 91,
     "Dark Inspiration": 33,
     "Vampiric Embrace": 100,
     "Shadow Weaving": 99,
-    "Silence": 98,
+    "Silence": 99,
     "Devouring Contagion": 96,
-    "Early Demise": 33,
+    "Early Demise": 35,
     "Darkness": 100,
     "Shadowform": 100
   },
@@ -232,46 +232,46 @@
           "kd": 40.64
         },
         {
-          "name": "Handi Boy",
-          "region": "US",
-          "rank": 4,
-          "kd": 35.81
-        },
-        {
           "name": "Defianced Abrahadabra",
           "region": "US",
-          "rank": 5,
+          "rank": 4,
           "kd": 35.39
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 5,
+          "kd": 34.53
         },
         {
           "name": "Emx Dotsu",
           "region": "EU",
           "rank": 6,
-          "kd": 33.11
+          "kd": 32.96
+        },
+        {
+          "name": "Знобь Тлеющая",
+          "region": "EU",
+          "rank": 7,
+          "kd": 32.44
         },
         {
           "name": "Devouring Pain",
           "region": "EU",
-          "rank": 7,
+          "rank": 8,
           "kd": 31.78
+        },
+        {
+          "name": "Laced Xd",
+          "region": "EU",
+          "rank": 9,
+          "kd": 31.03
         },
         {
           "name": "조형기 운전교실",
           "region": "KR",
-          "rank": 8,
-          "kd": 30.51
-        },
-        {
-          "name": "Chosen Cnr",
-          "region": "US",
-          "rank": 9,
-          "kd": 30.45
-        },
-        {
-          "name": "Miracle Rae",
-          "region": "US",
           "rank": 10,
-          "kd": 30.05
+          "kd": 30.51
         }
       ]
     }
