@@ -366,7 +366,18 @@
     "22234": {
       "id": 22234,
       "nameRuFallback": "Мантия утраченной надежды",
-      "ruNameSource": "editorial-translation"
+      "ruNameSource": "editorial-translation",
+      "statsKnown": {
+        "armor": 57,
+        "sta": 5,
+        "int": 11,
+        "sp": 9,
+        "heal": 26,
+        "mp5": 4
+      },
+      "statsComplete": true,
+      "statsSource": "https://www.wowhead.com/forever/item=22234",
+      "statsVerifiedAt": "2026-12-09"
     },
     "272068": {
       "id": 272068,
@@ -453,7 +464,17 @@
       "ilvl": 60,
       "checkedAt": "2026-12-08T22:06:55+00:00",
       "nameRuFallback": "Первоклассные атласные наплечники",
-      "ruNameSource": "editorial-translation"
+      "ruNameSource": "editorial-translation",
+      "statsKnown": {
+        "armor": 64,
+        "sta": 19,
+        "int": 12,
+        "sp": 11,
+        "heal": 11
+      },
+      "statsComplete": true,
+      "statsSource": "https://www.wowhead.com/forever/item=272565",
+      "statsVerifiedAt": "2026-12-09"
     },
     "272566": {
       "id": 272566,
@@ -480,7 +501,17 @@
       "ilvl": 60,
       "checkedAt": "2026-12-08T22:06:55+00:00",
       "nameRuFallback": "Первоклассные атласные сапоги",
-      "ruNameSource": "ForeverCraft"
+      "ruNameSource": "ForeverCraft",
+      "statsKnown": {
+        "armor": 59,
+        "sta": 18,
+        "int": 11,
+        "sp": 14,
+        "heal": 14
+      },
+      "statsComplete": true,
+      "statsSource": "https://www.wowhead.com/forever/item=272568",
+      "statsVerifiedAt": "2026-12-09"
     },
     "272569": {
       "id": 272569,
