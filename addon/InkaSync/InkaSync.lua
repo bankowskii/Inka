@@ -197,10 +197,18 @@ local function collect()
   local equipLoc=nil
   if C_Item and C_Item.GetItemInfoInstant then local ok,_,_,_,loc=pcall(C_Item.GetItemInfoInstant,id); if ok then equipLoc=str(loc) end end
   local detail={}
-  local stats=safe(C_Item and C_Item.GetItemStats,link or id)
-  if type(stats)=="table" then for k,v in pairs(stats) do if n(v) then detail[#detail+1]=tostring(v).." "..tostring(_G[k] or k) end end end
+  local stats=safe(C_Item and C_Item.GetItemStats,id) or safe(GetItemStats,id)
+  local rawStats={}
+  if type(stats)=="table" then
+   for k,v in pairs(stats) do
+    if type(k)=="string" and n(v) then
+     rawStats[k]=v
+     detail[#detail+1]=tostring(v).." "..tostring(_G[k] or k)
+    end
+   end
+  end
   table.sort(detail)
-  d.gear[#d.gear+1]={id=id,slot=label,name=nm or (link and link:match("%[(.-)%]")) or tostring(id),ilvl=ilvl,quality=quality,iconFileID=icon,equipLoc=equipLoc,detail=table.concat(detail," · ")}
+  d.gear[#d.gear+1]={id=id,slot=label,name=nm or (link and link:match("%[(.-)%]")) or tostring(id),ilvl=ilvl,quality=quality,iconFileID=icon,equipLoc=equipLoc,detail=table.concat(detail," · "),itemStatsRaw=rawStats,itemStatsComplete=type(stats)=="table" and next(rawStats)~=nil}
  end
  for i=1,18 do if slots[i] then gearInfo(i,slots[i]) end end
  local _,equipped=safe(GetAverageItemLevel);d.ilvl=n(equipped)
