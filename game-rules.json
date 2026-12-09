@@ -271,6 +271,21 @@
       "nameRuFallback": "Поножи Камнеткача",
       "ruNameSource": "editorial-translation"
     },
+    "9470": {
+      "id": 9470,
+      "name": "Bad Mojo Mask",
+      "requiredLevel": 44,
+      "ilvl": 49,
+      "quality": 3,
+      "statsKnown": {
+        "armor": 57,
+        "int": 21,
+        "shadow": 20
+      },
+      "statsComplete": true,
+      "statsSource": "https://www.forever-xp.com/items/9470/",
+      "statsVerifiedAt": "2026-12-09"
+    },
     "9623": {
       "id": 9623,
       "nameRuFallback": "Одеяния Сивинада",
