@@ -460,7 +460,7 @@ const STAT_RX={sta:'Sta|Stamina|выносливости|выносливост�
 const blueSetIds=[272562,272563,272564,272565,272568,272569],epicSetIds=[272570,272572,272574,272575,272576,272577];
 const STAT_KEYS={ITEM_MOD_STAMINA_SHORT:'sta',ITEM_MOD_INTELLECT_SHORT:'int',ITEM_MOD_SPIRIT_SHORT:'spirit',ITEM_MOD_AGILITY_SHORT:'agi',ITEM_MOD_STRENGTH_SHORT:'str',ITEM_MOD_SPELL_POWER_SHORT:'sp',ITEM_MOD_SPELL_DAMAGE_DONE_SHORT:'sp',ITEM_MOD_SPELL_HEALING_DONE_SHORT:'heal',ITEM_MOD_MANA_REGENERATION_SHORT:'mp5',ITEM_MOD_SPELL_PENETRATION_SHORT:'pierce',ITEM_MOD_CRIT_SPELL_RATING_SHORT:'crit',RESISTANCE0_NAME:'armor',ITEM_MOD_ARMOR_SHORT:'armor',RESISTANCE3_NAME:'nature'};
 function parseInkaStats(value,tooltip=false){
- const out={},text=String(value||'').replace(/\u00a0/g,' ').replace(/ё/g,'е');
+ const out={},text=String(value||'').replace(/\u00a0/g,' ').replace(/ё/g,'е').replace(/\+\s*к\s+/gi,'к ').replace(/%[+]?\d*\.?\d*[dsf]/g,'').replace(/\+\s*\+/g,'+');
  const lines=text.split(/\n|·/).map(x=>x.trim()).filter(Boolean);
  for(const line of lines){
   if(tooltip&&/^(?:\(\d+\)|set:|bonus|комплект|бонус|\d+\s*(?:pieces|предмет))/i.test(line))break;
