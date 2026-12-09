@@ -1,18 +1,6 @@
-name: Manual Inka refresh
+name: Manual Inka refresh and publish
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'index.html'
-      - 'research.json'
-      - 'game-rules.json'
-      - 'build_game_db.py'
-      - 'items.json'
-      - 'armory.json'
-      - 'addon/InkaSync/**'
-      - 'addon/build_zip.py'
-      - '.github/workflows/pages.yml'
 permissions:
   contents: write
   pages: write
