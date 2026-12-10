@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
       "name": "Taxxer Tithe",
       "region": "US",
-      "kd": 71.89,
+      "kd": 72.19,
       "split": "16/3/32",
-      "hk": 7548,
-      "deaths": 105,
-      "games": 150,
+      "hk": 8085,
+      "deaths": 112,
+      "games": 163,
       "win": 57,
       "url": "https://www.aotc.gg/forever/character/us/taxxer-tithe"
     },
@@ -54,16 +54,28 @@
       "rank": 5,
       "name": "Handi Boy",
       "region": "US",
-      "kd": 34.53,
+      "kd": 35.27,
       "split": "14/3/34",
-      "hk": 6284,
+      "hk": 6420,
       "deaths": 182,
-      "games": 102,
-      "win": 67,
+      "games": 105,
+      "win": 68,
       "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
       "rank": 6,
+      "name": "Hundo Himself",
+      "region": "US",
+      "kd": 34.69,
+      "split": "19/0/32",
+      "hk": 4302,
+      "deaths": 124,
+      "games": 66,
+      "win": 61,
+      "url": "https://www.aotc.gg/forever/character/us/hundo-himself"
+    },
+    {
+      "rank": 7,
       "name": "Emx Dotsu",
       "region": "EU",
       "kd": 32.96,
@@ -73,18 +85,6 @@
       "games": 112,
       "win": 72,
       "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
-    },
-    {
-      "rank": 7,
-      "name": "Знобь Тлеющая",
-      "region": "EU",
-      "kd": 32.44,
-      "split": "17/3/31",
-      "hk": 3439,
-      "deaths": 106,
-      "games": 70,
-      "win": 70,
-      "url": "https://www.aotc.gg/forever/character/eu/%D0%B7%D0%BD%D0%BE%D0%B1%D1%8C-%D1%82%D0%BB%D0%B5%D1%8E%D1%89%D0%B0%D1%8F"
     },
     {
       "rank": 8,
@@ -112,46 +112,48 @@
     },
     {
       "rank": 10,
-      "name": "조형기 운전교실",
-      "region": "KR",
-      "kd": 30.51,
-      "split": "17/3/31",
-      "hk": 4027,
-      "deaths": 132,
-      "games": 117,
-      "win": 60,
-      "url": "https://www.aotc.gg/forever/character/kr/%EC%A1%B0%ED%98%95%EA%B8%B0-%EC%9A%B4%EC%A0%84%EA%B5%90%EC%8B%A4"
+      "name": "Chosen Cnr",
+      "region": "US",
+      "kd": 30.68,
+      "split": "13/0/38",
+      "hk": 3406,
+      "deaths": 111,
+      "games": 73,
+      "win": 64,
+      "url": "https://www.aotc.gg/forever/character/us/chosen-cnr"
     }
   ],
   "splits": {
-    "14/3/34": 19,
-    "17/3/31": 17,
-    "13/3/35": 16,
-    "15/3/33": 9,
-    "18/0/33": 7,
-    "14/0/37": 6,
-    "16/3/32": 4,
-    "13/0/38": 3
+    "14/3/34": 21,
+    "13/3/35": 17,
+    "17/3/31": 15,
+    "15/3/33": 12,
+    "18/0/33": 8,
+    "13/0/38": 4,
+    "16/0/35": 3,
+    "17/0/34": 3
   },
   "talents": {
-    "Blackout": 65,
-    "Improved Mind Blast": 41,
-    "Martyrdom": 50,
-    "Mental Strength": 59,
-    "Dark Inspiration": 50,
-    "Inner Focus": 57,
+    "Blackout": 66,
+    "Improved Mind Blast": 43,
+    "Martyrdom": 52,
+    "Mental Strength": 58,
+    "Dark Inspiration": 52,
+    "Inner Focus": 52,
     "Silence": 95,
-    "Twilight Focus": 72
+    "Twilight Focus": 74,
+    "Silent Resolve": 76
   },
   "baseline": {
     "Blackout": 32,
     "Improved Mind Blast": 71,
     "Martyrdom": 21,
     "Mental Strength": 83,
-    "Dark Inspiration": 72,
+    "Dark Inspiration": 73,
     "Inner Focus": 37,
     "Silence": 76,
-    "Twilight Focus": 58
+    "Twilight Focus": 58,
+    "Silent Resolve": 57
   },
   "fullRates": {
     "Power in Light": 0,
@@ -272,6 +274,71 @@
           "region": "KR",
           "rank": 10,
           "kd": 30.51
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 72.19
+        },
+        {
+          "name": "Parallax Parralx",
+          "region": "EU",
+          "rank": 2,
+          "kd": 41.38
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 3,
+          "kd": 40.64
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 4,
+          "kd": 35.39
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 5,
+          "kd": 35.27
+        },
+        {
+          "name": "Hundo Himself",
+          "region": "US",
+          "rank": 6,
+          "kd": 34.69
+        },
+        {
+          "name": "Emx Dotsu",
+          "region": "EU",
+          "rank": 7,
+          "kd": 32.96
+        },
+        {
+          "name": "Devouring Pain",
+          "region": "EU",
+          "rank": 8,
+          "kd": 31.78
+        },
+        {
+          "name": "Laced Xd",
+          "region": "EU",
+          "rank": 9,
+          "kd": 31.03
+        },
+        {
+          "name": "Chosen Cnr",
+          "region": "US",
+          "rank": 10,
+          "kd": 30.68
         }
       ]
     }
