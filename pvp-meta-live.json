@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
@@ -16,30 +16,42 @@
     },
     {
       "rank": 2,
-      "name": "Parallax Parralx",
-      "region": "EU",
-      "kd": 41.38,
-      "split": "16/3/32",
-      "hk": 6911,
-      "deaths": 167,
-      "games": 250,
-      "win": 88,
-      "url": "https://www.aotc.gg/forever/character/eu/parallax-parralx"
-    },
-    {
-      "rank": 3,
       "name": "Tjukk Svurt",
       "region": "EU",
-      "kd": 40.64,
+      "kd": 40.71,
       "split": "14/3/34",
-      "hk": 7762,
-      "deaths": 191,
-      "games": 179,
-      "win": 64,
+      "hk": 8061,
+      "deaths": 198,
+      "games": 186,
+      "win": 63,
       "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
     },
     {
+      "rank": 3,
+      "name": "Parallax Parralx",
+      "region": "EU",
+      "kd": 39.23,
+      "split": "16/3/32",
+      "hk": 7415,
+      "deaths": 189,
+      "games": 268,
+      "win": 87,
+      "url": "https://www.aotc.gg/forever/character/eu/parallax-parralx"
+    },
+    {
       "rank": 4,
+      "name": "Hundo Himself",
+      "region": "US",
+      "kd": 35.4,
+      "split": "19/0/32",
+      "hk": 4673,
+      "deaths": 132,
+      "games": 73,
+      "win": 60,
+      "url": "https://www.aotc.gg/forever/character/us/hundo-himself"
+    },
+    {
+      "rank": 5,
       "name": "Defianced Abrahadabra",
       "region": "US",
       "kd": 35.39,
@@ -51,7 +63,7 @@
       "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Handi Boy",
       "region": "US",
       "kd": 35.27,
@@ -63,86 +75,74 @@
       "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
-      "rank": 6,
-      "name": "Hundo Himself",
-      "region": "US",
-      "kd": 34.69,
-      "split": "19/0/32",
-      "hk": 4302,
-      "deaths": 124,
-      "games": 66,
-      "win": 61,
-      "url": "https://www.aotc.gg/forever/character/us/hundo-himself"
+      "rank": 7,
+      "name": "Laced Xd",
+      "region": "EU",
+      "kd": 32.84,
+      "split": "17/0/34",
+      "hk": 7585,
+      "deaths": 231,
+      "games": 144,
+      "win": 72,
+      "url": "https://www.aotc.gg/forever/character/eu/laced-xd"
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "name": "Dots Nhots",
+      "region": "US",
+      "kd": 32.8,
+      "split": "16/3/32",
+      "hk": 4428,
+      "deaths": 135,
+      "games": 89,
+      "win": 62,
+      "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
+    },
+    {
+      "rank": 9,
       "name": "Emx Dotsu",
       "region": "EU",
-      "kd": 32.96,
+      "kd": 32.67,
       "split": "14/3/34",
-      "hk": 5273,
-      "deaths": 160,
-      "games": 112,
+      "hk": 5325,
+      "deaths": 163,
+      "games": 113,
       "win": 72,
       "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "name": "Devouring Pain",
       "region": "EU",
-      "kd": 31.78,
+      "kd": 30.88,
       "split": "17/3/31",
-      "hk": 3305,
-      "deaths": 104,
-      "games": 59,
-      "win": 69,
+      "hk": 3736,
+      "deaths": 121,
+      "games": 68,
+      "win": 68,
       "url": "https://www.aotc.gg/forever/character/eu/devouring-pain"
-    },
-    {
-      "rank": 9,
-      "name": "Laced Xd",
-      "region": "EU",
-      "kd": 31.03,
-      "split": "17/0/34",
-      "hk": 6826,
-      "deaths": 220,
-      "games": 131,
-      "win": 69,
-      "url": "https://www.aotc.gg/forever/character/eu/laced-xd"
-    },
-    {
-      "rank": 10,
-      "name": "Chosen Cnr",
-      "region": "US",
-      "kd": 30.68,
-      "split": "13/0/38",
-      "hk": 3406,
-      "deaths": 111,
-      "games": 73,
-      "win": 64,
-      "url": "https://www.aotc.gg/forever/character/us/chosen-cnr"
     }
   ],
   "splits": {
-    "14/3/34": 21,
-    "13/3/35": 17,
+    "14/3/34": 23,
+    "13/3/35": 16,
     "17/3/31": 15,
     "15/3/33": 12,
-    "18/0/33": 8,
-    "13/0/38": 4,
-    "16/0/35": 3,
-    "17/0/34": 3
+    "18/0/33": 7,
+    "16/3/32": 4,
+    "20/0/31": 4,
+    "13/0/38": 3
   },
   "talents": {
     "Blackout": 66,
-    "Improved Mind Blast": 43,
-    "Martyrdom": 52,
-    "Mental Strength": 58,
-    "Dark Inspiration": 52,
-    "Inner Focus": 52,
+    "Improved Mind Blast": 41,
+    "Martyrdom": 53,
+    "Mental Strength": 55,
+    "Dark Inspiration": 54,
+    "Inner Focus": 54,
     "Silence": 95,
-    "Twilight Focus": 74,
-    "Silent Resolve": 76
+    "Twilight Focus": 77,
+    "Silent Resolve": 79
   },
   "baseline": {
     "Blackout": 32,
@@ -157,24 +157,24 @@
   },
   "fullRates": {
     "Power in Light": 0,
-    "Wand Specialization": 4,
+    "Wand Specialization": 2,
     "Twin Disciplines": 100,
-    "Silent Resolve": 81,
-    "Holy Precision": 13,
-    "Mental Strength": 45,
-    "Martyrdom": 72,
-    "Mental Agility": 25,
-    "Inner Focus": 60,
-    "Improved Power Word: Shield": 41,
-    "Meditation": 87,
-    "Improved Inner Fire": 12,
-    "Improved Mana Burn": 5,
-    "Soul Warding": 13,
+    "Silent Resolve": 82,
+    "Holy Precision": 12,
+    "Mental Strength": 42,
+    "Martyrdom": 71,
+    "Mental Agility": 21,
+    "Inner Focus": 58,
+    "Improved Power Word: Shield": 44,
+    "Meditation": 88,
+    "Improved Inner Fire": 16,
+    "Improved Mana Burn": 3,
+    "Soul Warding": 12,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 68,
+    "Twilight Focus": 69,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -191,25 +191,25 @@
     "Spiritual Guidance": 0,
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
-    "Shadow Focus": 96,
-    "Blackout": 90,
-    "Spirit Tap": 43,
-    "Improved Mind Blast": 36,
-    "Improved Shadow Word: Pain": 99,
-    "Shadow Reach": 100,
-    "Improved Psychic Scream": 63,
+    "Shadow Focus": 95,
+    "Blackout": 86,
+    "Spirit Tap": 38,
+    "Improved Mind Blast": 38,
+    "Improved Shadow Word: Pain": 98,
+    "Shadow Reach": 99,
+    "Improved Psychic Scream": 64,
     "Mind Flay": 100,
-    "Improved Mind Flay": 91,
-    "Dark Inspiration": 33,
+    "Improved Mind Flay": 94,
+    "Dark Inspiration": 40,
     "Vampiric Embrace": 100,
-    "Shadow Weaving": 99,
-    "Silence": 99,
-    "Devouring Contagion": 96,
-    "Early Demise": 35,
+    "Shadow Weaving": 100,
+    "Silence": 95,
+    "Devouring Contagion": 97,
+    "Early Demise": 32,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 165,
+  "fullSample": 177,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -339,6 +339,71 @@
           "region": "US",
           "rank": 10,
           "kd": 30.68
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 72.19
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 2,
+          "kd": 40.71
+        },
+        {
+          "name": "Parallax Parralx",
+          "region": "EU",
+          "rank": 3,
+          "kd": 39.23
+        },
+        {
+          "name": "Hundo Himself",
+          "region": "US",
+          "rank": 4,
+          "kd": 35.4
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 5,
+          "kd": 35.39
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 6,
+          "kd": 35.27
+        },
+        {
+          "name": "Laced Xd",
+          "region": "EU",
+          "rank": 7,
+          "kd": 32.84
+        },
+        {
+          "name": "Dots Nhots",
+          "region": "US",
+          "rank": 8,
+          "kd": 32.8
+        },
+        {
+          "name": "Emx Dotsu",
+          "region": "EU",
+          "rank": 9,
+          "kd": 32.67
+        },
+        {
+          "name": "Devouring Pain",
+          "region": "EU",
+          "rank": 10,
+          "kd": 30.88
         }
       ]
     }
