@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
@@ -7,7 +7,7 @@
       "name": "Taxxer Tithe",
       "region": "US",
       "kd": 72.19,
-      "split": "16/3/32",
+      "split": "14/3/34",
       "hk": 8085,
       "deaths": 112,
       "games": 163,
@@ -30,25 +30,25 @@
       "rank": 3,
       "name": "Parallax Parralx",
       "region": "EU",
-      "kd": 39.23,
-      "split": "16/3/32",
-      "hk": 7415,
-      "deaths": 189,
-      "games": 268,
-      "win": 87,
+      "kd": 38.02,
+      "split": "15/3/33",
+      "hk": 7605,
+      "deaths": 200,
+      "games": 273,
+      "win": 88,
       "url": "https://www.aotc.gg/forever/character/eu/parallax-parralx"
     },
     {
       "rank": 4,
-      "name": "Hundo Himself",
+      "name": "Dots Nhots",
       "region": "US",
-      "kd": 35.4,
-      "split": "19/0/32",
-      "hk": 4673,
-      "deaths": 132,
-      "games": 73,
-      "win": 60,
-      "url": "https://www.aotc.gg/forever/character/us/hundo-himself"
+      "kd": 37.42,
+      "split": "16/3/32",
+      "hk": 5988,
+      "deaths": 160,
+      "games": 117,
+      "win": 68,
+      "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
     },
     {
       "rank": 5,
@@ -79,7 +79,7 @@
       "name": "Laced Xd",
       "region": "EU",
       "kd": 32.84,
-      "split": "17/0/34",
+      "split": "17/3/31",
       "hk": 7585,
       "deaths": 231,
       "games": 144,
@@ -88,18 +88,6 @@
     },
     {
       "rank": 8,
-      "name": "Dots Nhots",
-      "region": "US",
-      "kd": 32.8,
-      "split": "16/3/32",
-      "hk": 4428,
-      "deaths": 135,
-      "games": 89,
-      "win": 62,
-      "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
-    },
-    {
-      "rank": 9,
       "name": "Emx Dotsu",
       "region": "EU",
       "kd": 32.67,
@@ -111,7 +99,7 @@
       "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Devouring Pain",
       "region": "EU",
       "kd": 30.88,
@@ -121,39 +109,41 @@
       "games": 68,
       "win": 68,
       "url": "https://www.aotc.gg/forever/character/eu/devouring-pain"
+    },
+    {
+      "rank": 10,
+      "name": "Chosen Cnr",
+      "region": "US",
+      "kd": 30.68,
+      "split": "13/0/38",
+      "hk": 3406,
+      "deaths": 111,
+      "games": 73,
+      "win": 64,
+      "url": "https://www.aotc.gg/forever/character/us/chosen-cnr"
     }
   ],
   "splits": {
     "14/3/34": 23,
-    "13/3/35": 16,
-    "17/3/31": 15,
-    "15/3/33": 12,
-    "18/0/33": 7,
-    "16/3/32": 4,
-    "20/0/31": 4,
-    "13/0/38": 3
+    "15/3/33": 15,
+    "13/3/35": 14,
+    "17/3/31": 14,
+    "13/0/38": 6,
+    "20/0/31": 5,
+    "14/0/37": 3,
+    "15/0/36": 3
   },
   "talents": {
-    "Blackout": 66,
-    "Improved Mind Blast": 41,
-    "Martyrdom": 53,
-    "Mental Strength": 55,
-    "Dark Inspiration": 54,
-    "Inner Focus": 54,
-    "Silence": 95,
-    "Twilight Focus": 77,
-    "Silent Resolve": 79
+    "Silent Resolve": 85,
+    "Inner Focus": 56,
+    "Twilight Focus": 73,
+    "Spirit Tap": 53
   },
   "baseline": {
-    "Blackout": 32,
-    "Improved Mind Blast": 71,
-    "Martyrdom": 21,
-    "Mental Strength": 83,
-    "Dark Inspiration": 73,
+    "Silent Resolve": 58,
     "Inner Focus": 37,
-    "Silence": 76,
     "Twilight Focus": 58,
-    "Silent Resolve": 57
+    "Spirit Tap": 68
   },
   "fullRates": {
     "Power in Light": 0,
@@ -404,6 +394,71 @@
           "region": "EU",
           "rank": 10,
           "kd": 30.88
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 72.19
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 2,
+          "kd": 40.71
+        },
+        {
+          "name": "Parallax Parralx",
+          "region": "EU",
+          "rank": 3,
+          "kd": 38.02
+        },
+        {
+          "name": "Dots Nhots",
+          "region": "US",
+          "rank": 4,
+          "kd": 37.42
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 5,
+          "kd": 35.39
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 6,
+          "kd": 35.27
+        },
+        {
+          "name": "Laced Xd",
+          "region": "EU",
+          "rank": 7,
+          "kd": 32.84
+        },
+        {
+          "name": "Emx Dotsu",
+          "region": "EU",
+          "rank": 8,
+          "kd": 32.67
+        },
+        {
+          "name": "Devouring Pain",
+          "region": "EU",
+          "rank": 9,
+          "kd": 30.88
+        },
+        {
+          "name": "Chosen Cnr",
+          "region": "US",
+          "rank": 10,
+          "kd": 30.68
         }
       ]
     }
