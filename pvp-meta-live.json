@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
@@ -16,42 +16,30 @@
     },
     {
       "rank": 2,
+      "name": "Mind Blamst",
+      "region": "US",
+      "kd": 41.46,
+      "split": "16/0/35",
+      "hk": 4229,
+      "deaths": 102,
+      "games": 91,
+      "win": 58,
+      "url": "https://www.aotc.gg/forever/character/us/mind-blamst"
+    },
+    {
+      "rank": 3,
       "name": "Tjukk Svurt",
       "region": "EU",
-      "kd": 40.63,
+      "kd": 39.76,
       "split": "14/3/34",
-      "hk": 8736,
-      "deaths": 215,
-      "games": 204,
+      "hk": 9782,
+      "deaths": 246,
+      "games": 232,
       "win": 63,
       "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
     },
     {
-      "rank": 3,
-      "name": "Actual Loser",
-      "region": "EU",
-      "kd": 39.08,
-      "split": "14/3/34",
-      "hk": 3947,
-      "deaths": 101,
-      "games": 95,
-      "win": 81,
-      "url": "https://www.aotc.gg/forever/character/eu/actual-loser"
-    },
-    {
       "rank": 4,
-      "name": "Parallax Parralx",
-      "region": "EU",
-      "kd": 38.18,
-      "split": "15/3/33",
-      "hk": 7751,
-      "deaths": 203,
-      "games": 277,
-      "win": 88,
-      "url": "https://www.aotc.gg/forever/character/eu/parallax-parralx"
-    },
-    {
-      "rank": 5,
       "name": "Dots Nhots",
       "region": "US",
       "kd": 37.42,
@@ -63,80 +51,92 @@
       "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
     },
     {
+      "rank": 5,
+      "name": "Vexi Mortis",
+      "region": "US",
+      "kd": 37.35,
+      "split": "13/3/35",
+      "hk": 3735,
+      "deaths": 100,
+      "games": 77,
+      "win": 71,
+      "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
+    },
+    {
       "rank": 6,
       "name": "Defianced Abrahadabra",
       "region": "US",
-      "kd": 35.02,
+      "kd": 36.28,
       "split": "14/3/34",
-      "hk": 8159,
-      "deaths": 233,
-      "games": 147,
-      "win": 75,
+      "hk": 9323,
+      "deaths": 257,
+      "games": 168,
+      "win": 73,
       "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
     },
     {
       "rank": 7,
-      "name": "Handi Boy",
+      "name": "Era One",
       "region": "US",
-      "kd": 34.74,
+      "kd": 36.04,
       "split": "14/3/34",
-      "hk": 6949,
-      "deaths": 200,
-      "games": 114,
-      "win": 68,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
+      "hk": 3820,
+      "deaths": 106,
+      "games": 156,
+      "win": 88,
+      "url": "https://www.aotc.gg/forever/character/us/era-one"
     },
     {
       "rank": 8,
-      "name": "Sophie Shade",
-      "region": "US",
-      "kd": 33.51,
+      "name": "Actual Loser",
+      "region": "EU",
+      "kd": 35.98,
       "split": "14/3/34",
-      "hk": 3485,
-      "deaths": 104,
-      "games": 70,
-      "win": 60,
-      "url": "https://www.aotc.gg/forever/character/us/sophie-shade"
+      "hk": 4461,
+      "deaths": 124,
+      "games": 125,
+      "win": 78,
+      "url": "https://www.aotc.gg/forever/character/eu/actual-loser"
     },
     {
       "rank": 9,
-      "name": "Laced Xd",
-      "region": "EU",
-      "kd": 32.83,
-      "split": "17/3/31",
-      "hk": 8110,
-      "deaths": 247,
-      "games": 161,
-      "win": 74,
-      "url": "https://www.aotc.gg/forever/character/eu/laced-xd"
+      "name": "Handi Boy",
+      "region": "US",
+      "kd": 35.67,
+      "split": "14/3/34",
+      "hk": 7561,
+      "deaths": 212,
+      "games": 123,
+      "win": 70,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
       "rank": 10,
-      "name": "Emx Dotsu",
+      "name": "Parallax Parralx",
       "region": "EU",
-      "kd": 32.67,
-      "split": "14/3/34",
-      "hk": 5325,
-      "deaths": 163,
-      "games": 113,
-      "win": 72,
-      "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
+      "kd": 35.5,
+      "split": "15/3/33",
+      "hk": 8768,
+      "deaths": 247,
+      "games": 310,
+      "win": 87,
+      "url": "https://www.aotc.gg/forever/character/eu/parallax-parralx"
     }
   ],
   "splits": {
     "14/3/34": 27,
-    "15/3/33": 16,
-    "13/3/35": 15,
-    "17/3/31": 12,
+    "15/3/33": 15,
+    "13/3/35": 14,
+    "17/3/31": 11,
     "13/0/38": 6,
-    "20/0/31": 4,
-    "14/0/37": 3,
-    "16/0/35": 3
+    "14/0/37": 4,
+    "16/0/35": 4,
+    "18/0/33": 4
   },
   "talents": {
     "Silent Resolve": 85,
     "Inner Focus": 58,
-    "Twilight Focus": 76,
+    "Twilight Focus": 73,
     "Silence": 86
   },
   "baseline": {
@@ -149,22 +149,22 @@
     "Power in Light": 0,
     "Wand Specialization": 2,
     "Twin Disciplines": 100,
-    "Silent Resolve": 84,
-    "Holy Precision": 13,
-    "Mental Strength": 39,
-    "Martyrdom": 74,
+    "Silent Resolve": 83,
+    "Holy Precision": 14,
+    "Mental Strength": 41,
+    "Martyrdom": 73,
     "Mental Agility": 24,
     "Inner Focus": 58,
-    "Improved Power Word: Shield": 47,
-    "Meditation": 87,
-    "Improved Inner Fire": 17,
+    "Improved Power Word: Shield": 46,
+    "Meditation": 88,
+    "Improved Inner Fire": 16,
     "Improved Mana Burn": 4,
-    "Soul Warding": 12,
+    "Soul Warding": 13,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 68,
+    "Twilight Focus": 70,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -181,25 +181,25 @@
     "Spiritual Guidance": 0,
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
-    "Shadow Focus": 95,
-    "Blackout": 88,
-    "Spirit Tap": 38,
-    "Improved Mind Blast": 36,
+    "Shadow Focus": 96,
+    "Blackout": 87,
+    "Spirit Tap": 39,
+    "Improved Mind Blast": 34,
     "Improved Shadow Word: Pain": 98,
     "Shadow Reach": 99,
-    "Improved Psychic Scream": 66,
+    "Improved Psychic Scream": 65,
     "Mind Flay": 100,
     "Improved Mind Flay": 95,
     "Dark Inspiration": 38,
     "Vampiric Embrace": 100,
     "Shadow Weaving": 100,
-    "Silence": 96,
-    "Devouring Contagion": 96,
-    "Early Demise": 31,
+    "Silence": 97,
+    "Devouring Contagion": 95,
+    "Early Demise": 29,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 187,
+  "fullSample": 181,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -524,6 +524,71 @@
           "region": "EU",
           "rank": 10,
           "kd": 32.67
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 72.19
+        },
+        {
+          "name": "Mind Blamst",
+          "region": "US",
+          "rank": 2,
+          "kd": 41.46
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 3,
+          "kd": 39.76
+        },
+        {
+          "name": "Dots Nhots",
+          "region": "US",
+          "rank": 4,
+          "kd": 37.42
+        },
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 5,
+          "kd": 37.35
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 6,
+          "kd": 36.28
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 7,
+          "kd": 36.04
+        },
+        {
+          "name": "Actual Loser",
+          "region": "EU",
+          "rank": 8,
+          "kd": 35.98
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 9,
+          "kd": 35.67
+        },
+        {
+          "name": "Parallax Parralx",
+          "region": "EU",
+          "rank": 10,
+          "kd": 35.5
         }
       ]
     }
