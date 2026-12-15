@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
@@ -16,6 +16,18 @@
     },
     {
       "rank": 2,
+      "name": "Vexi Mortis",
+      "region": "US",
+      "kd": 43.61,
+      "split": "13/3/35",
+      "hk": 4448,
+      "deaths": 102,
+      "games": 89,
+      "win": 75,
+      "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
+    },
+    {
+      "rank": 3,
       "name": "Mind Blamst",
       "region": "US",
       "kd": 41.46,
@@ -27,19 +39,31 @@
       "url": "https://www.aotc.gg/forever/character/us/mind-blamst"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "Tjukk Svurt",
       "region": "EU",
-      "kd": 39.76,
+      "kd": 39.85,
       "split": "14/3/34",
-      "hk": 9782,
-      "deaths": 246,
-      "games": 232,
+      "hk": 10042,
+      "deaths": 252,
+      "games": 237,
       "win": 63,
       "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "name": "Era One",
+      "region": "US",
+      "kd": 37.92,
+      "split": "14/3/34",
+      "hk": 4399,
+      "deaths": 116,
+      "games": 167,
+      "win": 87,
+      "url": "https://www.aotc.gg/forever/character/us/era-one"
+    },
+    {
+      "rank": 6,
       "name": "Dots Nhots",
       "region": "US",
       "kd": 37.42,
@@ -51,19 +75,31 @@
       "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
     },
     {
-      "rank": 5,
-      "name": "Vexi Mortis",
+      "rank": 7,
+      "name": "Handi Boy",
       "region": "US",
-      "kd": 37.35,
-      "split": "13/3/35",
-      "hk": 3735,
-      "deaths": 100,
-      "games": 77,
-      "win": 71,
-      "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
+      "kd": 37.03,
+      "split": "14/3/34",
+      "hk": 8109,
+      "deaths": 219,
+      "games": 128,
+      "win": 70,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
-      "rank": 6,
+      "rank": 8,
+      "name": "Actual Loser",
+      "region": "EU",
+      "kd": 36.9,
+      "split": "14/3/34",
+      "hk": 4612,
+      "deaths": 125,
+      "games": 132,
+      "win": 79,
+      "url": "https://www.aotc.gg/forever/character/eu/actual-loser"
+    },
+    {
+      "rank": 9,
       "name": "Defianced Abrahadabra",
       "region": "US",
       "kd": 36.28,
@@ -73,42 +109,6 @@
       "games": 168,
       "win": 73,
       "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
-    },
-    {
-      "rank": 7,
-      "name": "Era One",
-      "region": "US",
-      "kd": 36.04,
-      "split": "14/3/34",
-      "hk": 3820,
-      "deaths": 106,
-      "games": 156,
-      "win": 88,
-      "url": "https://www.aotc.gg/forever/character/us/era-one"
-    },
-    {
-      "rank": 8,
-      "name": "Actual Loser",
-      "region": "EU",
-      "kd": 35.98,
-      "split": "14/3/34",
-      "hk": 4461,
-      "deaths": 124,
-      "games": 125,
-      "win": 78,
-      "url": "https://www.aotc.gg/forever/character/eu/actual-loser"
-    },
-    {
-      "rank": 9,
-      "name": "Handi Boy",
-      "region": "US",
-      "kd": 35.67,
-      "split": "14/3/34",
-      "hk": 7561,
-      "deaths": 212,
-      "games": 123,
-      "win": 70,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
       "rank": 10,
@@ -129,42 +129,42 @@
     "13/3/35": 14,
     "17/3/31": 11,
     "13/0/38": 6,
+    "20/0/31": 5,
     "14/0/37": 4,
-    "16/0/35": 4,
     "18/0/33": 4
   },
   "talents": {
     "Silent Resolve": 85,
-    "Inner Focus": 58,
-    "Twilight Focus": 73,
-    "Silence": 86
+    "Inner Focus": 59,
+    "Twilight Focus": 74,
+    "Silence": 87
   },
   "baseline": {
-    "Silent Resolve": 62,
+    "Silent Resolve": 61,
     "Inner Focus": 38,
     "Twilight Focus": 60,
-    "Silence": 76
+    "Silence": 77
   },
   "fullRates": {
     "Power in Light": 0,
     "Wand Specialization": 2,
     "Twin Disciplines": 100,
-    "Silent Resolve": 83,
+    "Silent Resolve": 82,
     "Holy Precision": 14,
     "Mental Strength": 41,
-    "Martyrdom": 73,
-    "Mental Agility": 24,
-    "Inner Focus": 58,
-    "Improved Power Word: Shield": 46,
+    "Martyrdom": 72,
+    "Mental Agility": 22,
+    "Inner Focus": 56,
+    "Improved Power Word: Shield": 50,
     "Meditation": 88,
     "Improved Inner Fire": 16,
-    "Improved Mana Burn": 4,
-    "Soul Warding": 13,
+    "Improved Mana Burn": 3,
+    "Soul Warding": 15,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 70,
+    "Twilight Focus": 73,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -181,25 +181,25 @@
     "Spiritual Guidance": 0,
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
-    "Shadow Focus": 96,
+    "Shadow Focus": 95,
     "Blackout": 87,
-    "Spirit Tap": 39,
-    "Improved Mind Blast": 34,
+    "Spirit Tap": 38,
+    "Improved Mind Blast": 33,
     "Improved Shadow Word: Pain": 98,
     "Shadow Reach": 99,
-    "Improved Psychic Scream": 65,
+    "Improved Psychic Scream": 64,
     "Mind Flay": 100,
-    "Improved Mind Flay": 95,
-    "Dark Inspiration": 38,
+    "Improved Mind Flay": 94,
+    "Dark Inspiration": 39,
     "Vampiric Embrace": 100,
     "Shadow Weaving": 100,
-    "Silence": 97,
-    "Devouring Contagion": 95,
-    "Early Demise": 29,
+    "Silence": 96,
+    "Devouring Contagion": 96,
+    "Early Demise": 28,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 181,
+  "fullSample": 179,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -583,6 +583,71 @@
           "region": "US",
           "rank": 9,
           "kd": 35.67
+        },
+        {
+          "name": "Parallax Parralx",
+          "region": "EU",
+          "rank": 10,
+          "kd": 35.5
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 72.19
+        },
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 2,
+          "kd": 43.61
+        },
+        {
+          "name": "Mind Blamst",
+          "region": "US",
+          "rank": 3,
+          "kd": 41.46
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 4,
+          "kd": 39.85
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 5,
+          "kd": 37.92
+        },
+        {
+          "name": "Dots Nhots",
+          "region": "US",
+          "rank": 6,
+          "kd": 37.42
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 7,
+          "kd": 37.03
+        },
+        {
+          "name": "Actual Loser",
+          "region": "EU",
+          "rank": 8,
+          "kd": 36.9
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 9,
+          "kd": 36.28
         },
         {
           "name": "Parallax Parralx",
