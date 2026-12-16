@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
       "name": "Taxxer Tithe",
       "region": "US",
-      "kd": 72.19,
+      "kd": 76.08,
       "split": "14/3/34",
-      "hk": 8085,
-      "deaths": 112,
-      "games": 163,
-      "win": 57,
+      "hk": 8673,
+      "deaths": 114,
+      "games": 176,
+      "win": 59,
       "url": "https://www.aotc.gg/forever/character/us/taxxer-tithe"
     },
     {
       "rank": 2,
       "name": "Vexi Mortis",
       "region": "US",
-      "kd": 43.61,
+      "kd": 54.74,
       "split": "13/3/35",
-      "hk": 4448,
-      "deaths": 102,
-      "games": 89,
-      "win": 75,
+      "hk": 6405,
+      "deaths": 117,
+      "games": 120,
+      "win": 79,
       "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
     },
     {
       "rank": 3,
       "name": "Mind Blamst",
       "region": "US",
-      "kd": 41.46,
+      "kd": 41.36,
       "split": "16/0/35",
-      "hk": 4229,
-      "deaths": 102,
-      "games": 91,
+      "hk": 4467,
+      "deaths": 108,
+      "games": 97,
       "win": 58,
       "url": "https://www.aotc.gg/forever/character/us/mind-blamst"
     },
@@ -52,42 +52,30 @@
     },
     {
       "rank": 5,
-      "name": "Era One",
-      "region": "US",
-      "kd": 37.92,
-      "split": "14/3/34",
-      "hk": 4399,
-      "deaths": 116,
-      "games": 167,
-      "win": 87,
-      "url": "https://www.aotc.gg/forever/character/us/era-one"
-    },
-    {
-      "rank": 6,
       "name": "Dots Nhots",
       "region": "US",
-      "kd": 37.42,
+      "kd": 37.73,
       "split": "16/3/32",
-      "hk": 5988,
+      "hk": 6037,
       "deaths": 160,
-      "games": 117,
+      "games": 118,
       "win": 68,
       "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
     },
     {
-      "rank": 7,
-      "name": "Handi Boy",
+      "rank": 6,
+      "name": "Era One",
       "region": "US",
-      "kd": 37.03,
+      "kd": 37.41,
       "split": "14/3/34",
-      "hk": 8109,
-      "deaths": 219,
-      "games": 128,
-      "win": 70,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
+      "hk": 4676,
+      "deaths": 125,
+      "games": 170,
+      "win": 88,
+      "url": "https://www.aotc.gg/forever/character/us/era-one"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Actual Loser",
       "region": "EU",
       "kd": 36.9,
@@ -99,51 +87,63 @@
       "url": "https://www.aotc.gg/forever/character/eu/actual-loser"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Defianced Abrahadabra",
       "region": "US",
-      "kd": 36.28,
+      "kd": 36.16,
       "split": "14/3/34",
-      "hk": 9323,
-      "deaths": 257,
-      "games": 168,
+      "hk": 9583,
+      "deaths": 265,
+      "games": 172,
       "win": 73,
       "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
     },
     {
-      "rank": 10,
-      "name": "Parallax Parralx",
+      "rank": 9,
+      "name": "Lenta Toesmeller",
       "region": "EU",
-      "kd": 35.5,
-      "split": "15/3/33",
-      "hk": 8768,
-      "deaths": 247,
-      "games": 310,
-      "win": 87,
-      "url": "https://www.aotc.gg/forever/character/eu/parallax-parralx"
+      "kd": 35.89,
+      "split": "17/3/31",
+      "hk": 3948,
+      "deaths": 110,
+      "games": 71,
+      "win": 77,
+      "url": "https://www.aotc.gg/forever/character/eu/lenta-toesmeller"
+    },
+    {
+      "rank": 10,
+      "name": "Daraka Aplum",
+      "region": "EU",
+      "kd": 35.86,
+      "split": "13/0/38",
+      "hk": 5701,
+      "deaths": 159,
+      "games": 126,
+      "win": 81,
+      "url": "https://www.aotc.gg/forever/character/eu/daraka-aplum"
     }
   ],
   "splits": {
-    "14/3/34": 27,
+    "14/3/34": 28,
     "15/3/33": 15,
-    "13/3/35": 14,
-    "17/3/31": 11,
+    "17/3/31": 12,
+    "13/3/35": 11,
     "13/0/38": 6,
+    "14/0/37": 5,
     "20/0/31": 5,
-    "14/0/37": 4,
     "18/0/33": 4
   },
   "talents": {
     "Silent Resolve": 85,
-    "Inner Focus": 59,
-    "Twilight Focus": 74,
-    "Silence": 87
+    "Inner Focus": 60,
+    "Twilight Focus": 73,
+    "Spirit Tap": 52
   },
   "baseline": {
     "Silent Resolve": 61,
     "Inner Focus": 38,
     "Twilight Focus": 60,
-    "Silence": 77
+    "Spirit Tap": 63
   },
   "fullRates": {
     "Power in Light": 0,
@@ -151,20 +151,20 @@
     "Twin Disciplines": 100,
     "Silent Resolve": 82,
     "Holy Precision": 14,
-    "Mental Strength": 41,
-    "Martyrdom": 72,
-    "Mental Agility": 22,
-    "Inner Focus": 56,
+    "Mental Strength": 39,
+    "Martyrdom": 75,
+    "Mental Agility": 23,
+    "Inner Focus": 54,
     "Improved Power Word: Shield": 50,
-    "Meditation": 88,
-    "Improved Inner Fire": 16,
-    "Improved Mana Burn": 3,
-    "Soul Warding": 15,
+    "Meditation": 87,
+    "Improved Inner Fire": 19,
+    "Improved Mana Burn": 4,
+    "Soul Warding": 18,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 73,
+    "Twilight Focus": 68,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -183,23 +183,23 @@
     "Prayer of Mending": 0,
     "Shadow Focus": 95,
     "Blackout": 87,
-    "Spirit Tap": 38,
-    "Improved Mind Blast": 33,
+    "Spirit Tap": 35,
+    "Improved Mind Blast": 35,
     "Improved Shadow Word: Pain": 98,
     "Shadow Reach": 99,
     "Improved Psychic Scream": 64,
     "Mind Flay": 100,
     "Improved Mind Flay": 94,
-    "Dark Inspiration": 39,
+    "Dark Inspiration": 38,
     "Vampiric Embrace": 100,
     "Shadow Weaving": 100,
     "Silence": 96,
     "Devouring Contagion": 96,
-    "Early Demise": 28,
+    "Early Demise": 29,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 179,
+  "fullSample": 181,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -654,6 +654,71 @@
           "region": "EU",
           "rank": 10,
           "kd": 35.5
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 76.08
+        },
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 2,
+          "kd": 54.74
+        },
+        {
+          "name": "Mind Blamst",
+          "region": "US",
+          "rank": 3,
+          "kd": 41.36
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 4,
+          "kd": 39.85
+        },
+        {
+          "name": "Dots Nhots",
+          "region": "US",
+          "rank": 5,
+          "kd": 37.73
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 6,
+          "kd": 37.41
+        },
+        {
+          "name": "Actual Loser",
+          "region": "EU",
+          "rank": 7,
+          "kd": 36.9
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 8,
+          "kd": 36.16
+        },
+        {
+          "name": "Lenta Toesmeller",
+          "region": "EU",
+          "rank": 9,
+          "kd": 35.89
+        },
+        {
+          "name": "Daraka Aplum",
+          "region": "EU",
+          "rank": 10,
+          "kd": 35.86
         }
       ]
     }
