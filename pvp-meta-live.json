@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
       "name": "Taxxer Tithe",
       "region": "US",
-      "kd": 76.4,
+      "kd": 78.86,
       "split": "14/3/34",
-      "hk": 8710,
-      "deaths": 114,
-      "games": 177,
-      "win": 59,
+      "hk": 9069,
+      "deaths": 115,
+      "games": 182,
+      "win": 60,
       "url": "https://www.aotc.gg/forever/character/us/taxxer-tithe"
     },
     {
       "rank": 2,
       "name": "Vexi Mortis",
       "region": "US",
-      "kd": 63.94,
+      "kd": 70.14,
       "split": "13/3/35",
-      "hk": 7865,
-      "deaths": 123,
-      "games": 145,
-      "win": 82,
+      "hk": 8978,
+      "deaths": 128,
+      "games": 168,
+      "win": 83,
       "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
     },
     {
@@ -40,6 +40,18 @@
     },
     {
       "rank": 4,
+      "name": "Lenta Toesmeller",
+      "region": "EU",
+      "kd": 42.99,
+      "split": "17/3/31",
+      "hk": 5761,
+      "deaths": 134,
+      "games": 80,
+      "win": 78,
+      "url": "https://www.aotc.gg/forever/character/eu/lenta-toesmeller"
+    },
+    {
+      "rank": 5,
       "name": "Mind Blamst",
       "region": "US",
       "kd": 41.36,
@@ -49,18 +61,6 @@
       "games": 97,
       "win": 58,
       "url": "https://www.aotc.gg/forever/character/us/mind-blamst"
-    },
-    {
-      "rank": 5,
-      "name": "Lenta Toesmeller",
-      "region": "EU",
-      "kd": 40.34,
-      "split": "17/3/31",
-      "hk": 4800,
-      "deaths": 119,
-      "games": 74,
-      "win": 77,
-      "url": "https://www.aotc.gg/forever/character/eu/lenta-toesmeller"
     },
     {
       "rank": 6,
@@ -124,26 +124,24 @@
     }
   ],
   "splits": {
-    "14/3/34": 28,
+    "14/3/34": 26,
     "15/3/33": 15,
-    "13/3/35": 12,
-    "17/3/31": 10,
-    "13/0/38": 6,
-    "14/0/37": 5,
+    "13/3/35": 13,
+    "17/3/31": 13,
+    "14/0/37": 6,
+    "13/0/38": 5,
     "20/0/31": 5,
-    "18/0/33": 4
+    "16/0/35": 4
   },
   "talents": {
-    "Silent Resolve": 84,
     "Inner Focus": 58,
-    "Twilight Focus": 71,
-    "Spirit Tap": 52
+    "Silent Resolve": 79,
+    "Twilight Focus": 72
   },
   "baseline": {
-    "Silent Resolve": 60,
     "Inner Focus": 38,
-    "Twilight Focus": 60,
-    "Spirit Tap": 63
+    "Silent Resolve": 60,
+    "Twilight Focus": 60
   },
   "fullRates": {
     "Power in Light": 0,
@@ -754,6 +752,71 @@
           "region": "EU",
           "rank": 5,
           "kd": 40.34
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 6,
+          "kd": 39.9
+        },
+        {
+          "name": "Ioveyou Xo",
+          "region": "US",
+          "rank": 7,
+          "kd": 39.18
+        },
+        {
+          "name": "Dots Nhots",
+          "region": "US",
+          "rank": 8,
+          "kd": 38.71
+        },
+        {
+          "name": "Actual Loser",
+          "region": "EU",
+          "rank": 9,
+          "kd": 36.9
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 10,
+          "kd": 36.72
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 78.86
+        },
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 2,
+          "kd": 70.14
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 3,
+          "kd": 43.9
+        },
+        {
+          "name": "Lenta Toesmeller",
+          "region": "EU",
+          "rank": 4,
+          "kd": 42.99
+        },
+        {
+          "name": "Mind Blamst",
+          "region": "US",
+          "rank": 5,
+          "kd": 41.36
         },
         {
           "name": "Tjukk Svurt",
