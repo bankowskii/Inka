@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
@@ -18,12 +18,12 @@
       "rank": 2,
       "name": "Vexi Mortis",
       "region": "US",
-      "kd": 71.77,
+      "kd": 80.35,
       "split": "13/3/35",
-      "hk": 9258,
-      "deaths": 129,
-      "games": 172,
-      "win": 84,
+      "hk": 10445,
+      "deaths": 130,
+      "games": 193,
+      "win": 85,
       "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
     },
     {
@@ -52,25 +52,25 @@
     },
     {
       "rank": 5,
-      "name": "Mind Blamst",
+      "name": "Zachary Springer",
       "region": "US",
-      "kd": 41.72,
-      "split": "16/0/35",
-      "hk": 4548,
-      "deaths": 109,
-      "games": 98,
-      "win": 58,
-      "url": "https://www.aotc.gg/forever/character/us/mind-blamst"
+      "kd": 40.56,
+      "split": "17/3/31",
+      "hk": 5151,
+      "deaths": 127,
+      "games": 83,
+      "win": 65,
+      "url": "https://www.aotc.gg/forever/character/us/zachary-springer"
     },
     {
       "rank": 6,
       "name": "Tjukk Svurt",
       "region": "EU",
-      "kd": 39.46,
+      "kd": 40.22,
       "split": "14/3/34",
-      "hk": 10062,
-      "deaths": 255,
-      "games": 239,
+      "hk": 10377,
+      "deaths": 258,
+      "games": 245,
       "win": 62,
       "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
     },
@@ -88,6 +88,30 @@
     },
     {
       "rank": 8,
+      "name": "Mind Blamst",
+      "region": "US",
+      "kd": 39.17,
+      "split": "16/0/35",
+      "hk": 4622,
+      "deaths": 118,
+      "games": 101,
+      "win": 57,
+      "url": "https://www.aotc.gg/forever/character/us/mind-blamst"
+    },
+    {
+      "rank": 9,
+      "name": "Handi Boy",
+      "region": "US",
+      "kd": 39.04,
+      "split": "17/3/31",
+      "hk": 9799,
+      "deaths": 251,
+      "games": 170,
+      "win": 72,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
+    },
+    {
+      "rank": 10,
       "name": "Dots Nhots",
       "region": "US",
       "kd": 38.71,
@@ -97,51 +121,27 @@
       "games": 129,
       "win": 69,
       "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
-    },
-    {
-      "rank": 9,
-      "name": "Laced Xd",
-      "region": "EU",
-      "kd": 38.25,
-      "split": "17/3/31",
-      "hk": 12967,
-      "deaths": 339,
-      "games": 235,
-      "win": 73,
-      "url": "https://www.aotc.gg/forever/character/eu/laced-xd"
-    },
-    {
-      "rank": 10,
-      "name": "Daraka Aplum",
-      "region": "EU",
-      "kd": 38.2,
-      "split": "13/3/35",
-      "hk": 6608,
-      "deaths": 173,
-      "games": 146,
-      "win": 83,
-      "url": "https://www.aotc.gg/forever/character/eu/daraka-aplum"
     }
   ],
   "splits": {
-    "14/3/34": 24,
-    "17/3/31": 18,
-    "13/3/35": 11,
-    "13/0/38": 7,
+    "14/3/34": 25,
+    "17/3/31": 19,
+    "13/3/35": 13,
     "20/0/31": 7,
-    "15/3/33": 6,
-    "16/3/32": 6,
-    "18/0/33": 6
+    "18/0/33": 6,
+    "13/0/38": 5,
+    "15/3/33": 5,
+    "14/0/37": 4
   },
   "talents": {
-    "Silent Resolve": 84,
-    "Inner Focus": 53,
-    "Spirit Tap": 51
+    "Silent Resolve": 85,
+    "Inner Focus": 55,
+    "Spirit Tap": 47
   },
   "baseline": {
-    "Silent Resolve": 60,
-    "Inner Focus": 38,
-    "Spirit Tap": 64
+    "Silent Resolve": 62,
+    "Inner Focus": 40,
+    "Spirit Tap": 58
   },
   "fullRates": {
     "Power in Light": 0,
@@ -912,6 +912,71 @@
           "region": "EU",
           "rank": 10,
           "kd": 38.2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "players": [
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 1,
+          "kd": 80.75
+        },
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 2,
+          "kd": 80.35
+        },
+        {
+          "name": "Lenta Toesmeller",
+          "region": "EU",
+          "rank": 3,
+          "kd": 48.39
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 4,
+          "kd": 43.9
+        },
+        {
+          "name": "Zachary Springer",
+          "region": "US",
+          "rank": 5,
+          "kd": 40.56
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 6,
+          "kd": 40.22
+        },
+        {
+          "name": "Ioveyou Xo",
+          "region": "US",
+          "rank": 7,
+          "kd": 39.18
+        },
+        {
+          "name": "Mind Blamst",
+          "region": "US",
+          "rank": 8,
+          "kd": 39.17
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 9,
+          "kd": 39.04
+        },
+        {
+          "name": "Dots Nhots",
+          "region": "US",
+          "rank": 10,
+          "kd": 38.71
         }
       ]
     }
