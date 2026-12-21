@@ -1,9 +1,21 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
+      "name": "Vexi Mortis",
+      "region": "US",
+      "kd": 85.03,
+      "split": "13/3/35",
+      "hk": 11224,
+      "deaths": 132,
+      "games": 204,
+      "win": 86,
+      "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
+    },
+    {
+      "rank": 2,
       "name": "Taxxer Tithe",
       "region": "US",
       "kd": 80.75,
@@ -15,27 +27,15 @@
       "url": "https://www.aotc.gg/forever/character/us/taxxer-tithe"
     },
     {
-      "rank": 2,
-      "name": "Vexi Mortis",
-      "region": "US",
-      "kd": 80.35,
-      "split": "13/3/35",
-      "hk": 10445,
-      "deaths": 130,
-      "games": 193,
-      "win": 85,
-      "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
-    },
-    {
       "rank": 3,
       "name": "Lenta Toesmeller",
       "region": "EU",
-      "kd": 48.39,
+      "kd": 51.22,
       "split": "16/3/32",
-      "hk": 7258,
-      "deaths": 150,
-      "games": 85,
-      "win": 78,
+      "hk": 8656,
+      "deaths": 169,
+      "games": 96,
+      "win": 79,
       "url": "https://www.aotc.gg/forever/character/eu/lenta-toesmeller"
     },
     {
@@ -52,66 +52,54 @@
     },
     {
       "rank": 5,
-      "name": "Zachary Springer",
-      "region": "US",
-      "kd": 40.56,
-      "split": "17/3/31",
-      "hk": 5151,
-      "deaths": 127,
-      "games": 83,
-      "win": 65,
-      "url": "https://www.aotc.gg/forever/character/us/zachary-springer"
-    },
-    {
-      "rank": 6,
       "name": "Tjukk Svurt",
       "region": "EU",
-      "kd": 40.22,
+      "kd": 41.7,
       "split": "14/3/34",
-      "hk": 10377,
-      "deaths": 258,
-      "games": 245,
-      "win": 62,
+      "hk": 11092,
+      "deaths": 266,
+      "games": 258,
+      "win": 64,
       "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
     },
     {
-      "rank": 7,
-      "name": "Ioveyou Xo",
+      "rank": 6,
+      "name": "Zachary Springer",
       "region": "US",
-      "kd": 39.18,
-      "split": "14/3/34",
-      "hk": 4192,
-      "deaths": 107,
-      "games": 88,
-      "win": 89,
-      "url": "https://www.aotc.gg/forever/character/us/ioveyou-xo"
+      "kd": 41.46,
+      "split": "17/3/31",
+      "hk": 6427,
+      "deaths": 155,
+      "games": 105,
+      "win": 71,
+      "url": "https://www.aotc.gg/forever/character/us/zachary-springer"
+    },
+    {
+      "rank": 7,
+      "name": "Handi Boy",
+      "region": "US",
+      "kd": 41.2,
+      "split": "17/3/31",
+      "hk": 10424,
+      "deaths": 253,
+      "games": 183,
+      "win": 74,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
       "rank": 8,
       "name": "Mind Blamst",
       "region": "US",
-      "kd": 39.17,
+      "kd": 39.86,
       "split": "16/0/35",
-      "hk": 4622,
+      "hk": 4704,
       "deaths": 118,
-      "games": 101,
-      "win": 57,
+      "games": 102,
+      "win": 58,
       "url": "https://www.aotc.gg/forever/character/us/mind-blamst"
     },
     {
       "rank": 9,
-      "name": "Handi Boy",
-      "region": "US",
-      "kd": 39.04,
-      "split": "17/3/31",
-      "hk": 9799,
-      "deaths": 251,
-      "games": 170,
-      "win": 72,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
-    },
-    {
-      "rank": 10,
       "name": "Dots Nhots",
       "region": "US",
       "kd": 38.71,
@@ -121,21 +109,33 @@
       "games": 129,
       "win": 69,
       "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
+    },
+    {
+      "rank": 10,
+      "name": "Defianced Abrahadabra",
+      "region": "US",
+      "kd": 38.41,
+      "split": "13/0/38",
+      "hk": 10984,
+      "deaths": 286,
+      "games": 194,
+      "win": 73,
+      "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
     }
   ],
   "splits": {
     "14/3/34": 25,
     "17/3/31": 19,
-    "13/3/35": 13,
-    "20/0/31": 7,
-    "18/0/33": 6,
+    "13/3/35": 12,
+    "20/0/31": 8,
     "13/0/38": 5,
-    "15/3/33": 5,
-    "14/0/37": 4
+    "14/0/37": 5,
+    "17/0/34": 5,
+    "18/0/33": 5
   },
   "talents": {
-    "Silent Resolve": 85,
-    "Inner Focus": 55,
+    "Silent Resolve": 86,
+    "Inner Focus": 54,
     "Spirit Tap": 47
   },
   "baseline": {
@@ -147,17 +147,17 @@
     "Power in Light": 0,
     "Wand Specialization": 3,
     "Twin Disciplines": 100,
-    "Silent Resolve": 81,
-    "Holy Precision": 14,
+    "Silent Resolve": 80,
+    "Holy Precision": 15,
     "Mental Strength": 44,
-    "Martyrdom": 72,
-    "Mental Agility": 23,
-    "Inner Focus": 50,
+    "Martyrdom": 73,
+    "Mental Agility": 24,
+    "Inner Focus": 55,
     "Improved Power Word: Shield": 53,
-    "Meditation": 84,
-    "Improved Inner Fire": 17,
+    "Meditation": 85,
+    "Improved Inner Fire": 15,
     "Improved Mana Burn": 4,
-    "Soul Warding": 31,
+    "Soul Warding": 33,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
@@ -180,24 +180,24 @@
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
     "Shadow Focus": 95,
-    "Blackout": 86,
-    "Spirit Tap": 31,
-    "Improved Mind Blast": 36,
+    "Blackout": 88,
+    "Spirit Tap": 33,
+    "Improved Mind Blast": 33,
     "Improved Shadow Word: Pain": 97,
     "Shadow Reach": 100,
-    "Improved Psychic Scream": 67,
+    "Improved Psychic Scream": 65,
     "Mind Flay": 100,
     "Improved Mind Flay": 95,
-    "Dark Inspiration": 35,
+    "Dark Inspiration": 30,
     "Vampiric Embrace": 100,
-    "Shadow Weaving": 100,
-    "Silence": 96,
-    "Devouring Contagion": 96,
+    "Shadow Weaving": 99,
+    "Silence": 98,
+    "Devouring Contagion": 97,
     "Early Demise": 26,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 177,
+  "fullSample": 175,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -977,6 +977,71 @@
           "region": "US",
           "rank": 10,
           "kd": 38.71
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "players": [
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 1,
+          "kd": 85.03
+        },
+        {
+          "name": "Taxxer Tithe",
+          "region": "US",
+          "rank": 2,
+          "kd": 80.75
+        },
+        {
+          "name": "Lenta Toesmeller",
+          "region": "EU",
+          "rank": 3,
+          "kd": 51.22
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 4,
+          "kd": 43.9
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 5,
+          "kd": 41.7
+        },
+        {
+          "name": "Zachary Springer",
+          "region": "US",
+          "rank": 6,
+          "kd": 41.46
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 7,
+          "kd": 41.2
+        },
+        {
+          "name": "Mind Blamst",
+          "region": "US",
+          "rank": 8,
+          "kd": 39.86
+        },
+        {
+          "name": "Dots Nhots",
+          "region": "US",
+          "rank": 9,
+          "kd": 38.71
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 10,
+          "kd": 38.41
         }
       ]
     }
