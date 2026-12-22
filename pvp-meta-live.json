@@ -1,141 +1,141 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
       "name": "Vexi Mortis",
       "region": "US",
-      "kd": 85.03,
+      "kd": 26.8,
       "split": "13/3/35",
-      "hk": 11224,
-      "deaths": 132,
-      "games": 204,
+      "hk": 3511,
+      "deaths": 131,
+      "games": 205,
       "win": 86,
       "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
     },
     {
       "rank": 2,
-      "name": "Taxxer Tithe",
-      "region": "US",
-      "kd": 80.75,
+      "name": "Tjukk Svurt",
+      "region": "EU",
+      "kd": 13.8,
       "split": "14/3/34",
-      "hk": 9609,
-      "deaths": 119,
-      "games": 193,
-      "win": 62,
-      "url": "https://www.aotc.gg/forever/character/us/taxxer-tithe"
+      "hk": 3022,
+      "deaths": 219,
+      "games": 274,
+      "win": 64,
+      "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
     },
     {
       "rank": 3,
-      "name": "Lenta Toesmeller",
+      "name": "Daraka Aplum",
       "region": "EU",
-      "kd": 51.22,
-      "split": "16/3/32",
-      "hk": 8656,
-      "deaths": 169,
-      "games": 96,
-      "win": 79,
-      "url": "https://www.aotc.gg/forever/character/eu/lenta-toesmeller"
+      "kd": 11.55,
+      "split": "13/3/35",
+      "hk": 1513,
+      "deaths": 131,
+      "games": 163,
+      "win": 84,
+      "url": "https://www.aotc.gg/forever/character/eu/daraka-aplum"
     },
     {
       "rank": 4,
       "name": "Era One",
       "region": "US",
-      "kd": 43.9,
+      "kd": 11.1,
       "split": "14/3/34",
-      "hk": 6585,
-      "deaths": 150,
+      "hk": 1254,
+      "deaths": 113,
       "games": 206,
       "win": 88,
       "url": "https://www.aotc.gg/forever/character/us/era-one"
     },
     {
       "rank": 5,
-      "name": "Tjukk Svurt",
-      "region": "EU",
-      "kd": 41.7,
-      "split": "14/3/34",
-      "hk": 11092,
-      "deaths": 266,
-      "games": 258,
-      "win": 64,
-      "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
+      "name": "Defianced Abrahadabra",
+      "region": "US",
+      "kd": 10.3,
+      "split": "13/0/38",
+      "hk": 3050,
+      "deaths": 296,
+      "games": 221,
+      "win": 74,
+      "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
     },
     {
       "rank": 6,
-      "name": "Zachary Springer",
-      "region": "US",
-      "kd": 41.46,
-      "split": "17/3/31",
-      "hk": 6427,
-      "deaths": 155,
-      "games": 105,
-      "win": 71,
-      "url": "https://www.aotc.gg/forever/character/us/zachary-springer"
+      "name": "Mox Rox",
+      "region": "EU",
+      "kd": 9.99,
+      "split": "15/3/33",
+      "hk": 1409,
+      "deaths": 141,
+      "games": 121,
+      "win": 60,
+      "url": "https://www.aotc.gg/forever/character/eu/mox-rox"
     },
     {
       "rank": 7,
-      "name": "Handi Boy",
+      "name": "Zachary Springer",
       "region": "US",
-      "kd": 41.2,
+      "kd": 9.91,
       "split": "17/3/31",
-      "hk": 10424,
-      "deaths": 253,
-      "games": 183,
-      "win": 74,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
+      "hk": 1298,
+      "deaths": 131,
+      "games": 129,
+      "win": 76,
+      "url": "https://www.aotc.gg/forever/character/us/zachary-springer"
     },
     {
       "rank": 8,
-      "name": "Mind Blamst",
+      "name": "Handi Boy",
       "region": "US",
-      "kd": 39.86,
-      "split": "16/0/35",
-      "hk": 4704,
-      "deaths": 118,
-      "games": 102,
-      "win": 58,
-      "url": "https://www.aotc.gg/forever/character/us/mind-blamst"
+      "kd": 9.9,
+      "split": "17/3/31",
+      "hk": 2049,
+      "deaths": 207,
+      "games": 192,
+      "win": 75,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
       "rank": 9,
-      "name": "Dots Nhots",
-      "region": "US",
-      "kd": 38.71,
-      "split": "16/3/32",
-      "hk": 6696,
-      "deaths": 173,
-      "games": 129,
-      "win": 69,
-      "url": "https://www.aotc.gg/forever/character/us/dots-nhots"
+      "name": "Swp Op",
+      "region": "EU",
+      "kd": 9.85,
+      "split": "17/3/31",
+      "hk": 1172,
+      "deaths": 119,
+      "games": 57,
+      "win": 65,
+      "url": "https://www.aotc.gg/forever/character/eu/swp-op"
     },
     {
       "rank": 10,
-      "name": "Defianced Abrahadabra",
-      "region": "US",
-      "kd": 38.41,
-      "split": "13/0/38",
-      "hk": 10984,
-      "deaths": 286,
-      "games": 194,
-      "win": 73,
-      "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
+      "name": "Emx Dotsu",
+      "region": "EU",
+      "kd": 9.83,
+      "split": "14/3/34",
+      "hk": 1524,
+      "deaths": 155,
+      "games": 150,
+      "win": 71,
+      "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
     }
   ],
   "splits": {
-    "14/3/34": 25,
-    "17/3/31": 19,
+    "14/3/34": 23,
+    "17/3/31": 20,
     "13/3/35": 12,
     "20/0/31": 8,
-    "13/0/38": 5,
-    "14/0/37": 5,
-    "17/0/34": 5,
-    "18/0/33": 5
+    "13/0/38": 6,
+    "17/0/34": 6,
+    "15/3/33": 5,
+    "16/3/32": 5
   },
   "talents": {
-    "Silent Resolve": 86,
-    "Inner Focus": 54,
+    "Silent Resolve": 85,
+    "Inner Focus": 55,
     "Spirit Tap": 47
   },
   "baseline": {
@@ -144,20 +144,20 @@
     "Spirit Tap": 58
   },
   "fullRates": {
-    "Power in Light": 0,
+    "Power in Light": 1,
     "Wand Specialization": 3,
     "Twin Disciplines": 100,
-    "Silent Resolve": 80,
-    "Holy Precision": 15,
-    "Mental Strength": 44,
-    "Martyrdom": 73,
-    "Mental Agility": 24,
-    "Inner Focus": 55,
+    "Silent Resolve": 81,
+    "Holy Precision": 16,
+    "Mental Strength": 41,
+    "Martyrdom": 77,
+    "Mental Agility": 28,
+    "Inner Focus": 54,
     "Improved Power Word: Shield": 53,
-    "Meditation": 85,
+    "Meditation": 82,
     "Improved Inner Fire": 15,
     "Improved Mana Burn": 4,
-    "Soul Warding": 33,
+    "Soul Warding": 37,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
@@ -179,25 +179,25 @@
     "Spiritual Guidance": 0,
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
-    "Shadow Focus": 95,
-    "Blackout": 88,
-    "Spirit Tap": 33,
-    "Improved Mind Blast": 33,
+    "Shadow Focus": 93,
+    "Blackout": 89,
+    "Spirit Tap": 32,
+    "Improved Mind Blast": 32,
     "Improved Shadow Word: Pain": 97,
-    "Shadow Reach": 100,
-    "Improved Psychic Scream": 65,
+    "Shadow Reach": 99,
+    "Improved Psychic Scream": 66,
     "Mind Flay": 100,
-    "Improved Mind Flay": 95,
-    "Dark Inspiration": 30,
+    "Improved Mind Flay": 96,
+    "Dark Inspiration": 33,
     "Vampiric Embrace": 100,
     "Shadow Weaving": 99,
-    "Silence": 98,
-    "Devouring Contagion": 97,
-    "Early Demise": 26,
+    "Silence": 97,
+    "Devouring Contagion": 96,
+    "Early Demise": 25,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 175,
+  "fullSample": 179,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -1042,6 +1042,71 @@
           "region": "US",
           "rank": 10,
           "kd": 38.41
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "players": [
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 1,
+          "kd": 26.8
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 2,
+          "kd": 13.8
+        },
+        {
+          "name": "Daraka Aplum",
+          "region": "EU",
+          "rank": 3,
+          "kd": 11.55
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 4,
+          "kd": 11.1
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 5,
+          "kd": 10.3
+        },
+        {
+          "name": "Mox Rox",
+          "region": "EU",
+          "rank": 6,
+          "kd": 9.99
+        },
+        {
+          "name": "Zachary Springer",
+          "region": "US",
+          "rank": 7,
+          "kd": 9.91
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 8,
+          "kd": 9.9
+        },
+        {
+          "name": "Swp Op",
+          "region": "EU",
+          "rank": 9,
+          "kd": 9.85
+        },
+        {
+          "name": "Emx Dotsu",
+          "region": "EU",
+          "rank": 10,
+          "kd": 9.83
         }
       ]
     }
