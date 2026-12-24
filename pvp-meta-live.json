@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
       "name": "Vexi Mortis",
       "region": "US",
-      "kd": 29.11,
+      "kd": 30.93,
       "split": "13/3/35",
-      "hk": 3843,
-      "deaths": 132,
-      "games": 223,
+      "hk": 4114,
+      "deaths": 133,
+      "games": 238,
       "win": 87,
       "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
     },
@@ -18,49 +18,49 @@
       "rank": 2,
       "name": "Tjukk Svurt",
       "region": "EU",
-      "kd": 13.28,
+      "kd": 13.94,
       "split": "14/3/34",
-      "hk": 3082,
+      "hk": 3234,
       "deaths": 232,
-      "games": 278,
-      "win": 64,
+      "games": 289,
+      "win": 66,
       "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
     },
     {
       "rank": 3,
       "name": "Daraka Aplum",
       "region": "EU",
-      "kd": 11.4,
+      "kd": 11.5,
       "split": "13/3/35",
-      "hk": 1528,
-      "deaths": 134,
-      "games": 165,
+      "hk": 1622,
+      "deaths": 141,
+      "games": 174,
       "win": 84,
       "url": "https://www.aotc.gg/forever/character/eu/daraka-aplum"
     },
     {
       "rank": 4,
-      "name": "Era One",
-      "region": "US",
-      "kd": 11.1,
-      "split": "14/3/34",
-      "hk": 1254,
-      "deaths": 113,
-      "games": 206,
-      "win": 88,
-      "url": "https://www.aotc.gg/forever/character/us/era-one"
+      "name": "Mox Rox",
+      "region": "EU",
+      "kd": 11.21,
+      "split": "15/3/33",
+      "hk": 1905,
+      "deaths": 170,
+      "games": 162,
+      "win": 64,
+      "url": "https://www.aotc.gg/forever/character/eu/mox-rox"
     },
     {
       "rank": 5,
-      "name": "Mox Rox",
-      "region": "EU",
-      "kd": 10.7,
-      "split": "15/3/33",
-      "hk": 1691,
-      "deaths": 158,
-      "games": 148,
-      "win": 61,
-      "url": "https://www.aotc.gg/forever/character/eu/mox-rox"
+      "name": "Era One",
+      "region": "US",
+      "kd": 10.68,
+      "split": "14/3/34",
+      "hk": 1389,
+      "deaths": 130,
+      "games": 223,
+      "win": 88,
+      "url": "https://www.aotc.gg/forever/character/us/era-one"
     },
     {
       "rank": 6,
@@ -90,52 +90,52 @@
       "rank": 8,
       "name": "Swp Op",
       "region": "EU",
-      "kd": 9.98,
+      "kd": 9.99,
       "split": "17/3/31",
-      "hk": 1188,
-      "deaths": 119,
-      "games": 61,
-      "win": 67,
+      "hk": 1389,
+      "deaths": 139,
+      "games": 84,
+      "win": 73,
       "url": "https://www.aotc.gg/forever/character/eu/swp-op"
     },
     {
       "rank": 9,
-      "name": "Zachary Springer",
+      "name": "Handi Boy",
       "region": "US",
-      "kd": 9.91,
+      "kd": 9.94,
       "split": "17/3/31",
-      "hk": 1298,
-      "deaths": 131,
-      "games": 129,
-      "win": 76,
-      "url": "https://www.aotc.gg/forever/character/us/zachary-springer"
+      "hk": 2078,
+      "deaths": 209,
+      "games": 196,
+      "win": 74,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
       "rank": 10,
-      "name": "Handi Boy",
-      "region": "US",
-      "kd": 9.9,
-      "split": "17/3/31",
-      "hk": 2049,
-      "deaths": 207,
-      "games": 193,
-      "win": 75,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
+      "name": "Emx Dotsu",
+      "region": "EU",
+      "kd": 9.92,
+      "split": "14/3/34",
+      "hk": 1558,
+      "deaths": 157,
+      "games": 155,
+      "win": 70,
+      "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
     }
   ],
   "splits": {
     "14/3/34": 22,
     "17/3/31": 21,
     "13/3/35": 12,
+    "13/0/38": 8,
     "20/0/31": 8,
-    "13/0/38": 7,
     "17/0/34": 6,
     "15/3/33": 5,
     "14/0/37": 4
   },
   "talents": {
     "Silent Resolve": 84,
-    "Inner Focus": 54,
+    "Inner Focus": 53,
     "Spirit Tap": 47
   },
   "baseline": {
@@ -148,21 +148,21 @@
     "Wand Specialization": 2,
     "Twin Disciplines": 100,
     "Silent Resolve": 83,
-    "Holy Precision": 16,
-    "Mental Strength": 43,
-    "Martyrdom": 73,
-    "Mental Agility": 30,
-    "Inner Focus": 54,
-    "Improved Power Word: Shield": 51,
-    "Meditation": 80,
-    "Improved Inner Fire": 16,
-    "Improved Mana Burn": 4,
+    "Holy Precision": 17,
+    "Mental Strength": 44,
+    "Martyrdom": 74,
+    "Mental Agility": 29,
+    "Inner Focus": 55,
+    "Improved Power Word: Shield": 49,
+    "Meditation": 81,
+    "Improved Inner Fire": 15,
+    "Improved Mana Burn": 5,
     "Soul Warding": 37,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 69,
+    "Twilight Focus": 70,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -180,24 +180,24 @@
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
     "Shadow Focus": 94,
-    "Blackout": 86,
-    "Spirit Tap": 32,
-    "Improved Mind Blast": 35,
+    "Blackout": 88,
+    "Spirit Tap": 33,
+    "Improved Mind Blast": 36,
     "Improved Shadow Word: Pain": 97,
     "Shadow Reach": 99,
-    "Improved Psychic Scream": 66,
+    "Improved Psychic Scream": 64,
     "Mind Flay": 100,
     "Improved Mind Flay": 96,
-    "Dark Inspiration": 34,
+    "Dark Inspiration": 35,
     "Vampiric Embrace": 100,
-    "Shadow Weaving": 100,
-    "Silence": 94,
+    "Shadow Weaving": 99,
+    "Silence": 97,
     "Devouring Contagion": 97,
-    "Early Demise": 26,
+    "Early Demise": 30,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 178,
+  "fullSample": 172,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -1172,6 +1172,71 @@
           "region": "US",
           "rank": 10,
           "kd": 9.9
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "players": [
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 1,
+          "kd": 30.93
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 2,
+          "kd": 13.94
+        },
+        {
+          "name": "Daraka Aplum",
+          "region": "EU",
+          "rank": 3,
+          "kd": 11.5
+        },
+        {
+          "name": "Mox Rox",
+          "region": "EU",
+          "rank": 4,
+          "kd": 11.21
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 5,
+          "kd": 10.68
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 6,
+          "kd": 10.3
+        },
+        {
+          "name": "Sir Toilets",
+          "region": "US",
+          "rank": 7,
+          "kd": 10.23
+        },
+        {
+          "name": "Swp Op",
+          "region": "EU",
+          "rank": 8,
+          "kd": 9.99
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 9,
+          "kd": 9.94
+        },
+        {
+          "name": "Emx Dotsu",
+          "region": "EU",
+          "rank": 10,
+          "kd": 9.92
         }
       ]
     }
