@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
       "name": "Vexi Mortis",
       "region": "US",
-      "kd": 30.93,
+      "kd": 31.3,
       "split": "13/3/35",
-      "hk": 4114,
-      "deaths": 133,
-      "games": 238,
+      "hk": 4257,
+      "deaths": 136,
+      "games": 250,
       "win": 87,
       "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
     },
@@ -30,12 +30,12 @@
       "rank": 3,
       "name": "Daraka Aplum",
       "region": "EU",
-      "kd": 11.5,
+      "kd": 11.71,
       "split": "13/3/35",
-      "hk": 1622,
-      "deaths": 141,
-      "games": 174,
-      "win": 84,
+      "hk": 1745,
+      "deaths": 149,
+      "games": 192,
+      "win": 85,
       "url": "https://www.aotc.gg/forever/character/eu/daraka-aplum"
     },
     {
@@ -90,28 +90,16 @@
       "rank": 8,
       "name": "Swp Op",
       "region": "EU",
-      "kd": 9.99,
+      "kd": 10.12,
       "split": "17/3/31",
-      "hk": 1389,
+      "hk": 1407,
       "deaths": 139,
-      "games": 84,
-      "win": 73,
+      "games": 86,
+      "win": 72,
       "url": "https://www.aotc.gg/forever/character/eu/swp-op"
     },
     {
       "rank": 9,
-      "name": "Handi Boy",
-      "region": "US",
-      "kd": 9.94,
-      "split": "17/3/31",
-      "hk": 2078,
-      "deaths": 209,
-      "games": 196,
-      "win": 74,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
-    },
-    {
-      "rank": 10,
       "name": "Emx Dotsu",
       "region": "EU",
       "kd": 9.92,
@@ -121,48 +109,60 @@
       "games": 155,
       "win": 70,
       "url": "https://www.aotc.gg/forever/character/eu/emx-dotsu"
+    },
+    {
+      "rank": 10,
+      "name": "Zachary Springer",
+      "region": "US",
+      "kd": 9.67,
+      "split": "17/3/31",
+      "hk": 1480,
+      "deaths": 153,
+      "games": 147,
+      "win": 76,
+      "url": "https://www.aotc.gg/forever/character/us/zachary-springer"
     }
   ],
   "splits": {
-    "14/3/34": 22,
-    "17/3/31": 21,
-    "13/3/35": 12,
-    "13/0/38": 8,
+    "14/3/34": 24,
+    "17/3/31": 23,
+    "13/3/35": 11,
     "20/0/31": 8,
-    "17/0/34": 6,
+    "13/0/38": 6,
     "15/3/33": 5,
-    "14/0/37": 4
+    "14/0/37": 4,
+    "16/3/32": 4
   },
   "talents": {
-    "Silent Resolve": 84,
-    "Inner Focus": 53,
-    "Spirit Tap": 47
+    "Silent Resolve": 85,
+    "Inner Focus": 56,
+    "Twilight Focus": 72
   },
   "baseline": {
     "Silent Resolve": 62,
     "Inner Focus": 40,
-    "Spirit Tap": 58
+    "Twilight Focus": 62
   },
   "fullRates": {
     "Power in Light": 1,
     "Wand Specialization": 2,
     "Twin Disciplines": 100,
-    "Silent Resolve": 83,
-    "Holy Precision": 17,
-    "Mental Strength": 44,
-    "Martyrdom": 74,
-    "Mental Agility": 29,
-    "Inner Focus": 55,
+    "Silent Resolve": 84,
+    "Holy Precision": 18,
+    "Mental Strength": 43,
+    "Martyrdom": 72,
+    "Mental Agility": 28,
+    "Inner Focus": 56,
     "Improved Power Word: Shield": 49,
-    "Meditation": 81,
-    "Improved Inner Fire": 15,
+    "Meditation": 80,
+    "Improved Inner Fire": 12,
     "Improved Mana Burn": 5,
-    "Soul Warding": 37,
+    "Soul Warding": 36,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 70,
+    "Twilight Focus": 73,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -179,25 +179,25 @@
     "Spiritual Guidance": 0,
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
-    "Shadow Focus": 94,
-    "Blackout": 88,
-    "Spirit Tap": 33,
-    "Improved Mind Blast": 36,
-    "Improved Shadow Word: Pain": 97,
-    "Shadow Reach": 99,
+    "Shadow Focus": 95,
+    "Blackout": 90,
+    "Spirit Tap": 34,
+    "Improved Mind Blast": 34,
+    "Improved Shadow Word: Pain": 98,
+    "Shadow Reach": 100,
     "Improved Psychic Scream": 64,
     "Mind Flay": 100,
     "Improved Mind Flay": 96,
-    "Dark Inspiration": 35,
+    "Dark Inspiration": 33,
     "Vampiric Embrace": 100,
     "Shadow Weaving": 99,
-    "Silence": 97,
-    "Devouring Contagion": 97,
-    "Early Demise": 30,
+    "Silence": 98,
+    "Devouring Contagion": 98,
+    "Early Demise": 28,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 172,
+  "fullSample": 169,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -1237,6 +1237,71 @@
           "region": "EU",
           "rank": 10,
           "kd": 9.92
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "players": [
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 1,
+          "kd": 31.3
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 2,
+          "kd": 13.94
+        },
+        {
+          "name": "Daraka Aplum",
+          "region": "EU",
+          "rank": 3,
+          "kd": 11.71
+        },
+        {
+          "name": "Mox Rox",
+          "region": "EU",
+          "rank": 4,
+          "kd": 11.21
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 5,
+          "kd": 10.68
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 6,
+          "kd": 10.3
+        },
+        {
+          "name": "Sir Toilets",
+          "region": "US",
+          "rank": 7,
+          "kd": 10.23
+        },
+        {
+          "name": "Swp Op",
+          "region": "EU",
+          "rank": 8,
+          "kd": 10.12
+        },
+        {
+          "name": "Emx Dotsu",
+          "region": "EU",
+          "rank": 9,
+          "kd": 9.92
+        },
+        {
+          "name": "Zachary Springer",
+          "region": "US",
+          "rank": 10,
+          "kd": 9.67
         }
       ]
     }
