@@ -30,8 +30,11 @@ local function scanContainers(ids)
   local total=n(safe(C_Container and C_Container.GetContainerNumSlots,bag))
   if total==nil then return nil end
   for slot=1,total do
-   local x=safe(C_Container.GetContainerItemInfo,bag,slot)
-   if type(x)=="table" and n(x.itemID) and n(x.stackCount) then
+   if type(C_Container.GetContainerItemInfo)~="function" then return nil end
+   local ok,x=pcall(C_Container.GetContainerItemInfo,bag,slot)
+   if not ok then return nil end
+   if x~=nil then
+    if type(x)~="table" or not n(x.itemID) or not n(x.stackCount) then return nil end
     local k=tostring(x.itemID);items[k]=(items[k] or 0)+x.stackCount
    end
   end
@@ -302,15 +305,20 @@ local function collect()
   if complete then d.talents=legacy;d.talentsComplete=true;d.talentAPI="legacy" end
  else d.talentAPI="traits" end
  -- Inventory IDs and quantities only.
- d.bags=scanContainers({0,1,2,3,4,5}) or {}
+ local bagScan=scanContainers({0,1,2,3,4,5})
+ d.bagsComplete=bagScan~=nil
+ d.bags=bagScan or {}
  scanBank()
  d.bank=InkaBankCache
  d.marks={}
  for k,id in pairs(marks) do
-  local bag=d.bags[tostring(id)] or 0
+  -- Keep the non-bank item API count on an incomplete scan. Only a
+  -- successful scan can establish that an absent mark ID means zero.
+  local bag=d.wallet[k]
+  if bagScan then bag=bagScan[tostring(id)] or 0 end
   local bank=d.bank and d.bank.items and (d.bank.items[tostring(id)] or 0)
   d.wallet[k]=bag
-  d.marks[k]={id=id,bags=bag,bank=bank,total=bank and bag+bank or nil}
+  d.marks[k]={id=id,bags=bag,bank=bank,total=bank~=nil and bag~=nil and bag+bank or nil}
  end
  if #d.gear==0 then return end
  local raw=json(d)
