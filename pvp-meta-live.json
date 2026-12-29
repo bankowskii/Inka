@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
       "name": "Vexi Mortis",
       "region": "US",
-      "kd": 35.17,
+      "kd": 36.28,
       "split": "15/3/33",
-      "hk": 4888,
-      "deaths": 139,
-      "games": 280,
+      "hk": 5079,
+      "deaths": 140,
+      "games": 290,
       "win": 89,
       "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
     },
@@ -18,11 +18,11 @@
       "rank": 2,
       "name": "Tjukk Svurt",
       "region": "EU",
-      "kd": 13.89,
+      "kd": 14.36,
       "split": "14/3/34",
-      "hk": 3320,
-      "deaths": 239,
-      "games": 298,
+      "hk": 3547,
+      "deaths": 247,
+      "games": 310,
       "win": 65,
       "url": "https://www.aotc.gg/forever/character/eu/tjukk-svurt"
     },
@@ -34,12 +34,24 @@
       "split": "13/3/35",
       "hk": 2513,
       "deaths": 194,
-      "games": 207,
-      "win": 69,
+      "games": 208,
+      "win": 68,
       "url": "https://www.aotc.gg/forever/character/eu/mox-rox"
     },
     {
       "rank": 4,
+      "name": "Mindless Il",
+      "region": "US",
+      "kd": 12.77,
+      "split": "13/0/38",
+      "hk": 1737,
+      "deaths": 136,
+      "games": 131,
+      "win": 83,
+      "url": "https://www.aotc.gg/forever/character/us/mindless-il"
+    },
+    {
+      "rank": 5,
       "name": "Daraka Aplum",
       "region": "EU",
       "kd": 12.69,
@@ -51,7 +63,19 @@
       "url": "https://www.aotc.gg/forever/character/eu/daraka-aplum"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "name": "Shadow Svinka",
+      "region": "EU",
+      "kd": 11.17,
+      "split": "17/3/31",
+      "hk": 1765,
+      "deaths": 158,
+      "games": 145,
+      "win": 61,
+      "url": "https://www.aotc.gg/forever/character/eu/shadow-svinka"
+    },
+    {
+      "rank": 7,
       "name": "Defianced Abrahadabra",
       "region": "US",
       "kd": 11.05,
@@ -63,7 +87,19 @@
       "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
     },
     {
-      "rank": 6,
+      "rank": 8,
+      "name": "Handi Boy",
+      "region": "US",
+      "kd": 10.78,
+      "split": "17/3/31",
+      "hk": 2490,
+      "deaths": 231,
+      "games": 235,
+      "win": 76,
+      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
+    },
+    {
+      "rank": 9,
       "name": "Swp Op",
       "region": "EU",
       "kd": 10.48,
@@ -75,19 +111,7 @@
       "url": "https://www.aotc.gg/forever/character/eu/swp-op"
     },
     {
-      "rank": 7,
-      "name": "Handi Boy",
-      "region": "US",
-      "kd": 10.38,
-      "split": "17/3/31",
-      "hk": 2397,
-      "deaths": 231,
-      "games": 230,
-      "win": 76,
-      "url": "https://www.aotc.gg/forever/character/us/handi-boy"
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "name": "Era One",
       "region": "US",
       "kd": 10.28,
@@ -97,51 +121,27 @@
       "games": 225,
       "win": 88,
       "url": "https://www.aotc.gg/forever/character/us/era-one"
-    },
-    {
-      "rank": 9,
-      "name": "Sir Toilets",
-      "region": "US",
-      "kd": 10.23,
-      "split": "14/3/34",
-      "hk": 1463,
-      "deaths": 143,
-      "games": 147,
-      "win": 88,
-      "url": "https://www.aotc.gg/forever/character/us/sir-toilets"
-    },
-    {
-      "rank": 10,
-      "name": "Priest Tease",
-      "region": "EU",
-      "kd": 10.12,
-      "split": "14/3/34",
-      "hk": 1710,
-      "deaths": 169,
-      "games": 168,
-      "win": 69,
-      "url": "https://www.aotc.gg/forever/character/eu/priest-tease"
     }
   ],
   "splits": {
-    "17/3/31": 30,
+    "17/3/31": 28,
     "14/3/34": 27,
-    "20/0/31": 12,
+    "20/0/31": 13,
+    "15/3/33": 7,
     "13/3/35": 6,
-    "15/3/33": 6,
-    "13/0/38": 4,
-    "14/0/37": 3,
+    "14/0/37": 4,
+    "13/0/38": 3,
     "18/2/31": 3
   },
   "talents": {
-    "Silent Resolve": 86,
+    "Silent Resolve": 85,
     "Inner Focus": 54,
-    "Twilight Focus": 77,
-    "Blackout": 81,
-    "Martyrdom": 67,
-    "Mental Strength": 39,
+    "Twilight Focus": 76,
+    "Blackout": 82,
+    "Martyrdom": 65,
+    "Mental Strength": 40,
     "Improved Mind Blast": 34,
-    "Dark Inspiration": 48,
+    "Dark Inspiration": 47,
     "Silence": 92
   },
   "baseline": {
@@ -159,22 +159,22 @@
     "Power in Light": 1,
     "Wand Specialization": 3,
     "Twin Disciplines": 100,
-    "Silent Resolve": 80,
+    "Silent Resolve": 82,
     "Holy Precision": 18,
     "Mental Strength": 44,
-    "Martyrdom": 75,
+    "Martyrdom": 77,
     "Mental Agility": 28,
     "Inner Focus": 54,
-    "Improved Power Word: Shield": 51,
-    "Meditation": 79,
+    "Improved Power Word: Shield": 54,
+    "Meditation": 80,
     "Improved Inner Fire": 12,
-    "Improved Mana Burn": 5,
-    "Soul Warding": 40,
+    "Improved Mana Burn": 6,
+    "Soul Warding": 42,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 72,
+    "Twilight Focus": 71,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -192,24 +192,24 @@
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
     "Shadow Focus": 96,
-    "Blackout": 90,
-    "Spirit Tap": 36,
-    "Improved Mind Blast": 34,
-    "Improved Shadow Word: Pain": 99,
+    "Blackout": 91,
+    "Spirit Tap": 34,
+    "Improved Mind Blast": 35,
+    "Improved Shadow Word: Pain": 98,
     "Shadow Reach": 100,
     "Improved Psychic Scream": 63,
     "Mind Flay": 100,
-    "Improved Mind Flay": 96,
-    "Dark Inspiration": 32,
+    "Improved Mind Flay": 97,
+    "Dark Inspiration": 30,
     "Vampiric Embrace": 100,
     "Shadow Weaving": 100,
-    "Silence": 97,
+    "Silence": 98,
     "Devouring Contagion": 98,
-    "Early Demise": 28,
+    "Early Demise": 29,
     "Darkness": 99,
     "Shadowform": 100
   },
-  "fullSample": 162,
+  "fullSample": 164,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -1509,6 +1509,71 @@
           "region": "EU",
           "rank": 10,
           "kd": 10.12
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "players": [
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 1,
+          "kd": 36.28
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 2,
+          "kd": 14.36
+        },
+        {
+          "name": "Mox Rox",
+          "region": "EU",
+          "rank": 3,
+          "kd": 12.95
+        },
+        {
+          "name": "Mindless Il",
+          "region": "US",
+          "rank": 4,
+          "kd": 12.77
+        },
+        {
+          "name": "Daraka Aplum",
+          "region": "EU",
+          "rank": 5,
+          "kd": 12.69
+        },
+        {
+          "name": "Shadow Svinka",
+          "region": "EU",
+          "rank": 6,
+          "kd": 11.17
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 7,
+          "kd": 11.05
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 8,
+          "kd": 10.78
+        },
+        {
+          "name": "Swp Op",
+          "region": "EU",
+          "rank": 9,
+          "kd": 10.48
+        },
+        {
+          "name": "Era One",
+          "region": "US",
+          "rank": 10,
+          "kd": 10.28
         }
       ]
     }
