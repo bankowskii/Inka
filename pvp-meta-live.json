@@ -1,16 +1,16 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "https://www.aotc.gg/forever/priest/shadow/pvp",
   "players": [
     {
       "rank": 1,
       "name": "Vexi Mortis",
       "region": "US",
-      "kd": 38.87,
+      "kd": 40,
       "split": "15/3/33",
-      "hk": 5753,
-      "deaths": 148,
-      "games": 330,
+      "hk": 6000,
+      "deaths": 150,
+      "games": 345,
       "win": 87,
       "url": "https://www.aotc.gg/forever/character/us/vexi-mortis"
     },
@@ -28,27 +28,27 @@
     },
     {
       "rank": 3,
-      "name": "Mindless Il",
+      "name": "Pg Xz",
       "region": "US",
-      "kd": 13.33,
-      "split": "13/0/38",
-      "hk": 1986,
-      "deaths": 149,
-      "games": 157,
-      "win": 82,
-      "url": "https://www.aotc.gg/forever/character/us/mindless-il"
+      "kd": 13.94,
+      "split": "17/3/31",
+      "hk": 1547,
+      "deaths": 111,
+      "games": 93,
+      "win": 70,
+      "url": "https://www.aotc.gg/forever/character/us/pg-xz"
     },
     {
       "rank": 4,
-      "name": "Pg Xz",
+      "name": "Mindless Il",
       "region": "US",
-      "kd": 13.11,
-      "split": "17/3/31",
-      "hk": 1363,
-      "deaths": 104,
-      "games": 73,
-      "win": 75,
-      "url": "https://www.aotc.gg/forever/character/us/pg-xz"
+      "kd": 13.57,
+      "split": "13/0/38",
+      "hk": 2049,
+      "deaths": 151,
+      "games": 165,
+      "win": 82,
+      "url": "https://www.aotc.gg/forever/character/us/mindless-il"
     },
     {
       "rank": 5,
@@ -88,6 +88,18 @@
     },
     {
       "rank": 8,
+      "name": "Defianced Abrahadabra",
+      "region": "US",
+      "kd": 11.32,
+      "split": "14/3/34",
+      "hk": 3589,
+      "deaths": 317,
+      "games": 283,
+      "win": 77,
+      "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
+    },
+    {
+      "rank": 9,
       "name": "Handi Boy",
       "region": "US",
       "kd": 11.21,
@@ -99,7 +111,7 @@
       "url": "https://www.aotc.gg/forever/character/us/handi-boy"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Swp Op",
       "region": "EU",
       "kd": 11.19,
@@ -109,44 +121,32 @@
       "games": 156,
       "win": 74,
       "url": "https://www.aotc.gg/forever/character/eu/swp-op"
-    },
-    {
-      "rank": 10,
-      "name": "Defianced Abrahadabra",
-      "region": "US",
-      "kd": 11.04,
-      "split": "14/3/34",
-      "hk": 3468,
-      "deaths": 314,
-      "games": 264,
-      "win": 77,
-      "url": "https://www.aotc.gg/forever/character/us/defianced-abrahadabra"
     }
   ],
   "splits": {
     "17/3/31": 31,
     "14/3/34": 25,
-    "20/0/31": 12,
+    "20/0/31": 13,
     "13/3/35": 7,
     "15/3/33": 5,
-    "13/0/38": 4,
+    "13/0/38": 3,
     "14/0/37": 3,
-    "16/3/32": 3
+    "16/0/35": 3
   },
   "talents": {
-    "Silent Resolve": 87,
-    "Inner Focus": 54,
-    "Twilight Focus": 77,
-    "Blackout": 83,
+    "Silent Resolve": 89,
+    "Inner Focus": 67,
+    "Twilight Focus": 75,
+    "Blackout": 82,
     "Martyrdom": 68,
-    "Mental Strength": 37,
-    "Improved Mind Blast": 35,
+    "Mental Strength": 38,
+    "Improved Mind Blast": 36,
     "Dark Inspiration": 50,
     "Silence": 93
   },
   "baseline": {
     "Silent Resolve": 62,
-    "Inner Focus": 40,
+    "Inner Focus": 41,
     "Twilight Focus": 63,
     "Blackout": 31,
     "Martyrdom": 20,
@@ -157,24 +157,24 @@
   },
   "fullRates": {
     "Power in Light": 0,
-    "Wand Specialization": 0,
+    "Wand Specialization": 1,
     "Twin Disciplines": 100,
-    "Silent Resolve": 83,
+    "Silent Resolve": 82,
     "Holy Precision": 18,
     "Mental Strength": 44,
-    "Martyrdom": 77,
-    "Mental Agility": 33,
+    "Martyrdom": 76,
+    "Mental Agility": 32,
     "Inner Focus": 58,
-    "Improved Power Word: Shield": 52,
-    "Meditation": 75,
+    "Improved Power Word: Shield": 55,
+    "Meditation": 74,
     "Improved Inner Fire": 16,
     "Improved Mana Burn": 4,
-    "Soul Warding": 42,
+    "Soul Warding": 44,
     "Penance": 0,
     "Renewed Hope": 0,
     "Divine Aegis": 0,
     "Power Infusion": 0,
-    "Twilight Focus": 70,
+    "Twilight Focus": 69,
     "Improved Renew": 0,
     "Holy Specialization": 0,
     "Spell Warding": 0,
@@ -192,24 +192,24 @@
     "Spiritual Healing": 0,
     "Prayer of Mending": 0,
     "Shadow Focus": 96,
-    "Blackout": 90,
-    "Spirit Tap": 25,
-    "Improved Mind Blast": 42,
-    "Improved Shadow Word: Pain": 98,
+    "Blackout": 89,
+    "Spirit Tap": 24,
+    "Improved Mind Blast": 40,
+    "Improved Shadow Word: Pain": 99,
     "Shadow Reach": 100,
-    "Improved Psychic Scream": 63,
+    "Improved Psychic Scream": 64,
     "Mind Flay": 100,
     "Improved Mind Flay": 96,
-    "Dark Inspiration": 33,
+    "Dark Inspiration": 32,
     "Vampiric Embrace": 100,
     "Shadow Weaving": 100,
-    "Silence": 98,
-    "Devouring Contagion": 98,
+    "Silence": 97,
+    "Devouring Contagion": 99,
     "Early Demise": 30,
     "Darkness": 100,
     "Shadowform": 100
   },
-  "fullSample": 163,
+  "fullSample": 159,
   "fullSource": "https://wythic.com/en/forever/classes/priest/pvp",
   "history": [
     {
@@ -1771,6 +1771,71 @@
           "kd": 11.04
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "players": [
+        {
+          "name": "Vexi Mortis",
+          "region": "US",
+          "rank": 1,
+          "kd": 40
+        },
+        {
+          "name": "Tjukk Svurt",
+          "region": "EU",
+          "rank": 2,
+          "kd": 14.01
+        },
+        {
+          "name": "Pg Xz",
+          "region": "US",
+          "rank": 3,
+          "kd": 13.94
+        },
+        {
+          "name": "Mindless Il",
+          "region": "US",
+          "rank": 4,
+          "kd": 13.57
+        },
+        {
+          "name": "Mox Rox",
+          "region": "EU",
+          "rank": 5,
+          "kd": 12.82
+        },
+        {
+          "name": "Daraka Aplum",
+          "region": "EU",
+          "rank": 6,
+          "kd": 12.69
+        },
+        {
+          "name": "Dispel Steezy",
+          "region": "US",
+          "rank": 7,
+          "kd": 12.03
+        },
+        {
+          "name": "Defianced Abrahadabra",
+          "region": "US",
+          "rank": 8,
+          "kd": 11.32
+        },
+        {
+          "name": "Handi Boy",
+          "region": "US",
+          "rank": 9,
+          "kd": 11.21
+        },
+        {
+          "name": "Swp Op",
+          "region": "EU",
+          "rank": 10,
+          "kd": 11.19
+        }
+      ]
     }
   ],
   "builds": {
@@ -1889,6 +1954,69 @@
           1,
           2,
           5,
+          1,
+          3,
+          1,
+          2,
+          0,
+          5,
+          1
+        ]
+      ],
+      "verified": true
+    },
+    "17/3/31": {
+      "points": [
+        [
+          0,
+          0,
+          5,
+          3,
+          1,
+          0,
+          1,
+          2,
+          1,
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          5,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
           1,
           3,
           1,
